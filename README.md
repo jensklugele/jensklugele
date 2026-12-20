@@ -14,6 +14,10 @@ Der Gedanke dahinter ist Zeit. Geleistete Arbeit muss schnell zu Geld werden, de
 * Jahresabschluss, DATEV-Export und Kontoauszug-Abgleich für den Steuerberater
 * Windows, macOS und Linux
 
+![Startseite von Kontor mit Menü, Tageskacheln und dem Monatsblick](bilder/kontor-startseite.jpg)
+
+<sub>Aufnahme aus dem Vorführmodus. Alle Beträge darin sind erfundene Zahlen, keine echten Umsätze.</sub>
+
 ### Wie hier gearbeitet wird
 
 Erst das Problem im Alltag, dann das Programm. Was im Betrieb nicht hilft, kommt nicht rein. Gebaut wird in kleinen Schritten, geprüft wird an echten Rechnungen.
