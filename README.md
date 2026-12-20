@@ -1,11 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="bilder/jk-soft-dunkel.png">
-  <img src="bilder/jk-soft-hell.png" alt="JK Soft" width="200">
-</picture>
-
-# Jens Kutzscher
+<img src="bilder/banner.png" alt="Jens Kutzscher, JK Soft, Softwareentwicklung Leipzig. Rechnung diktiert, bevor der Motor aus ist." width="900">
 
 **Hausmeister aus Leipzig, zweite Generation.**
 Baut nebenbei die Software, die im eigenen Betrieb gefehlt hat.
@@ -27,6 +22,12 @@ diktiert, zu Hause geprüft und mit einem Klick versendet.
 <img src="bilder/kontor-startseite.jpg" alt="Startseite von Kontor mit Menue, Tageskacheln und dem Monatsblick" width="820">
 
 <sub>Aufnahme aus dem Vorführmodus. Alle Beträge darin sind erfundene Zahlen, keine echten Umsätze.</sub>
+
+<br><br>
+
+<img src="bilder/kontor-tag.jpg" alt="Kontor im Alltag mit Werkbank, Entwuerfen, Arbeitszeit und erwarteten Zahlungseingaengen" width="820">
+
+<sub>Derselbe Bildschirm im Alltag. Die Beträge sind unkenntlich gemacht.</sub>
 
 </div>
 
