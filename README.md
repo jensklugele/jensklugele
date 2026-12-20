@@ -1,25 +1,50 @@
-## Jens Kutzscher · JK Soft
+<div align="center">
 
-Hausmeister aus Leipzig, zweite Generation. Baut nebenbei die Software, die im eigenen Betrieb gefehlt hat.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="bilder/jk-soft-dunkel.png">
+  <img src="bilder/jk-soft-hell.png" alt="JK Soft" width="200">
+</picture>
 
-### Kontor
+# Jens Kutzscher
 
-Rechnungsprogramm für Handwerk und Hausdienste.
+**Hausmeister aus Leipzig, zweite Generation.**
+Baut nebenbei die Software, die im eigenen Betrieb gefehlt hat.
 
-Der Gedanke dahinter ist Zeit. Geleistete Arbeit muss schnell zu Geld werden, denn was wochenlang als Zettel im Auto liegt, ist kein Umsatz, sondern ein Risiko. Also wird die Rechnung unterwegs diktiert, zu Hause geprüft und mit einem Klick versendet.
+</div>
 
-* E-Rechnung nach EN 16931, also ZUGFeRD und XRechnung, mit QR-Code zum Bezahlen
-* GoBD-fest, die Regeln liegen in der Datenbank und nicht nur in der Oberfläche
-* lokal auf dem eigenen Rechner oder auf dem eigenen Server, kein Abo, keine Cloud-Pflicht
-* Jahresabschluss, DATEV-Export und Kontoauszug-Abgleich für den Steuerberater
-* Windows, macOS und Linux
+---
 
-![Startseite von Kontor mit Menü, Tageskacheln und dem Monatsblick](bilder/kontor-startseite.jpg)
+## Kontor
+
+**Rechnungsprogramm für Handwerk und Hausdienste.**
+
+Der Gedanke dahinter ist Zeit. Geleistete Arbeit muss schnell zu Geld werden, denn was wochenlang
+als Zettel im Auto liegt, ist kein Umsatz, sondern ein Risiko. Also wird die Rechnung unterwegs
+diktiert, zu Hause geprüft und mit einem Klick versendet.
+
+<div align="center">
+
+<img src="bilder/kontor-startseite.jpg" alt="Startseite von Kontor mit Menue, Tageskacheln und dem Monatsblick" width="820">
 
 <sub>Aufnahme aus dem Vorführmodus. Alle Beträge darin sind erfundene Zahlen, keine echten Umsätze.</sub>
 
-### Wie hier gearbeitet wird
+</div>
 
-Erst das Problem im Alltag, dann das Programm. Was im Betrieb nicht hilft, kommt nicht rein. Gebaut wird in kleinen Schritten, geprüft wird an echten Rechnungen.
+|  |  |
+|---|---|
+| **E-Rechnung** | ZUGFeRD und XRechnung nach EN 16931, mit QR-Code zum Bezahlen |
+| **GoBD-fest** | Festgeschrieben heißt fest. Die Regeln liegen in der Datenbank, nicht nur in der Oberfläche |
+| **Eigene Daten** | Lokal auf dem Rechner oder auf dem eigenen Server. Kein Abo, keine Cloud-Pflicht |
+| **Steuerberater** | Jahresabschluss mit Sperre zum Stichtag, DATEV-Export, Kontoauszug-Abgleich |
+| **Überall** | Windows, macOS und Linux |
+
+## Wie hier gearbeitet wird
+
+Erst das Problem im Alltag, dann das Programm. Was im Betrieb nicht hilft, kommt nicht rein.
+Gebaut wird in kleinen Schritten, geprüft wird an echten Rechnungen.
+
+<div align="center">
 
 *JK Soft, auf den Kern gebracht.*
+
+</div>
