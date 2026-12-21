@@ -45,14 +45,15 @@ Im eigenen Betrieb täglich im Einsatz, **über 70 echte Rechnungen** damit gesc
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/jensklugele/postkontor"><img src="bilder/postkontor-entwurf.jpg" alt="Postkontor Entwurf"></a>
+<a href="https://github.com/jensklugele/postkontor"><img src="bilder/postkontor-aktuell.png" alt="Postkontor: geöffnete Mail mit Aktionen-Schiene, Mistral und Für Kontor"></a>
 
 ### [Postkontor](https://github.com/jensklugele/postkontor)
-**Mailprogramm im Kontor-Stil.** Mehrere Postfächer, Geschäftlich und Privat getrennt, Themen mit
-Farben, Sicherheitsampel. Diktieren und Formulieren mit einer KI, die auf dem eigenen Rechner läuft.
-Die Mails verlassen den PC dafür nicht.
+**Mailprogramm im Kontor-Stil, in voller Entwicklung.** Läuft bereits im eigenen Betrieb: IONOS und Gmail,
+Antworten und Senden, Löschen, Archivieren, Spam mit gemerkten Absendern, Tresor und Sperrbildschirm.
+Mistral liest auf dem eigenen Rechner mit, schreibt Antwortvorschläge und gibt Aufträge mit allen
+Kundendaten direkt an Kontor weiter. Die Mails verlassen den PC dafür nicht.
 
-`In Entwicklung` · `Datenschutz zuerst`
+`In voller Entwicklung` · `Version 0.11` · `Mit Kontor verbunden` · `Datenschutz zuerst`
 
 </td>
 </tr>
