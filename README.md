@@ -1,84 +1,135 @@
 <div align="center">
 
-<img src="bilder/banner.png" alt="Jens Kutzscher, JK Soft, Softwareentwicklung Leipzig. Rechnung diktiert, bevor der Motor aus ist." width="900">
+<img src="bilder/banner.png" alt="Jens Kutzscher, JK Soft, Softwareentwicklung Leipzig" width="900">
 
-**Hausmeister aus Leipzig, zweite Generation.**
-Baut nebenbei die Software, die im eigenen Betrieb gefehlt hat.
+### Hausmeister aus Leipzig. Die Ideen kommen von mir, den Code schreibt die KI.
 
 </div>
 
 ---
 
-## Kontor
+## Wer hier arbeitet
 
-**Rechnungsprogramm für Handwerk und Hausdienste.**
+Ich bin Jens Kutzscher und führe in zweiter Generation einen Hausmeisterbetrieb in Leipzig.
+Programmieren habe ich nie gelernt, und ich gebe mich auch nicht als Programmierer aus.
 
-Der Gedanke dahinter ist Zeit. Geleistete Arbeit muss schnell zu Geld werden, denn was wochenlang
-als Zettel im Auto liegt, ist kein Umsatz, sondern ein Risiko. Also wird die Rechnung unterwegs
-diktiert, zu Hause geprüft und mit einem Klick versendet.
+**Ich bin die Kreativabteilung.** Ich kenne die Probleme aus dem Alltag, habe die Ideen und weiß genau,
+wie ein Programm sich anfühlen muss, damit ich es zwischen zwei Aufträgen bedienen kann. Das erkläre ich
+im Gespräch, meistens per Sprache, oft aus dem Auto. **Die Programmierabteilung ist die KI:** Claude von
+Anthropic schreibt den Code, prüft ihn und erklärt mir, was er tut.
 
-<div align="center">
+Ich bin ein Laie, der experimentiert, um sich das Arbeitsleben leichter zu machen. Und ich habe dabei
+etwas gelernt: Die Programme, die aus meinem eigenen Kopf entstehen, kann ich am besten bedienen.
+Sie machen genau das, was ich brauche, und nichts, was mich aufhält.
 
-<img src="bilder/kontor-startseite.jpg" alt="Startseite von Kontor mit Menue, Tageskacheln und dem Monatsblick" width="820">
+---
 
-<sub>Aufnahme aus dem Vorführmodus. Alle Beträge darin sind erfundene Zahlen, keine echten Umsätze.</sub>
+## Meine Programme
 
-<br><br>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<img src="bilder/kontor-tag.jpg" alt="Kontor im Alltag mit Werkbank, Entwuerfen, Arbeitszeit und erwarteten Zahlungseingaengen" width="820">
+<a href="https://github.com/jensklugele/kontor-frei"><img src="bilder/kontor-startseite.jpg" alt="Kontor Startseite"></a>
 
-<sub>Derselbe Bildschirm im Alltag. Die Beträge sind unkenntlich gemacht.</sub>
+### [Kontor](https://github.com/jensklugele/kontor-frei)
+**Rechnungsprogramm für Handwerk und Hausdienste.** Rechnung unterwegs diktieren, zu Hause prüfen,
+mit einem Klick versenden. E-Rechnung, GoBD, DATEV, läuft auch ohne Internet.
+Im eigenen Betrieb täglich im Einsatz, **über 70 echte Rechnungen** damit geschrieben.
 
-</div>
+`Im Einsatz` · `Open Source` · `Windows · macOS · Linux`
 
-|  |  |
-|---|---|
-| **E-Rechnung** | ZUGFeRD und XRechnung nach EN 16931, mit QR-Code zum Bezahlen |
-| **GoBD-fest** | Festgeschrieben heißt fest. Die Regeln liegen in der Datenbank, nicht nur in der Oberfläche |
-| **Eigene Daten** | Lokal auf dem Rechner oder auf dem eigenen Server. Kein Abo, keine Cloud-Pflicht |
-| **Steuerberater** | Jahresabschluss mit Sperre zum Stichtag, DATEV-Export, Kontoauszug-Abgleich |
-| **Überall** | Windows, macOS und Linux |
+</td>
+<td width="50%" valign="top">
 
-## Postkontor
+<a href="https://github.com/jensklugele/postkontor"><img src="bilder/postkontor-entwurf.jpg" alt="Postkontor Entwurf"></a>
 
-**Eigenes Mailprogramm, im selben Stil wie Kontor.** Gerade in Planung.
+### [Postkontor](https://github.com/jensklugele/postkontor)
+**Mailprogramm im Kontor-Stil.** Mehrere Postfächer, Geschäftlich und Privat getrennt, Themen mit
+Farben, Sicherheitsampel. Diktieren und Formulieren mit einer KI, die auf dem eigenen Rechner läuft.
+Die Mails verlassen den PC dafür nicht.
 
-Mehrere Postfächer in einer ruhigen Übersicht, strikt getrennt in geschäftlich und privat.
-Themen nach Objekten mit eigenen Zeichen und Farben, keine doppelten Mails, Werbung aus dem Blick,
-eine Sicherheitsampel für jede Mail. Übersetzen und Antwortvorschläge mit einer KI, die auf dem eigenen
-Rechner läuft. Die Mails verlassen den Rechner dafür nicht.
+`In Entwicklung` · `Datenschutz zuerst`
 
-<div align="center">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<img src="bilder/postkontor-entwurf.jpg" alt="Entwurf von Postkontor mit Postfaechern, Ordnern, Themen, Mailliste und Sicherheitsampel" width="820">
+<a href="https://github.com/jensklugele/hausmeister-hero"><img src="bilder/hero-titel.png" alt="Hausmeister Hero Titelbild"></a>
 
-<sub>Erster Entwurf der Oberfläche. Alle Namen und Mails darin sind erfunden.</sub>
+### [Hausmeister Hero](https://github.com/jensklugele/hausmeister-hero)
+**Pixel-Jump'n'Run aus dem Hausmeister-Alltag.** Ratten, Sprayer, Tauben und ein Wasserschlauch mit
+schlechter Laune. Vier Figuren aus dem echten Team, fünf Level, ein Endboss im Heizungskeller.
+Läuft direkt im Browser.
 
-</div>
+`Spielbar` · `Welt 2 in Entwicklung`
 
-## Hausmeister Hero
+</td>
+<td width="50%" valign="top">
 
-**Ein kleines Spiel aus dem Alltag.** Hüpfen, kämpfen, Werkzeug sammeln, mit Endboss am Ende der Welt.
-Läuft direkt im Browser, ohne Installation.
+<a href="https://github.com/jensklugele/uebergabe-app"><img src="bilder/uebergabe-app.png" alt="Übergabe-App Schaubild"></a>
 
-## Übergabe-App
+### [Übergabe-App](https://github.com/jensklugele/uebergabe-app)
+**Wohnungs- und Zimmerübergaben auf dem Handy.** Zählerstände, Schlüssel, Räume, Mängel mit Fotos und
+Unterschrift direkt vor Ort. Das Protokoll ist fertig, bevor man die Wohnung verlässt.
 
-**Wohnungs- und Zimmerübergaben auf dem Handy.** Zählerstände, Schlüssel, Fotos und Mängel
-werden vor Ort erfasst und landen als sauberes Protokoll in der Datenbank. Schluss mit Zetteln
-und nachträglichem Abtippen.
+`Im Einsatz`
 
-## Mitmachen
+</td>
+</tr>
+</table>
 
-Wer mitentwickeln will, ist willkommen. Die Programme sollen weiterwachsen,
-auch über den eigenen Betrieb hinaus.
+<sub>Alle Namen und Beträge auf den Bildern sind erfunden.</sub>
+
+---
+
+## Partner und Werkzeuge
+
+Nichts davon wäre ohne die Menschen und Firmen möglich, die diese Werkzeuge entwickeln und teilen.
+
+**Künstliche Intelligenz**
+
+<img src="https://img.shields.io/badge/Claude%20%C2%B7%20Anthropic-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude · Anthropic"> <img src="https://img.shields.io/badge/Mistral%20AI-FA520F?style=for-the-badge&logo=mistralai&logoColor=white" alt="Mistral AI"> <img src="https://img.shields.io/badge/Whisper%20lokal-412991?style=for-the-badge" alt="Whisper lokal"> <img src="https://img.shields.io/badge/Model%20Context%20Protocol-1A1A2E?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol">
+
+**Infrastruktur und Daten**
+
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"> <img src="https://img.shields.io/badge/IONOS-003D8F?style=for-the-badge&logo=ionos&logoColor=white" alt="IONOS"> <img src="https://img.shields.io/badge/Caddy-1F88C0?style=for-the-badge&logo=caddy&logoColor=white" alt="Caddy"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+
+**Technik**
+
+<img src="https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white" alt="Electron"> <img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"> <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"> <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"> <img src="https://img.shields.io/badge/PGlite-336791?style=for-the-badge" alt="PGlite">
+
+**Standards und Schnittstellen**
+
+<img src="https://img.shields.io/badge/ZUGFeRD%20%C2%B7%20XRechnung-6B3FE0?style=for-the-badge" alt="ZUGFeRD · XRechnung"> <img src="https://img.shields.io/badge/DATEV--Export-2B8A3E?style=for-the-badge" alt="DATEV-Export"> <img src="https://img.shields.io/badge/GoBD-444444?style=for-the-badge" alt="GoBD"> <img src="https://img.shields.io/badge/GiroCode-0B6E99?style=for-the-badge" alt="GiroCode"> <img src="https://img.shields.io/badge/IMAP%20%C2%B7%20SMTP-5A5A5A?style=for-the-badge" alt="IMAP · SMTP">
+
+Eigene Verbinder (MCP-Connectoren) verknüpfen Kontor und die Geschäftspostfächer mit dem KI-Assistenten,
+damit Rechnungen und Mails auch unterwegs per Sprache erreichbar sind. Geschäftsdaten liegen auf eigenen
+Servern in Deutschland oder auf dem eigenen Rechner.
+
+---
 
 ## Wie hier gearbeitet wird
 
-Erst das Problem im Alltag, dann das Programm. Was im Betrieb nicht hilft, kommt nicht rein.
-Gebaut wird in kleinen Schritten, geprüft wird an echten Rechnungen.
+1. **Erst das Problem, dann das Programm.** Was im Betrieb nicht hilft, kommt nicht rein.
+2. **Im Gespräch entwickelt.** Idee beschreiben, Ergebnis ansehen, nachschärfen. Schritt für Schritt.
+3. **Am echten Alltag geprüft.** Jede Neuerung muss sich an echten Rechnungen, Mails und Übergaben bewähren.
+4. **Die Daten bleiben beim Nutzer.** Lokal oder auf dem eigenen Server, keine Abo-Falle.
+5. **Offen für alle.** Der Code ist frei (Apache-2.0). Wer ihn nutzt und verbessert, ist willkommen.
+
+## Mitmachen
+
+Die Programme sollen weiterwachsen, auch über meinen eigenen Betrieb hinaus. Wer programmieren kann
+und Lust auf echte Probleme aus dem Handwerk hat, ist herzlich eingeladen: Ideen als **Issue**,
+Verbesserungen als **Pull Request**. Ich bringe die Praxis mit, ihr vielleicht den Feinschliff.
 
 <div align="center">
 
-*JK Soft, auf den Kern gebracht.*
+---
+
+**JK Soft** · Jens Kutzscher · Leipzig
+
+*Ideen aus dem Handwerk, Code aus der KI, Daten in der eigenen Hand.*
 
 </div>
