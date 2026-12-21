@@ -30,7 +30,7 @@ Sie machen genau das, was ich brauche, und nichts, was mich aufhält.
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/jensklugele/kontor-frei"><img src="bilder/kontor-startseite.jpg" alt="Kontor Startseite"></a>
+<a href="https://github.com/jensklugele/kontor-frei"><img src="bilder/kontor-aktuell.jpg" alt="Kontor Startseite in der dunklen Ansicht mit Verbindungsanzeigen, Kacheln, Monatsblick und besten Kunden"></a>
 
 ### <img src="bilder/kontor-icon.svg" width="26" align="top" alt=""> [Kontor](https://github.com/jensklugele/kontor-frei)
 **Rechnungsprogramm für Handwerk und Hausdienste.** Rechnung unterwegs diktieren, zu Hause prüfen,
