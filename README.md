@@ -55,6 +55,8 @@ Kundendaten direkt an Kontor weiter. Die Mails verlassen den PC dafür nicht.
 
 `In voller Entwicklung` · `Version 0.11` · `Mit Kontor verbunden` · `Datenschutz zuerst`
 
+[Die ersten Fortschritte als Bilderreihe →](https://github.com/jensklugele/postkontor#die-ersten-fortschritte)
+
 </td>
 </tr>
 <tr>
