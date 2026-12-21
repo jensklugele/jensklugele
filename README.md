@@ -37,6 +37,9 @@ Sie machen genau das, was ich brauche, und nichts, was mich aufhält.
 mit einem Klick versenden. E-Rechnung, GoBD, DATEV, läuft auch ohne Internet.
 Im eigenen Betrieb täglich im Einsatz, **über 70 echte Rechnungen** damit geschrieben.
 
+<img src="bilder/kontor-musik.jpg" alt="Kontor mit eingebautem Medienfenster: entspannte Musik von YouTube beim Rechnungen schreiben">
+<sub>Entspannte Musik von YouTube schauen und hören, direkt beim Rechnung schreiben.</sub>
+
 `Im Einsatz` · `Open Source` · `Windows · macOS · Linux`
 
 </td>
