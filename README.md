@@ -110,6 +110,35 @@ Servern in Deutschland oder auf dem eigenen Rechner.
 
 ---
 
+## Gedanken zur KI
+
+Wir stehen am Anfang von etwas Großem. Vielleicht so groß wie der Buchdruck oder die Elektrizität:
+Zum ersten Mal kann jemand ohne Informatikstudium aus einer Idee ein funktionierendes Programm machen,
+einfach indem er erklärt, was er braucht. Ein Hausmeister schreibt plötzlich keine Zettel mehr,
+sondern Software. Das ist für mich das eigentlich Erstaunliche.
+
+Diese Kraft hat zwei Seiten. Sie kann Wissen verteilen, Arbeit erleichtern und kleinen Betrieben
+Werkzeuge geben, die sich früher nur Konzerne leisten konnten. Sie kann aber auch täuschen,
+überwachen und Verantwortung verwischen. Welche Seite überwiegt, entscheidet nicht die Maschine,
+sondern wir: mit welchen Absichten wir sie einsetzen, was wir prüfen und wofür wir geradestehen.
+
+Meine Haltung ist einfach. Die KI schreibt den Code, aber die Verantwortung bleibt beim Menschen.
+Die Daten gehören denen, von denen sie stammen. Und ein Werkzeug ist nur so gut wie die Hände,
+die es führen.
+
+```js
+// Stand: 2026. Der Anfang.
+const zukunft = await gemeinsam({ ideen: "Mensch", code: "KI", verantwortung: "Mensch" });
+
+if (zukunft.dientDenMenschen) {
+  weiterentwickeln();
+} else {
+  innehalten();   // auch das ist Fortschritt
+}
+```
+
+---
+
 ## Wie hier gearbeitet wird
 
 1. **Erst das Problem, dann das Programm.** Was im Betrieb nicht hilft, kommt nicht rein.
