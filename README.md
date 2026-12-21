@@ -110,6 +110,26 @@ Servern in Deutschland oder auf dem eigenen Rechner.
 
 ---
 
+## Mein Weg: vom DOS-Prompt bis hierher
+
+Angefangen hat alles mit einem blinkenden Cursor hinter `C:\>`. DOS, Disketten, das Rattern des
+Floppy-Laufwerks, Startdisketten mit eigener `AUTOEXEC.BAT` und `CONFIG.SYS`, damit fürs nächste Spiel
+genug Speicher frei war. Gaming war der Antrieb, das Basteln kam von ganz allein: Gehäuse auf,
+Prozessor raus, schnelleren rein, Jumper umstecken, übertakten, Kühler tauschen, wieder zuschrauben
+und hoffen, dass er bootet. Die Pentium-Zeit war für mich die Zeit, in der Technik noch etwas war,
+das man anfassen, verstehen und selbst verbessern konnte.
+
+Dann kam Windows, und ich habe jede Station mitgemacht, von den Anfängen bis heute. Mit jeder Version
+wurde vieles bequemer, aber eines wurde immer größer: die Abhängigkeit. Updates, die man nicht
+bestellt hat. Lizenzen, Konten, Abos. Daten, die über lange Leitungen nach Amerika und zurück gehen,
+bevor auf dem eigenen Schreibtisch etwas passiert. Der Rechner gehörte mir, aber was darauf lief,
+bestimmten andere.
+
+Darum schließt sich für mich jetzt ein Kreis. Mit der KI kann ich wieder selbst gestalten, so wie
+früher mit dem Schraubendreher im offenen Gehäuse, nur eben mit Software.
+
+---
+
 ## Meine Vision: digitale Unabhängigkeit
 
 Als Hausmeister trage ich Verantwortung für die Häuser meiner Kunden, für ihre Schlüssel, für ihre
@@ -134,6 +154,12 @@ gehören nicht dorthin, und der Weg geht Schritt für Schritt weiter:
 Das letzte Ziel ist das größte. Mit keinem System, das ich bisher kennengelernt habe, bin ich
 richtig warm geworden. Also wird es eins, das sich so bedient wie meine Programme: klar,
 ruhig und auf das Wesentliche gebracht.
+
+Und dahinter steht ein Traum, der größer ist als mein Betrieb: **ein Betriebssystem und ein Netz,
+die niemandem gehören und darum allen.** Kein Konzern, der Regeln ändert, Preise erhöht oder
+Türen schließt. Ein Raum, in dem jeder frei arbeiten, lernen und gestalten kann, egal wo er lebt
+und wie viel er verdient. Linux und die Open-Source-Gemeinschaft haben gezeigt, dass das möglich ist.
+Meine Programme sollen ein kleiner Beitrag dazu sein.
 
 ---
 
