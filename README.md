@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="bilder/banner.png" alt="Jens Kutzscher, JK Soft, Softwareentwicklung Leipzig" width="900">
+<img src="bilder/banner.svg" alt="Jens Kutzscher, JK Soft, Ideen aus dem Handwerk, Leipzig" width="100%">
 
 ### Hausmeister aus Leipzig. Die Ideen kommen von mir, den Code schreibt die KI.
 
@@ -32,7 +32,7 @@ Sie machen genau das, was ich brauche, und nichts, was mich aufhält.
 
 <a href="https://github.com/jensklugele/kontor-frei"><img src="bilder/kontor-startseite.jpg" alt="Kontor Startseite"></a>
 
-### [Kontor](https://github.com/jensklugele/kontor-frei)
+### <img src="bilder/kontor-icon.svg" width="26" align="top" alt=""> [Kontor](https://github.com/jensklugele/kontor-frei)
 **Rechnungsprogramm für Handwerk und Hausdienste.** Rechnung unterwegs diktieren, zu Hause prüfen,
 mit einem Klick versenden. E-Rechnung, GoBD, DATEV, läuft auch ohne Internet.
 Im eigenen Betrieb täglich im Einsatz, **über 70 echte Rechnungen** damit geschrieben.
@@ -84,7 +84,7 @@ Unterschrift direkt vor Ort. Das Protokoll ist fertig, bevor man die Wohnung ver
 
 ---
 
-## Partner und Werkzeuge
+## Entwickelt mit
 
 Nichts davon wäre ohne die Menschen und Firmen möglich, die diese Werkzeuge entwickeln und teilen.
 
