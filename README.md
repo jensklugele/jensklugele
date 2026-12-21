@@ -39,6 +39,39 @@ diktiert, zu Hause geprüft und mit einem Klick versendet.
 | **Steuerberater** | Jahresabschluss mit Sperre zum Stichtag, DATEV-Export, Kontoauszug-Abgleich |
 | **Überall** | Windows, macOS und Linux |
 
+## Postkontor
+
+**Eigenes Mailprogramm, im selben Stil wie Kontor.** Gerade in Planung.
+
+Mehrere Postfächer in einer ruhigen Übersicht, strikt getrennt in geschäftlich und privat.
+Themen nach Objekten mit eigenen Zeichen und Farben, keine doppelten Mails, Werbung aus dem Blick,
+eine Sicherheitsampel für jede Mail. Übersetzen und Antwortvorschläge mit einer KI, die auf dem eigenen
+Rechner läuft. Die Mails verlassen den Rechner dafür nicht.
+
+<div align="center">
+
+<img src="bilder/postkontor-entwurf.jpg" alt="Entwurf von Postkontor mit Postfaechern, Ordnern, Themen, Mailliste und Sicherheitsampel" width="820">
+
+<sub>Erster Entwurf der Oberfläche. Alle Namen und Mails darin sind erfunden.</sub>
+
+</div>
+
+## Hausmeister Hero
+
+**Ein kleines Spiel aus dem Alltag.** Hüpfen, kämpfen, Werkzeug sammeln, mit Endboss am Ende der Welt.
+Läuft direkt im Browser, ohne Installation.
+
+## Übergabe-App
+
+**Wohnungs- und Zimmerübergaben auf dem Handy.** Zählerstände, Schlüssel, Fotos und Mängel
+werden vor Ort erfasst und landen als sauberes Protokoll in der Datenbank. Schluss mit Zetteln
+und nachträglichem Abtippen.
+
+## Mitmachen
+
+Wer mitentwickeln will, ist willkommen. Die Programme sollen weiterwachsen,
+auch über den eigenen Betrieb hinaus.
+
 ## Wie hier gearbeitet wird
 
 Erst das Problem im Alltag, dann das Programm. Was im Betrieb nicht hilft, kommt nicht rein.
