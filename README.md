@@ -45,17 +45,17 @@ Im eigenen Betrieb täglich im Einsatz, **über 70 echte Rechnungen** damit gesc
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/jensklugele/postkontor"><img src="bilder/postkontor-aktuell.png" alt="Postkontor: geöffnete Mail mit Aktionen-Schiene, Mistral und Für Kontor"></a>
+<a href="https://github.com/jensklugele/postkontor"><img src="bilder/postkontor-aktuell.png" alt="Postkontor 1.0: drei Postfächer in Kontofarben, geöffnete Mail, Googol-Maschine im Banner"></a>
 
 ### [Postkontor](https://github.com/jensklugele/postkontor)
-**Mailprogramm im Kontor-Stil, in voller Entwicklung.** Läuft bereits im eigenen Betrieb: IONOS und Gmail,
-Antworten und Senden, Löschen, Archivieren, Spam mit gemerkten Absendern, Tresor und Sperrbildschirm.
-Mistral liest auf dem eigenen Rechner mit, schreibt Antwortvorschläge und gibt Aufträge mit allen
-Kundendaten direkt an Kontor weiter. Die Mails verlassen den PC dafür nicht.
+**Mailprogramm im Kontor-Stil, Version 1.0: der erste große Meilenstein.** Täglich im eigenen Betrieb: IONOS und Gmail,
+Schreiben mit Formatierung und Anhängen, Labels und Adressbuch, Geschäftlich und Privat streng getrennt.
+Mistral NeMo arbeitet lokal auf dem eigenen Rechner: liest mit, schreibt Vorschläge, räumt im Hintergrund auf und
+gibt Aufträge mit allen Kundendaten direkt an Kontor weiter. Oben im Banner dreht eine kleine Googol-Maschine.
 
-`In voller Entwicklung` · `Version 0.11` · `Mit Kontor verbunden` · `Datenschutz zuerst`
+`Version 1.0` · `Setup folgt` · `Mit Kontor verbunden` · `Mistral lokal` · `Datenschutz zuerst`
 
-[Die ersten Fortschritte als Bilderreihe →](https://github.com/jensklugele/postkontor#die-ersten-fortschritte)
+[Alles, was Version 1.0 kann →](https://github.com/jensklugele/postkontor#alles-was-version-10-kann)
 
 </td>
 </tr>
