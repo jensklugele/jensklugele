@@ -110,6 +110,33 @@ Servern in Deutschland oder auf dem eigenen Rechner.
 
 ---
 
+## Meine Vision: digitale Unabhängigkeit
+
+Als Hausmeister trage ich Verantwortung für die Häuser meiner Kunden, für ihre Schlüssel, für ihre
+Daten. Diese Verantwortung endet nicht an der Haustür. Meine Kunden sollen sich darauf verlassen
+können, dass ihre Daten sicher sind, und ich will jederzeit wissen, wo sie liegen.
+
+Deshalb entwickle ich meine eigenen Programme. Die Daten liegen auf meinem eigenen Rechner oder auf
+Servern in Deutschland, nicht irgendwo in einer fremden Cloud. Kein Abo, das mir den Zugang
+abdrehen kann, kein Anbieter, der über meine Arbeit bestimmt. Freiheit heißt für mich:
+**Ich besitze meine Werkzeuge, statt sie nur zu mieten.**
+
+Ehrlich gesagt bin ich noch nicht am Ziel. Für die Entwicklung selbst nutze ich heute amerikanische
+Dienste wie GitHub und Claude, weil sie die besten Werkzeuge dafür sind. Die Kundendaten aber
+gehören nicht dorthin, und der Weg geht Schritt für Schritt weiter:
+
+- [x] Eigenes Rechnungsprogramm, Daten lokal oder auf eigenem Server
+- [x] Geschäftspostfächer bei einem deutschen Anbieter
+- [ ] Eigenes Mailprogramm mit lokaler KI
+- [ ] Abschied von Microsoft und anderen US-Programmen im Büroalltag
+- [ ] Ein eigenes Linux, so gestaltet, dass es zu mir passt
+
+Das letzte Ziel ist das größte. Mit keinem System, das ich bisher kennengelernt habe, bin ich
+richtig warm geworden. Also wird es eins, das sich so bedient wie meine Programme: klar,
+ruhig und auf das Wesentliche gebracht.
+
+---
+
 ## Gedanken zur KI
 
 Wir stehen am Anfang von etwas Großem. Vielleicht so groß wie der Buchdruck oder die Elektrizität:
