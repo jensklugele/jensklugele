@@ -149,6 +149,12 @@ Werkzeuge geben, die sich früher nur Konzerne leisten konnten. Sie kann aber au
 überwachen und Verantwortung verwischen. Welche Seite überwiegt, entscheidet nicht die Maschine,
 sondern wir: mit welchen Absichten wir sie einsetzen, was wir prüfen und wofür wir geradestehen.
 
+Ich sehe die KI wie einen Pinsel. Ein Maler kann auch mit den Fingern malen, aber mit einem guten
+Pinsel werden die Bilder feiner, genauer, schöner. Seit es Menschen gibt, werden ihre Werkzeuge
+immer filigraner: vom Faustkeil zum Feinmechanikerschraubendreher, vom Kohlestück zum Pinsel.
+Die KI ist das feinste Werkzeug, das mir je in die Hand gegeben wurde. Aber das Bild im Kopf,
+die Idee und der Wille, es fertig zu malen, kommen nach wie vor vom Maler.
+
 Meine Haltung ist einfach. Die KI schreibt den Code, aber die Verantwortung bleibt beim Menschen.
 Die Daten gehören denen, von denen sie stammen. Und ein Werkzeug ist nur so gut wie die Hände,
 die es führen.
