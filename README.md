@@ -2,9 +2,13 @@
 
 <img src="bilder/banner.svg" alt="Jens Kutzscher, JK Soft, Ideen aus dem Handwerk, Leipzig" width="100%">
 
-### Hausmeister aus Leipzig. Die Ideen kommen von mir, den Code schreibt die KI.
+# Jens Kutzscher
+
+**Hausmeister aus Leipzig. Die Ideen kommen von mir, den Code schreibt die KI.**
 
 </div>
+
+<p align="center"><b>Startseite</b> · <a href="https://github.com/jensklugele/kontor-frei">Kontor</a> · <a href="https://github.com/jensklugele/postkontor">Postkontor</a> · <a href="https://github.com/jensklugele/uebergabe-app">Übergabekontor</a> · <a href="https://github.com/jensklugele/hausmeister-hero">Hausmeister Hero</a></p>
 
 ---
 
@@ -25,6 +29,8 @@ Sie machen genau das, was ich brauche, und nichts, was mich aufhält.
 ---
 
 ## Meine Programme
+
+<img src="bilder/dos-universum.svg" alt="Grüner DOS-Bildschirm: Verzeichnis des Kontor-Universums mit Kontor, Postkontor, Übergabekontor, Winterkontor, Müllkontor und Hausmeister Hero" width="100%">
 
 <table>
 <tr>
@@ -55,7 +61,7 @@ gibt Aufträge mit allen Kundendaten direkt an Kontor weiter. Oben im Banner dre
 
 `Version 1.0` · `Setup folgt` · `Mit Kontor verbunden` · `Mistral lokal` · `Datenschutz zuerst`
 
-[Alles, was Version 1.0 kann →](https://github.com/jensklugele/postkontor#alles-was-version-10-kann)
+[Was Postkontor im Alltag macht →](https://github.com/jensklugele/postkontor#was-postkontor-im-alltag-macht)
 
 </td>
 </tr>
@@ -74,19 +80,22 @@ Läuft direkt im Browser.
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/jensklugele/uebergabe-app"><img src="bilder/uebergabe-app.png" alt="Übergabe-App Schaubild"></a>
+<a href="https://github.com/jensklugele/uebergabe-app"><img src="bilder/uebergabekontor.png" alt="Übergabekontor: Tablet mit Abnahmeprotokoll, Raumzustand und zwei Unterschriften"></a>
 
-### [Übergabe-App](https://github.com/jensklugele/uebergabe-app)
-**Wohnungs- und Zimmerübergaben auf dem Handy.** Zählerstände, Schlüssel, Räume, Mängel mit Fotos und
-Unterschrift direkt vor Ort. Das Protokoll ist fertig, bevor man die Wohnung verlässt.
+### [Übergabekontor](https://github.com/jensklugele/uebergabe-app)
+**Übergaben einfach gemacht.** Zählerstände, Schlüssel, Räume und Mängel mit Fotos, dazu die Unterschriften
+direkt vor Ort. Das Protokoll ist fertig, bevor man die Wohnung verlässt. Läuft auch ohne Netz, und in Kontor
+wird daraus ein Rechnungsentwurf.
 
-`Im Einsatz`
+`Im Einsatz` · `Tablet · Mac · Windows` · `Auch ohne Netz`
 
 </td>
 </tr>
 </table>
 
 <sub>Alle Namen und Beträge auf den Bildern sind erfunden.</sub>
+
+Zwei Geschwister arbeiten nur im eigenen Betrieb mit: Das **Winterkontor** führt Streubuch und Räumnachweis, das **Müllkontor** weiß, welche Tonnen wo rausmüssen. Beide laufen auf dem eigenen Server und sehen genauso aus wie der Rest der Familie.
 
 ---
 
@@ -153,7 +162,7 @@ gehören nicht dorthin, und der Weg geht Schritt für Schritt weiter:
 
 - [x] Eigenes Rechnungsprogramm, Daten lokal oder auf eigenem Server
 - [x] Geschäftspostfächer bei einem deutschen Anbieter
-- [ ] Eigenes Mailprogramm mit lokaler KI
+- [x] Eigenes Mailprogramm mit lokaler KI
 - [ ] Abschied von Microsoft und anderen US-Programmen im Büroalltag
 - [ ] Ein eigenes Linux, so gestaltet, dass es zu mir passt
 
@@ -218,12 +227,6 @@ Die Programme sollen weiterwachsen, auch über meinen eigenen Betrieb hinaus. We
 und Lust auf echte Probleme aus dem Handwerk hat, ist herzlich eingeladen: Ideen als **Issue**,
 Verbesserungen als **Pull Request**. Ich bringe die Praxis mit, ihr vielleicht den Feinschliff.
 
-<div align="center">
-
 ---
 
-**JK Soft** · Jens Kutzscher · Leipzig
-
-*Ideen aus dem Handwerk, Code aus der KI, Daten in der eigenen Hand.*
-
-</div>
+<p align="center"><sub>JK Soft · Jens Kutzscher · Leipzig<br>Ideen aus dem Handwerk, Code aus der KI, Daten in der eigenen Hand.</sub></p>
