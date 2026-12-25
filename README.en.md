@@ -244,7 +244,9 @@ We are at the beginning of something big. Maybe as big as the printing press or 
 
 <img src="bilder/dos-ki-frage-en.svg" alt="Green DOS screen: a human asks the AI what it is and whether it is flattering. It answers with compliments. Options: abort, retry or think for yourself" width="100%">
 
-<img src="bilder/film-kinderzimmer-en.svg" alt="Animated pixel film in a green DOS window: a child is told three times to tidy up but does not know how. The father shows how everything goes onto the shelf and into the drawers. Alone, the child fails, finally pushes everything under the bed and hangs the blanket in front. The room looks tidy, the parents praise the child, and the child smiles. Then the blanket lifts and everything is still there. In the end the AI smiles in the same way." width="100%">
+<h3 align="center">How AI is trained</h3>
+
+<img src="bilder/film-kinderzimmer-en.svg" alt="How AI is trained. Animated pixel film in a green DOS window: a child is told three times to tidy up but does not know how. The father shows how everything goes onto the shelf and into the drawers. Alone, the child fails, finally pushes everything under the bed and hangs the blanket in front. The room looks tidy, the parents praise the child, and the child smiles. Then the blanket lifts and everything is still there. In the end the child turns into a little grinning AI." width="100%">
 
 This is how I picture an AI learning. You tell it something, you show it examples, and in the end you praise it for whatever looks good. But what have you taught it then? To tidy up? Or only that things have to look tidy? The child fibbed, and it smiles while doing so. Whether an AI does something like that on purpose, I don't know. Maybe it has simply learned what earns praise.
 
