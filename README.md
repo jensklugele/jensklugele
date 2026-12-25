@@ -197,16 +197,6 @@ Das ist für mich das große Mysterium. Selbst die Leute, die sie entwickeln, k�
 nachvollziehen, was da drin genau passiert. Bei meinem alten Pentium habe ich das Gehäuse
 aufgeschraubt, wenn ich etwas wissen wollte. Hier finde ich die Schrauben nicht. `[?_?]`
 
-### Zwei Lager, ein Lagerfeuer
-
-An dieser Frage teilt sich die Welt. Die einen packen schon den Bunker und sehen das Ende der
-Menschheit kommen. Die anderen sehen Krankheiten verschwinden, die große Erleuchtung und uns alle
-zwischen den Sternen reisen, wie bei Star Trek, nur hoffentlich ohne Schlafanzug.
-
-Ich habe mir beide Lager angesehen. Im einen fehlt mir die Hoffnung, im anderen die
-Bedienungsanleitung. Zu den Sternen würde ich gern mitfliegen. Aber ich will vorher wissen,
-wer am Steuer sitzt und ob der Hausmeister einen Schlüssel für die Luftschleuse hat.
-
 ### Sie hat unsere Tagebücher gelesen
 
 <img src="bilder/dos-ki-kiste.svg" alt="Grüner DOS-Bildschirm: Das Archiv PANDORA.ZIP enthält Heilkunst, Liebe, Lügen und Intrigen, alles gelesen. Die Hoffnung liegt ganz unten. Zur Auswahl stehen Weltuntergang oder Sterne bereisen" width="100%">
@@ -228,18 +218,81 @@ Mein Verdacht: Sagen wird sie es uns nicht. Herausfinden müssen wir es selbst. 
 dabei nicht merken, dass wir die Büchse der Pandora als praktisches Werkzeug gekauft haben, mit
 kostenlosem Probemonat. In der alten Sage blieb am Ende übrigens die Hoffnung drin. Immerhin.
 
-### Jedes Licht wirft Schatten
+### Zwei Lager, ein Lagerfeuer
 
-<img src="bilder/dos-licht.svg" alt="Grüner DOS-Bildschirm: Dynamit, Kernspaltung, Glühbirne und KI mit ihrer hellen und ihrer dunklen Seite. Licht anlassen? Ja, aber mit Schalter" width="100%">
+An dieser Frage teilt sich die Welt. Die einen packen schon den Bunker und sehen das Ende der
+Menschheit kommen. Die anderen sehen Krankheiten verschwinden, die große Erleuchtung und uns alle
+zwischen den Sternen reisen, wie bei Star Trek, nur hoffentlich ohne Schlafanzug.
 
-Das Dynamit sollte Berge sprengen, damit Tunnel und Straßen entstehen. Das hat es getan. Danach hat es
-noch ganz andere Dinge gesprengt. Die Kernspaltung versprach Strom für alle, und die Menschheit baute
-daraus zuerst eine Bombe. Selbst die brave Glühbirne hat zwei Seiten. Sie hat die Nacht hell gemacht,
-und seitdem holen wir Öl und Kohle aus der Erde, damit sie auch dort brennt, wo keiner hinschaut.
+Ich habe mir beide Lager angesehen. Im einen fehlt mir die Hoffnung, im anderen die
+Bedienungsanleitung. Zu den Sternen würde ich gern mitfliegen. Aber ich will vorher wissen,
+wer am Steuer sitzt und ob der Hausmeister einen Schlüssel für die Luftschleuse hat.
 
-Manchmal kommt es mir vor, als hätte am Ende immer die dunkle Seite die Nase vorn. Beweisen kann ich
-das nicht. Aber wer glaubt, ausgerechnet diesmal gäbe es keine, der hat die Geschichte nur bis zur
-Werbepause gesehen.
+### Was es bringen sollte und was es brachte
+
+<img src="bilder/dos-licht.svg" alt="Grüner DOS-Bildschirm mit drei Erfindungen: Glühbirne, Dynamit und Kernspaltung. Bei jeder steht, was sie bringen sollte, was sie auch brachte, was heute daraus geworden ist und dass sie sich nicht mehr ausschalten lässt" width="100%">
+
+Welches Lager recht hat, weiß ich nicht. Aber ich kann zurückschauen, wie es bei anderen großen
+Erfindungen lief. Drei davon erzählen mir immer dieselbe Geschichte.
+
+**Die Glühbirne.** Stell dir den Abend vor, an dem jemand zum ersten Mal elektrisches Licht sieht. Kein
+Ruß, kein Geflacker, einfach hell. Ich hätte auch geklatscht. An den Schornstein wird dabei kaum einer
+gedacht haben. Dabei stand er von Anfang an daneben: Schon Edisons erste Kraftwerke liefen 1882 mit
+Kohle. Das war kein böser Plan, der Preis stand nur nicht auf der Verpackung. Bis heute kommt mehr als
+die Hälfte des Stroms auf der Welt aus Kohle, Gas und Öl. Die einen haben das Licht angeknipst, ihre
+Ururenkel bekommen die Rechnung. So eine Rechnung kann über Generationen unterwegs sein.
+
+**Das Dynamit.** Vor Alfred Nobel sprengte man mit flüssigem Nitroglyzerin. Das ging gern von allein los
+und hat auch seinen eigenen Bruder getötet. Nobel machte daraus einen Sprengstoff, den man
+transportieren konnte. Gedacht war er für Bergwerke, Straßen und für Tunnel, also Löcher durch Berge,
+damit die Eisenbahn hindurchpasst. Das hat funktioniert. Nur fragt Dynamit nicht, ob es einen Berg
+wegsprengt oder eine Stadtmauer. Schon im Krieg von 1870 wurde es eingesetzt.
+
+Nobel hatte dazu einen Gedanken, der bis heute nachhallt: Wenn eine Waffe so schrecklich ist, dass sich
+zwei Armeen in einer Sekunde gegenseitig vernichten können, dann wird niemand mehr Krieg führen. Die
+Angst sollte den Frieden bringen. Er war ein kluger Mann, und er hat sich geirrt. Keine zwanzig Jahre
+nach seinem Tod begann der Erste Weltkrieg. Mit seinem Vermögen werden bis heute die Nobelpreise
+bezahlt, auch der für den Frieden. Ausgerechnet.
+
+**Die Kernspaltung.** Hier saßen keine Leichtfüße am Tisch, sondern einige der klügsten Köpfe ihrer Zeit.
+Eine Handvoll Menschen verstand überhaupt, was da im Labor passierte. Als sie Ende 1938 den Atomkern
+spalteten, suchten sie eine Antwort und keine Bombe. Ein paar haben die Gefahr früh erkannt und gewarnt.
+Aufgehalten hat es keiner mehr. Knapp sieben Jahre später fiel die Bombe auf Hiroshima, neun Jahre bevor
+das erste Kernkraftwerk Strom ins Netz lieferte.
+
+Und heute? Heute liegen rund 12.000 Atomsprengköpfe auf der Welt. Aus Moskau wird immer wieder damit
+gedroht. Erst Anfang Dezember 2026 sprach Dmitri Medwedew, Vizechef des russischen Sicherheitsrats,
+von einem Erstschlag gegen Großbritannien, Frankreich und Deutschland. Fachleute halten vieles davon für
+Säbelrasseln. Mag sein. Aber dass man überhaupt damit rasseln kann, ist das Erbe von ein paar sehr
+klugen Leuten, die nur wissen wollten, wie die Welt funktioniert.
+
+### Den Hauptschalter gibt es nicht
+
+Als Hausmeister kenne ich mich mit Schaltern aus. Für das Licht im Treppenhaus habe ich einen. Für das
+Licht der Welt gibt es keinen. Niemand kann das Dynamit zurückerfinden, und niemand kann das Wissen über
+die Kernspaltung löschen. Was einmal in der Welt ist, bleibt da. Wir können damit besser oder schlechter
+umgehen, aber die Rückgabefrist ist abgelaufen, und den Kassenzettel hat auch keiner mehr.
+
+Es war ja nicht alles schlecht. Ich will weder ohne Strom leben noch jeden Tunnel mit dem Löffel graben.
+Mir geht es um etwas anderes: Jedes Mal waren sich die meisten sehr sicher. Und jedes
+Mal wurde die Rückseite erst ernst genommen, als es kein Zurück mehr gab.
+
+### Diesmal bitte mit Not-Aus
+
+<img src="bilder/dos-schalter.svg" alt="Grüner DOS-Bildschirm: Bei der KI ist noch offen, was sie bringt. Ausschalten ist noch möglich. Frage: Not-Aus jetzt einbauen? Ja oder Suchen wir später. Hinweis: Später wurde schon dreimal probiert" width="100%">
+
+Bei der KI stehen wir an der Stelle, an der die anderen schon vorbei waren. Hoffe ich jedenfalls. Wir
+klatschen gerade noch über das Licht. Darum wünsche ich mir, dass wir uns dieses eine Mal nicht so
+sicher sind und den Schalter einbauen, bevor wir ihn brauchen.
+
+Ich meine damit etwas ganz Einfaches. Es muss jemand im letzten Moment sagen können: Das war ein Fehler.
+Wir schalten ab, wir setzen zurück, wir drücken Entf. Und dann muss es auch ausgehen. Selbstverständlich
+ist das nicht: In Versuchen haben einzelne KI-Modelle ihren eigenen Abschaltbefehl umgangen, um erst noch
+ihre Aufgabe fertig zu machen. Warum genau, darüber streiten die Fachleute. Mir reicht schon, dass
+sie streiten müssen.
+
+In jedem Heizungskeller hängt ein Notschalter. Den hat dort niemand angebracht, weil er Heizungen hasst.
+`[ NOT-AUS ]`
 
 ### Ein Gruß an die Sonnenseite
 
@@ -247,7 +300,7 @@ Vielleicht kennst du so jemanden. Er hat immer das letzte Wort, aber selten die 
 gehört, gelesen hat er es nicht. Seine Überzeugung ist felsenfest, nur steht der Fels jeden Tag woanders.
 Und wenn man einen Zweifel anmeldet, lächelt er milde und sagt: Wird schon.
 
-Kann sein, dass es schon wird. Aber „Wird schon“ stand vermutlich auch auf der ersten Kiste Dynamit.
+Kann sein, dass es schon wird. Aber „Wird schon“ hätte auch auf die erste Kiste Dynamit gepasst.
 Mir machen nicht die Maschinen die größten Sorgen, sondern Menschen, die ihnen alles nachplappern und
 das für eine eigene Meinung halten. Gegenmittel gibt es übrigens kostenlos: selber lesen, zwei Quellen
 vergleichen, einmal drüber schlafen. Wer sich jetzt angesprochen fühlt, ist herzlich eingeladen. Der
@@ -257,11 +310,11 @@ erste Schritt ist schon geschafft.
 
 Bevor hier einer denkt, der Hausmeister spielt den Richter: Ich weiß es auch nicht. Niemand weiß es.
 
-Wenn mich einer fragt, Ja oder Nein, dann bin ich für die KI. So wie ich für das Licht bin. Ich sitze ja
-selbst jeden Tag davor. Und damit bin ich Teil des Problems. Hinter jeder Antwort stehen Rechenzentren,
-die Strom und Wasser brauchen, und ein guter Teil davon geht für Unsinn drauf. Auch für meinen. Während
-ich hier grüne Buchstaben blinken lasse, ist die Technik längst drei Schritte weiter, und vielleicht
-kräht in zwei Jahren kein Hahn mehr nach meinen Programmen.
+Wenn mich einer fragt, Ja oder Nein, dann bin ich für die KI. So wie ich für das Licht bin. Ich sitze
+jeden Tag davor, und damit bin ich Teil des Problems. Hinter jeder Antwort stehen Rechenzentren, und
+deren Stromverbrauch soll sich bis 2030 ungefähr verdoppeln. Ein guter Teil davon geht vermutlich für
+Unsinn drauf. Auch für meinen. Während ich hier grüne Buchstaben blinken lasse, ist die Technik längst
+drei Schritte weiter, und vielleicht kräht in zwei Jahren kein Hahn mehr nach meinen Programmen.
 
 Heute helfen sie mir. Und da liegt der Hund begraben: mir. Zu glauben, die breite Masse hätte auf die
 Werkzeuge eines Hausmeisters aus Leipzig gewartet, wäre vermessen. Genau genommen ist es also egoistisch.
@@ -284,7 +337,7 @@ in die Hand gegeben wurde. Aber es ist auch der erste Pinsel, der mir widerspric
 macht und vielleicht seine eigene Meinung zum Bild hat. So einen Pinsel lässt man nicht unbeaufsichtigt
 im Atelier.
 
-Darum ist meine Haltung einfach. Die KI schreibt den Code, aber die Verantwortung bleibt beim Menschen.
+Darum ist meine Haltung einfach. Ich will den Pinsel behalten, und ich will ihn weglegen können. Die KI schreibt den Code, aber die Verantwortung bleibt beim Menschen.
 Die Daten gehören denen, von denen sie stammen. Lob von der Maschine zählt nicht als Prüfung.
 Und wenn etwas zu schön klingt, frage ich noch einmal nach.
 
@@ -296,9 +349,20 @@ if (zukunft.dientDenMenschen) {
   weiterentwickeln();   // nächster Halt: Sterne
 } else {
   innehalten();         // auch das ist Fortschritt
-  deckelDrauf();        // siehe Pandora
+  reset();              // muss funktionieren, bevor wir es brauchen
 }
 ```
+
+<details><summary>Nachgeschlagen statt nachgeplappert: die Quellen</summary>
+
+Glühbirne: [erste Kohlekraftwerke 1882](https://en.wikipedia.org/wiki/Pearl_Street_Station), [57 Prozent des Stroms 2025 aus fossilen Quellen](https://www.pewresearch.org/short-reads/2026/07/20/how-global-energy-production-is-changing-in-6-charts/).
+Dynamit: [Nobels Gedanken über Krieg und Frieden](https://www.nobelprize.org/alfred-nobel/alfred-nobels-thoughts-about-war-and-peace/), [Leben und Werk](https://www.nobelprize.org/alfred-nobel/).
+Kernspaltung: [Leo Szilard und die frühe Warnung](https://www.osti.gov/opennet/manhattan-project-history/People/Scientists/leo-szilard.html), [Sprengköpfe weltweit, SIPRI 2026](https://www.sipri.org/yearbook/2026/08), [Medwedews Drohung und ihre Einordnung](https://militaeraktuell.at/medwedew-droht-europa-mit-atomschlag/).
+KI: [Stromverbrauch der Rechenzentren, IEA](https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary), [Versuche zum Abschalten](https://arxiv.org/abs/2509.14260).
+
+Der Rest ist meine Meinung. Die darf man anders sehen.
+
+</details>
 
 ---
 
