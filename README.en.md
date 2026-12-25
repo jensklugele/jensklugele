@@ -230,28 +230,29 @@ Maybe it will be fine. But "it'll be fine" would also have looked good on the fi
 
 ## And me? Guilty as charged. A self-indictment
 
-<img src="bilder/film-ertappt-en.svg" alt="Animated pixel story in four scenes: the light bulb comes on and everyone jumps for joy while a chimney smokes behind them. The caretaker pushes a full shopping trolley past his vegetable patch to the checkout. Everyone swims in the river towards a precipice, a motorboat races ahead at full speed, the caretaker at least has a life ring. In the mirror he winks at himself and asks: and you?" width="100%">
+<img src="bilder/film-ertappt-en.svg" alt="Animated pixel story in five scenes. One: a light bulb comes on, everyone jumps for joy, a chimney smokes behind them. Two: the caretaker in his purple baseball cap pushes a full trolley past his vegetable patch to the checkout. Three: he winks at himself in the mirror and asks: and you? Four: everyone swims towards a precipice. A motorboat races ahead, its driver shouting: full speed ahead! Little AIs beckon with promises, the caretaker at least has a life ring. Five: darkness, purple matrix rain that collapses into a point of light and goes out." width="100%">
 
-> [!IMPORTANT]
-> **Please don't skip this section.** So far it was about other people, and that is easy reading. From here on it is about me.
+> **Please don't skip this part.** So far it was about other people, and that is easy reading. Now it is about me.
 
-**Count 1: I am part of the problem.** If somebody asks me, yes or no, then I am for AI, just as I am for the light bulb. I sit in a bright room every evening because somebody invented it, and I don't want to go back to candles. But behind every answer I get there are data centres, and their electricity consumption is expected to roughly double by 2030. A good part of that is probably spent on nonsense. Mine included. These green letters don't blink for free.
+**First: I am part of the problem.** If somebody asks me whether I am for or against AI, I am for it. It is the same with the light bulb: I sit in a bright room every evening because somebody invented it, and I don't want to go back to candles. But behind every answer I get there are data centres. Their electricity consumption is expected to roughly double by 2030, and a good part of it is probably spent on nonsense. Mine included, because the colourful pictures on this page used electricity too.
 
-**Count 2: I do this for myself.** It would be presumptuous to think the masses had been waiting for the tools of a caretaker from Leipzig. I put a burden on the planet so that I don't have to type up reports in the evening. The word for that is selfish. Quite possibly people will one day say about my generation that we knew and joined in anyway. I could not argue with that.
+**Second: I do this for myself.** It would be presumptuous to think the world had been waiting for the tools of a caretaker from Leipzig. I put a burden on the planet so that I don't have to type up reports in the evening. There is a word for that, and the word is selfishness. Perhaps people will one day say about my generation that we knew and joined in anyway. I could not argue with that.
 
-**Count 3: I preach independence and shop in America.** All of this is written with Claude, an AI from America. On GitHub, also America. My database is in Frankfurt, but it runs on Amazon's technology. For me, Claude is the best model right now, and unfortunately it doesn't come from Leipzig. So I rave about the home-grown vegetable patch while standing at the checkout with a full trolley. `[$_$]` There is hardly anything I wish for as much as independence and freedom. Maybe it will remain an illusion. I am sticking with it anyway. In my mail program an AI from France is already at work, right on my own computer. It is a small patch, but it is mine.
+**Third: I preach independence and shop in America.** My programs are made with Claude, an AI from America. They live on GitHub, which is an American service as well. My database is in Frankfurt, but it runs on Amazon's technology there. For me, Claude is the best model right now, and unfortunately it doesn't come from Leipzig. So I rave about the home-grown vegetable patch while standing at the checkout with a full trolley. `[$_$]`
 
-**Count 4: I don't know either.** I am not a scientist and not a judge. I see something, but I don't know how it will end. Nobody does, not even the one who talks the loudest.
+Yet there is hardly anything I wish for as much as independence and freedom. Maybe both will remain an illusion, but I am sticking with it. In my mail program an AI from France is already at work, right on my own computer. It is a small patch, but it is mine.
+
+**Fourth: I don't know either.** I am neither a scientist nor a judge. I see what is happening, but I don't know how it will end. Nobody does, not even the one who talks the loudest.
 
 <img src="bilder/dos-selbstanzeige-en.svg" alt="Green DOS screen with a mirror: self-indictment of the caretaker. Uses AI every day: yes. Knows the flip side: yes. Carries on anyway: yes. Benefits the most: himself. Mitigating circumstances: none claimed. Skip: out of order" width="100%">
 
 ### This is not a lament
 
-Describe both sides and you are quickly taken for a whiner. I can live with that, it just isn't true. When I walk through a stairwell, I report the one loose step and not the forty solid ones. That doesn't mean I hate stairs. I don't want anyone to fall. That is not doom-mongering, that is my job.
+Anyone who describes both sides is quickly taken for a whiner. I can live with that, even if it isn't true. When I walk through a stairwell, I report the one loose step and not the forty solid ones. That doesn't mean I hate stairs. I just don't want anyone to fall. It has nothing to do with doom-mongering, it is my job.
 
-Anyone who describes only the sunny side has inspected half the building site and still wants to sign it off. You can call that optimism. I call it luck, for as long as it lasts. And if you only ever look into the sun, at some point you see nothing at all.
+Anyone who describes only the sunny side, on the other hand, has inspected half the building site and still wants to sign it off. You can call that optimism. I call it luck, for as long as it lasts. And if you only ever look into the sun, at some point you see nothing at all.
 
-I am swimming with the current. I know that a current can become a raging river, and that some rivers end at a precipice. Sometimes I can already hear the roar. I keep swimming because that is what I have decided, with my eyes open and my head above water. That is not an excuse. It is a confession. `~~~~\o/~~~~`
+I am swimming with the current. I know that it can become a raging river, and that some rivers end at a precipice. Sometimes I can already hear the roar. I keep swimming all the same, with my eyes open, my head above water and a life ring around my belly. That is not an excuse, it is a confession. `~~~~\o/~~~~`
 
 ### And why I keep painting anyway
 
