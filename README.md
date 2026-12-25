@@ -239,7 +239,7 @@ Erfindungen lief. Drei davon erzählen mir immer dieselbe Geschichte.
 Ruß, kein Geflacker, einfach hell. Ich hätte auch geklatscht. An den Schornstein wird dabei kaum einer
 gedacht haben. Dabei stand er von Anfang an daneben: Schon Edisons erste Kraftwerke liefen 1882 mit
 Kohle. Das war kein böser Plan, der Preis stand nur nicht auf der Verpackung. Bis heute kommt mehr als
-die Hälfte des Stroms auf der Welt aus Kohle, Gas und Öl. Die einen haben das Licht angeknipst, ihre
+die Hälfte des Stroms auf der Welt aus Kohle, Gas und Öl. Die einen haben die Glühbirne angeknipst, ihre
 Ururenkel bekommen die Rechnung. So eine Rechnung kann über Generationen unterwegs sein.
 
 **Das Dynamit.** Vor Alfred Nobel sprengte man mit flüssigem Nitroglyzerin. Das ging gern von allein los
@@ -268,8 +268,8 @@ klugen Leuten, die nur wissen wollten, wie die Welt funktioniert.
 
 ### Den Hauptschalter gibt es nicht
 
-Als Hausmeister kenne ich mich mit Schaltern aus. Für das Licht im Treppenhaus habe ich einen. Für das
-Licht der Welt gibt es keinen. Niemand kann das Dynamit zurückerfinden, und niemand kann das Wissen über
+Als Hausmeister kenne ich mich mit Schaltern aus. Für die Lampen im Treppenhaus habe ich einen. Für
+alle Lampen der Welt gibt es keinen. Niemand kann das Dynamit zurückerfinden, und niemand kann das Wissen über
 die Kernspaltung löschen. Was einmal in der Welt ist, bleibt da. Wir können damit besser oder schlechter
 umgehen, aber die Rückgabefrist ist abgelaufen, und den Kassenzettel hat auch keiner mehr.
 
@@ -282,7 +282,7 @@ Mal wurde die Rückseite erst ernst genommen, als es kein Zurück mehr gab.
 <img src="bilder/dos-schalter.svg" alt="Grüner DOS-Bildschirm: Bei der KI ist noch offen, was sie bringt. Ausschalten ist noch möglich. Frage: Not-Aus jetzt einbauen? Ja oder Suchen wir später. Hinweis: Später wurde schon dreimal probiert" width="100%">
 
 Bei der KI stehen wir an der Stelle, an der die anderen schon vorbei waren. Hoffe ich jedenfalls. Wir
-klatschen gerade noch über das Licht. Darum wünsche ich mir, dass wir uns dieses eine Mal nicht so
+klatschen gerade noch, wie damals bei der ersten Glühbirne. Darum wünsche ich mir, dass wir uns dieses eine Mal nicht so
 sicher sind und den Schalter einbauen, bevor wir ihn brauchen.
 
 Ich meine damit etwas ganz Einfaches. Es muss jemand im letzten Moment sagen können: Das war ein Fehler.
@@ -310,9 +310,10 @@ erste Schritt ist schon geschafft.
 
 Bevor hier einer denkt, der Hausmeister spielt den Richter: Ich weiß es auch nicht. Niemand weiß es.
 
-Wenn mich einer fragt, Ja oder Nein, dann bin ich für die KI. So wie ich für das Licht bin. Ich sitze
-jeden Tag davor, und damit bin ich Teil des Problems. Hinter jeder Antwort stehen Rechenzentren, und
-deren Stromverbrauch soll sich bis 2030 ungefähr verdoppeln. Ein guter Teil davon geht vermutlich für
+Wenn mich einer fragt, Ja oder Nein, dann bin ich für die KI. So wie ich für die Glühbirne bin.
+Ich sitze ja selbst jeden Abend im Hellen, weil sie einer erfunden hat, und möchte nicht zurück zur
+Kerze. Mit der KI ist es genauso: Ich nutze sie jeden Tag, und damit bin ich Teil des Problems. Hinter
+jeder Antwort stehen Rechenzentren, und deren Stromverbrauch soll sich bis 2030 ungefähr verdoppeln. Ein guter Teil davon geht vermutlich für
 Unsinn drauf. Auch für meinen. Während ich hier grüne Buchstaben blinken lasse, ist die Technik längst
 drei Schritte weiter, und vielleicht kräht in zwei Jahren kein Hahn mehr nach meinen Programmen.
 
