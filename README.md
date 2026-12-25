@@ -346,7 +346,7 @@ erste Schritt ist schon geschafft.
 
 ## Und ich? Auch ertappt. Eine Selbstanzeige
 
-<img src="bilder/film-ertappt.svg" alt="Animierte Pixel-Bildgeschichte in fünf Szenen. Erstens: Eine Glühbirne geht an, alle hüpfen vor Freude, dahinter raucht der Schornstein. Zweitens: Der Hausmeister mit lila Basecap schiebt einen vollen Einkaufswagen an seinem Gemüsebeet vorbei zur Kasse. Drittens: Im Spiegel zwinkert er sich zu und fragt: Und du? Viertens: Alle schwimmen auf einen Abgrund zu. Ille prescht im Motorboot vorneweg und ruft: Volle Fahrt voraus! Kleine KIs locken mit Versprechungen, der Hausmeister hat wenigstens einen Rettungsring. Fünftens: Dunkelheit, lila Matrix-Regen, der sich zu einem Lichtpunkt zusammenzieht und erlischt." width="100%">
+<img src="bilder/film-ertappt.svg" alt="Animierte Pixel-Bildgeschichte in fünf Szenen. Erstens: Eine Glühbirne geht an, alle hüpfen vor Freude, dahinter raucht der Schornstein. Zweitens: Der Hausmeister mit lila Basecap schiebt einen vollen Einkaufswagen an seinem Gemüsebeet vorbei zur Kasse. Drittens: Im Spiegel zwinkert er sich zu und fragt: Und du? Viertens: Alle schwimmen auf einen Abgrund zu. Ille prescht im Motorboot vorneweg und ruft: Volle Fahrt voraus! Kleine KIs locken mit Versprechungen, Jens hat wenigstens einen Rettungsring, auf dem sein Name steht. Fünftens: Dunkelheit, lila Matrix-Regen, der sich zu einem Lichtpunkt zusammenzieht und erlischt." width="100%">
 
 > **Bitte nicht überspringen.** Bis hierher ging es um die anderen, und so etwas liest sich leicht.
 > Jetzt geht es um mich.

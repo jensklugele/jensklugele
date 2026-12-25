@@ -230,7 +230,7 @@ Maybe it will be fine. But "it'll be fine" would also have looked good on the fi
 
 ## And me? Guilty as charged. A self-indictment
 
-<img src="bilder/film-ertappt-en.svg" alt="Animated pixel story in five scenes. One: a light bulb comes on, everyone jumps for joy, a chimney smokes behind them. Two: the caretaker in his purple baseball cap pushes a full trolley past his vegetable patch to the checkout. Three: he winks at himself in the mirror and asks: and you? Four: everyone swims towards a precipice. Ille races ahead in a motorboat, shouting: full speed ahead! Little AIs beckon with promises, the caretaker at least has a life ring. Five: darkness, purple matrix rain that collapses into a point of light and goes out." width="100%">
+<img src="bilder/film-ertappt-en.svg" alt="Animated pixel story in five scenes. One: a light bulb comes on, everyone jumps for joy, a chimney smokes behind them. Two: the caretaker in his purple baseball cap pushes a full trolley past his vegetable patch to the checkout. Three: he winks at himself in the mirror and asks: and you? Four: everyone swims towards a precipice. Ille races ahead in a motorboat, shouting: full speed ahead! Little AIs beckon with promises, Jens at least has a life ring with his name on it. Five: darkness, purple matrix rain that collapses into a point of light and goes out." width="100%">
 
 > **Please don't skip this part.** So far it was about other people, and that is easy reading. Now it is about me.
 
