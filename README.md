@@ -208,7 +208,7 @@ Nakamoto der Vorreiter eines Gedankens: Wildfremde Menschen können sich auf etw
 
 ### Vom Hausherrn zum Hausmeister
 
-Was hat das mit einem Betriebssystem zu tun? Heute benimmt es sich wie ein Hausherr. Es hat den Generalschlüssel für
+Was hat das mit einem Betriebssystem zu tun? Auf den meisten Rechnern benimmt es sich heute wie ein Hausherr. Es hat den Generalschlüssel für
 den ganzen Rechner, tauscht nachts die Schlösser aus und nennt das Update. In sein Buch lässt es niemanden schauen.
 
 Meine Hoffnung ist, dass diese Abhängigkeit eines Tages endet. Programme, Regeln und Änderungen stehen dann in einem öffentlichen

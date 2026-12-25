@@ -160,7 +160,7 @@ In 2008 somebody calling himself Satoshi Nakamoto wrote this down for money. It 
 
 ### From landlord to caretaker
 
-What does that have to do with an operating system? Today it behaves like a landlord. It has the master key to the whole computer, changes the locks at night and calls that an update. It lets nobody look into its book.
+What does that have to do with an operating system? On most computers it behaves like a landlord today. It has the master key to the whole computer, changes the locks at night and calls that an update. It lets nobody look into its book.
 
 My hope is that this dependence will end one day. Programs, rules and changes will then be written in a public house book. Everyone may look inside, everyone may help develop it, and no change slips through unnoticed. My computer no longer asks a corporation whether a program is genuine. It asks the community.
 
