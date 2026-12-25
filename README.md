@@ -292,8 +292,15 @@ Listen mit Zauberwörtern. Heute nuschle ich ihr einen halben Satz hin, deute de
 versteht mich trotzdem. Manchmal kommt es mir vor, als könnte sie Gedanken lesen, samt Komma. Ohne das
 gäbe es die Projekte auf dieser Seite gar nicht. `[o_O]`
 
-Das ist fantastisch. Und im nächsten Moment wird mir mulmig. Ich will mir damit nur den Papierkram vom
-Hals schaffen. Ich könnte aber genauso gut der verrückte Professor aus dem Film sein, der im Keller an
+So etwas steigt einem leicht zu Kopf. Man erzählt ein bisschen, am Ende steht ein fertiges Programm da, und
+schon fühlt man sich wie ein großer Programmierer. Ich kenne das Gefühl, und ich traue ihm nicht. Wer am
+Spielfeldrand hineinruft, hat noch kein Tor geschossen. Bei Kontor kommen die Ideen von mir. Die Arbeit
+macht die KI. Und dass sie das kann, verdankt sie klugen Leuten, die über Jahrzehnte daran geforscht
+haben, und all den Menschen, aus deren Texten und Programmen sie gelernt hat. Der Applaus gehört zuerst ihnen.
+
+Nur hat genau diese Fähigkeit zwei Seiten. Die KI greift meine Ideen auf, versteht sie manchmal besser als
+ich und spinnt sie weiter. Was aber, wenn eine Idee sich gegen Menschen richtet? Da wird mir mulmig. Ich
+will mir nur den Papierkram vom Hals schaffen. Ich könnte aber genauso gut der verrückte Professor aus dem Film sein, der im Keller an
 etwas ganz anderem schraubt. Für die Kernspaltung brauchte es noch ein Labor und einige der klügsten Köpfe ihrer
 Zeit. Hier reichen ein Sofa und eine Idee, und auf dem Sofa kann jeder sitzen. Ein paar Sperren sind
 eingebaut, aber ob die immer halten, weiß ich nicht. Wo führt das hin?
