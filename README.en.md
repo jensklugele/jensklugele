@@ -106,7 +106,7 @@ None of this would be possible without the people and companies who develop and 
 
 <img src="https://img.shields.io/badge/ZUGFeRD%20%C2%B7%20XRechnung-6B3FE0?style=for-the-badge" alt="ZUGFeRD · XRechnung"> <img src="https://img.shields.io/badge/DATEV%20export-2B8A3E?style=for-the-badge" alt="DATEV export"> <img src="https://img.shields.io/badge/GoBD-444444?style=for-the-badge" alt="GoBD"> <img src="https://img.shields.io/badge/GiroCode-0B6E99?style=for-the-badge" alt="GiroCode"> <img src="https://img.shields.io/badge/IMAP%20%C2%B7%20SMTP-5A5A5A?style=for-the-badge" alt="IMAP · SMTP">
 
-Connectors of my own (MCP) link Kontor and the business mailboxes to the AI assistant, so invoices and mails can be reached by voice on the road. Business data lives on my own servers in Germany or on my own computer.
+Connectors of my own (MCP) link Kontor and the business mailboxes to the AI assistant, so invoices and mails can be reached by voice on the road. Business data lives on servers in Germany or on my own computer.
 
 ---
 
@@ -124,7 +124,7 @@ That is why a circle is closing for me now. With AI I can shape things myself ag
 
 As a caretaker I am responsible for my customers' buildings, their keys and their data. That responsibility does not end at the front door. My customers should be able to rely on their data being safe, and I want to know at any time where it is.
 
-That is why I develop my own programs. The data is on my own computer or on servers in Germany, not somewhere in somebody else's cloud. No subscription that can lock me out, no provider who decides about my work. To me freedom means: **I own my tools instead of just renting them.**
+That is why I develop my own programs. The data is on my own computer or on servers in Germany, and one day there should be nobody else's cloud in between at all. My goal: no subscription that can lock me out, no provider who decides about my work. To me freedom means: **I own my tools instead of just renting them.**
 
 Honestly, I am not there yet. For development itself I use American services such as GitHub and Claude today, because they are the best tools for the job. But customer data does not belong there, and the journey continues step by step:
 
@@ -223,6 +223,10 @@ Before anyone thinks the caretaker is playing judge: I don't know either. Nobody
 If somebody asks me, yes or no, then I am for AI. Just as I am for the light bulb. After all, I sit in a bright room every evening because somebody invented it, and I don't want to go back to candles. It is the same with AI: I use it every day, and that makes me part of the problem. Behind every answer there are data centres, and their electricity consumption is expected to roughly double by 2030. A good part of that is probably spent on nonsense. Mine included. While I make green letters blink here, technology is already three steps ahead, and in two years perhaps nobody will care about my programs any more.
 
 Today they help me. And that is the crux of the matter: me. It would be presumptuous to think the masses had been waiting for the tools of a caretaker from Leipzig. So strictly speaking it is selfish. I put a burden on the planet so that I don't have to type up reports in the evening. Quite possibly people will one day say about my generation that we knew and joined in anyway. I could not argue with that.
+
+And something else doesn't quite add up. Further up I rave about digital independence, and all of this is written with Claude, an AI from America. On GitHub, also America. My database is in Frankfurt, but it runs on Amazon's technology. I am well aware of that. For me, Claude is the best model right now, and unfortunately it doesn't come from Leipzig. So I preach the home-grown vegetable patch while standing at the checkout with a full trolley. `[$_$]`
+
+Yet there is hardly anything I wish for as much as independence and freedom. I will probably never get all the way there, and maybe it will remain an illusion. I am sticking with it anyway. In my mail program an AI from France is already at work, right on my own computer. It is a small patch, but it is mine.
 
 I am swimming with the current. I know that a current can become a raging river, and that some rivers end at a precipice. Sometimes I can already hear the roar. I keep swimming all the same, with my eyes open, my head above water and the hope that it never comes to that.
 

@@ -122,7 +122,7 @@ Nichts davon wäre ohne die Menschen und Firmen möglich, die diese Werkzeuge en
 <img src="https://img.shields.io/badge/ZUGFeRD%20%C2%B7%20XRechnung-6B3FE0?style=for-the-badge" alt="ZUGFeRD · XRechnung"> <img src="https://img.shields.io/badge/DATEV--Export-2B8A3E?style=for-the-badge" alt="DATEV-Export"> <img src="https://img.shields.io/badge/GoBD-444444?style=for-the-badge" alt="GoBD"> <img src="https://img.shields.io/badge/GiroCode-0B6E99?style=for-the-badge" alt="GiroCode"> <img src="https://img.shields.io/badge/IMAP%20%C2%B7%20SMTP-5A5A5A?style=for-the-badge" alt="IMAP · SMTP">
 
 Eigene Verbinder (MCP-Connectoren) verknüpfen Kontor und die Geschäftspostfächer mit dem KI-Assistenten,
-damit Rechnungen und Mails auch unterwegs per Sprache erreichbar sind. Geschäftsdaten liegen auf eigenen
+damit Rechnungen und Mails auch unterwegs per Sprache erreichbar sind. Geschäftsdaten liegen auf
 Servern in Deutschland oder auf dem eigenen Rechner.
 
 ---
@@ -154,7 +154,7 @@ Daten. Diese Verantwortung endet nicht an der Haustür. Meine Kunden sollen sich
 können, dass ihre Daten sicher sind, und ich will jederzeit wissen, wo sie liegen.
 
 Deshalb entwickle ich meine eigenen Programme. Die Daten liegen auf meinem eigenen Rechner oder auf
-Servern in Deutschland, nicht irgendwo in einer fremden Cloud. Kein Abo, das mir den Zugang
+Servern in Deutschland, und eines Tages soll gar keine fremde Cloud mehr dazwischenhängen. Mein Ziel: kein Abo, das mir den Zugang
 abdrehen kann, kein Anbieter, der über meine Arbeit bestimmt. Freiheit heißt für mich:
 **Ich besitze meine Werkzeuge, statt sie nur zu mieten.**
 
@@ -345,6 +345,17 @@ Werkzeuge eines Hausmeisters aus Leipzig gewartet, wäre vermessen. Genau genomm
 Ich belaste den Planeten, damit ich abends keine Protokolle mehr abtippen muss. Gut möglich, dass man
 über meine Generation einmal sagt, sie habe es gewusst und trotzdem mitgemacht. Ich könnte nicht
 widersprechen.
+
+Und noch etwas passt nicht ganz zusammen. Weiter oben schwärme ich von digitaler Unabhängigkeit, und
+geschrieben wird das alles mit Claude, einer KI aus Amerika. Auf GitHub, auch Amerika. Meine Datenbank steht
+in Frankfurt, aber auf Technik von Amazon. Das ist mir klar. Für mich ist Claude im Moment das beste Modell,
+und leider kommt es nicht aus Leipzig. Ich predige also das eigene Gemüsebeet und stehe dabei mit vollem
+Einkaufswagen an der Kasse. `[$_$]`
+
+Dabei wünsche ich mir kaum etwas so sehr wie Unabhängigkeit und Freiheit. Ganz erreichen werde ich sie
+wahrscheinlich nie, und vielleicht bleibt sie eine Illusion. Ich bleibe trotzdem dran. In meinem
+Mailprogramm arbeitet schon eine KI aus Frankreich, direkt auf meinem eigenen Rechner. Das ist ein kleines Beet,
+aber es ist meins.
 
 Ich schwimme mit im Strom. Ich weiß, dass aus einem Strom ein reißender Fluss werden kann, und dass
 mancher Fluss an einem Abgrund endet. Ich höre es manchmal schon rauschen. Trotzdem schwimme ich weiter,
