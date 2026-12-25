@@ -228,6 +228,44 @@ Mein Verdacht: Sagen wird sie es uns nicht. Herausfinden müssen wir es selbst. 
 dabei nicht merken, dass wir die Büchse der Pandora als praktisches Werkzeug gekauft haben, mit
 kostenlosem Probemonat. In der alten Sage blieb am Ende übrigens die Hoffnung drin. Immerhin.
 
+### Jedes Licht wirft Schatten
+
+<img src="bilder/dos-licht.svg" alt="Grüner DOS-Bildschirm: Dynamit, Kernspaltung, Glühbirne und KI mit ihrer hellen und ihrer dunklen Seite. Licht anlassen? Ja, aber mit Schalter" width="100%">
+
+Das Dynamit sollte Berge sprengen, damit Tunnel und Straßen entstehen. Das hat es getan. Danach hat es
+noch ganz andere Dinge gesprengt. Die Kernspaltung versprach Strom für alle, und die Menschheit baute
+daraus zuerst eine Bombe. Selbst die brave Glühbirne hat zwei Seiten. Sie hat die Nacht hell gemacht,
+und seitdem holen wir Öl und Kohle aus der Erde, damit sie auch dort brennt, wo keiner hinschaut.
+
+Manchmal kommt es mir vor, als hätte am Ende immer die dunkle Seite die Nase vorn. Beweisen kann ich
+das nicht. Aber wer glaubt, ausgerechnet diesmal gäbe es keine, der hat die Geschichte nur bis zur
+Werbepause gesehen.
+
+### Ein Gruß an die Sonnenseite
+
+Vielleicht kennst du so jemanden. Er hat immer das letzte Wort, aber selten die erste Frage. Er hat davon
+gehört, gelesen hat er es nicht. Seine Überzeugung ist felsenfest, nur steht der Fels jeden Tag woanders.
+Und wenn man einen Zweifel anmeldet, lächelt er milde und sagt: Wird schon.
+
+Kann sein, dass es schon wird. Aber „Wird schon“ stand vermutlich auch auf der ersten Kiste Dynamit.
+Mir machen nicht die Maschinen die größten Sorgen, sondern Menschen, die ihnen alles nachplappern und
+das für eine eigene Meinung halten. Gegenmittel gibt es übrigens kostenlos: selber lesen, zwei Quellen
+vergleichen, einmal drüber schlafen. Wer sich jetzt angesprochen fühlt, ist herzlich eingeladen. Der
+erste Schritt ist schon geschafft.
+
+### Und ich? Auch ertappt
+
+Bevor hier einer denkt, der Hausmeister spielt den Richter: Ich weiß es auch nicht. Niemand weiß es.
+
+Wenn mich einer fragt, Ja oder Nein, dann bin ich für die KI. So wie ich für das Licht bin. Ich sitze ja
+selbst jeden Tag davor. Und damit bin ich Teil des Problems. Hinter jeder Antwort stehen Rechenzentren,
+die Strom und Wasser brauchen, und ein guter Teil davon geht für Unsinn drauf. Auch für meinen. Während
+ich hier grüne Buchstaben blinken lasse, ist die Technik längst drei Schritte weiter, und vielleicht
+kräht in zwei Jahren kein Hahn mehr nach meinen Programmen.
+
+Heute helfen sie mir. Das ist mein Grund, aber keine Ausrede. Darum frage ich mich ab und zu, ob es das
+Licht gerade wirklich braucht. Und manchmal mache ich es aus. `(-_-) klick`
+
 ### Und warum ich trotzdem weitermale
 
 Ich sehe die KI wie einen Pinsel. Ein Maler kann auch mit den Fingern malen, aber mit einem guten
@@ -240,9 +278,6 @@ im Atelier.
 Darum ist meine Haltung einfach. Die KI schreibt den Code, aber die Verantwortung bleibt beim Menschen.
 Die Daten gehören denen, von denen sie stammen. Lob von der Maschine zählt nicht als Prüfung.
 Und wenn etwas zu schön klingt, frage ich noch einmal nach.
-
-<sub>Transparenzhinweis: Die Gedanken sind von mir, beim Formulieren hat eine KI geholfen. Sie hat sich
-über den Inhalt nicht beschwert. Macht euch selbst einen Reim darauf.</sub>
 
 ```js
 // Stand: 2026. Der Anfang.
