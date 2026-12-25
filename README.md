@@ -263,8 +263,17 @@ die Strom und Wasser brauchen, und ein guter Teil davon geht für Unsinn drauf. 
 ich hier grüne Buchstaben blinken lasse, ist die Technik längst drei Schritte weiter, und vielleicht
 kräht in zwei Jahren kein Hahn mehr nach meinen Programmen.
 
-Heute helfen sie mir. Das ist mein Grund, aber keine Ausrede. Darum frage ich mich ab und zu, ob es das
-Licht gerade wirklich braucht. Und manchmal mache ich es aus. `(-_-) klick`
+Heute helfen sie mir. Und da liegt der Hund begraben: mir. Zu glauben, die breite Masse hätte auf die
+Werkzeuge eines Hausmeisters aus Leipzig gewartet, wäre vermessen. Genau genommen ist es also egoistisch.
+Ich belaste den Planeten, damit ich abends keine Protokolle mehr abtippen muss. Gut möglich, dass man
+über meine Generation einmal sagt, sie habe es gewusst und trotzdem mitgemacht. Ich könnte nicht
+widersprechen.
+
+Ich schwimme mit im Strom. Ich weiß, dass aus einem Strom ein reißender Fluss werden kann, und dass
+mancher Fluss an einem Abgrund endet. Ich höre es manchmal schon rauschen. Trotzdem schwimme ich weiter,
+mit offenen Augen, dem Kopf über Wasser und der Hoffnung, dass es nie so weit kommt.
+
+Das ist keine Entschuldigung. Es ist nur ehrlich. `~~~~\o/~~~~`
 
 ### Und warum ich trotzdem weitermale
 
