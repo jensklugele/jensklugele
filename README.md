@@ -7,7 +7,11 @@
 **Hausmeister aus Leipzig. Die Ideen kommen von mir, den Code schreibt die KI. Die Zweifel habe ich selbst.**
 
 Ich nutze KI jeden Tag und bin begeistert. Und genau deshalb stelle ich ihr unbequeme Fragen.
-Hier findest du [meine Programme](#meine-programme), [meine Vision](#meine-vision-digitale-unabhängigkeit) und [meine Gedanken zur KI](#gedanken-zur-ki).
+
+<a href="#meine-programme"><img src="bilder/knopf-programme.svg" alt="Grüner Roboter winkt: Zu meinen Programmen" width="170"></a>
+<a href="#meine-vision-digitale-unabhängigkeit"><img src="bilder/knopf-vision.svg" alt="Goldener Roboter winkt: Zu meiner Vision" width="170"></a>
+<a href="#und-was-meinst-du"><img src="bilder/knopf-mitreden.svg" alt="Blauer Roboter winkt: Und was meinst du? Zum Mitreden" width="170"></a>
+<a href="#gedanken-zur-ki"><img src="bilder/knopf-gedanken.svg" alt="Lila Roboter winkt: Zu meinen Gedanken zur KI" width="170"></a>
 
 </div>
 

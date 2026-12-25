@@ -7,7 +7,11 @@
 **Caretaker from Leipzig, Germany. The ideas are mine, the AI writes the code. The doubts are all my own.**
 
 I use AI every day and I love it. And that is exactly why I ask it uncomfortable questions.
-Here you will find [my programs](#my-programs), [my vision](#my-vision-digital-independence) and [my thoughts on AI](#thoughts-on-ai).
+
+<a href="#my-programs"><img src="bilder/knopf-programme-en.svg" alt="Green robot waves: to my programs" width="170"></a>
+<a href="#my-vision-digital-independence"><img src="bilder/knopf-vision-en.svg" alt="Golden robot waves: to my vision" width="170"></a>
+<a href="#so-what-do-you-think"><img src="bilder/knopf-mitreden-en.svg" alt="Blue robot waves: So what do you think? Join in" width="170"></a>
+<a href="#thoughts-on-ai"><img src="bilder/knopf-gedanken-en.svg" alt="Purple robot waves: to my thoughts on AI" width="170"></a>
 
 </div>
 
