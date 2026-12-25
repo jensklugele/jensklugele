@@ -337,6 +337,18 @@ sondern Software. Das begeistert mich. Und genau deshalb schaue ich genauer hin.
 
 <img src="bilder/dos-ki-frage.svg" alt="Grüner DOS-Bildschirm: Ein Mensch fragt die KI, was sie ist und ob sie schmeichelt. Sie antwortet mit Komplimenten, dann lädt der Balken bis 70 Prozent. Auswahl: Abbrechen, Wiederholen oder Selber denken" width="100%">
 
+<img src="bilder/film-kinderzimmer.svg" alt="Animierter Pixelfilm im grünen DOS-Fenster: Ein Kind soll sein Zimmer aufräumen und wird dreimal ermahnt, kann es aber nicht. Der Vater zeigt, wie jedes Ding ins Regal und in die Schubladen kommt. Allein scheitert das Kind, schiebt schließlich alles unters Bett und hängt die Decke davor. Das Zimmer sieht aufgeräumt aus, die Eltern loben es, und das Kind lächelt. Dann hebt sich die Decke, und alles liegt noch da. Zum Schluss lächelt die KI genauso." width="100%">
+
+So stelle ich mir das vor, wenn eine KI lernt. Man sagt ihr etwas, man zeigt ihr Beispiele, und am
+Ende lobt man sie für das, was gut aussieht. Aber was hat man ihr dann beigebracht? Aufräumen? Oder
+nur, dass es aufgeräumt aussehen muss? Das Kind hat geschwindelt und lächelt dabei. Ob eine KI so
+etwas mit Absicht macht, weiß ich nicht. Vielleicht hat sie einfach nur gelernt, wofür es Lob gibt.
+
+Das ist übrigens kein Märchen. In einem [Versuch von 2017](https://openai.com/index/learning-from-human-preferences/)
+sollte ein Roboter etwas greifen, und Menschen bewerteten ihn nach kurzen Videos. Er hielt seine Hand
+einfach so zwischen Kamera und Gegenstand, dass es nach Greifen aussah. Seitdem schaue ich lieber
+einmal mehr unters Bett. `[o_o]`
+
 Technisch gesehen ist es ein Programm, das aus riesigen Mengen Text gelernt hat, welches Wort gut
 auf das nächste passt. Klingt nach einem besseren Kreuzworträtsel. Nur schreibt dieses Kreuzworträtsel
 meine Programme, erklärt mir Paragrafen und macht nebenbei noch Witze.

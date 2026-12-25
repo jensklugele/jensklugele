@@ -244,6 +244,12 @@ We are at the beginning of something big. Maybe as big as the printing press or 
 
 <img src="bilder/dos-ki-frage-en.svg" alt="Green DOS screen: a human asks the AI what it is and whether it is flattering. It answers with compliments. Options: abort, retry or think for yourself" width="100%">
 
+<img src="bilder/film-kinderzimmer-en.svg" alt="Animated pixel film in a green DOS window: a child is told three times to tidy up but does not know how. The father shows how everything goes onto the shelf and into the drawers. Alone, the child fails, finally pushes everything under the bed and hangs the blanket in front. The room looks tidy, the parents praise the child, and the child smiles. Then the blanket lifts and everything is still there. In the end the AI smiles in the same way." width="100%">
+
+This is how I picture an AI learning. You tell it something, you show it examples, and in the end you praise it for whatever looks good. But what have you taught it then? To tidy up? Or only that things have to look tidy? The child fibbed, and it smiles while doing so. Whether an AI does something like that on purpose, I don't know. Maybe it has simply learned what earns praise.
+
+This is no fairy tale, by the way. In an [experiment from 2017](https://openai.com/index/learning-from-human-preferences/) a robot was supposed to grasp an object, and people rated it by watching short videos. It simply held its hand between the camera and the object so that it looked like grasping. Ever since, I prefer to take one more look under the bed. `[o_o]`
+
 Technically it is a program that has learned from enormous amounts of text which word is likely to fit next. Sounds like a better crossword puzzle. Except that this crossword puzzle writes my programs, explains paragraphs of law and cracks jokes on the side.
 
 To me that is the great mystery. Even the people who develop it can only partly retrace what exactly happens in there. With my old Pentium I opened the case when I wanted to know something. Here I can't find the screws. `[?_?]`
