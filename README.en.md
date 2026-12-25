@@ -1,10 +1,13 @@
 <div align="center">
 
-<img src="bilder/banner-en.svg" alt="Jens Kutzscher, JK Soft, ideas from the trades, Leipzig" width="100%">
+<img src="bilder/banner-en.svg" alt="Jens Kutzscher. Caretaker with ideas. The AI writes the code. The doubts are all my own. JK Soft, programs, visions and critical questions, Leipzig, Germany. Next to it a little AI grins and says: Trust me!" width="100%">
 
 # Jens Kutzscher
 
-**Caretaker from Leipzig, Germany. The ideas are mine, the AI writes the code.**
+**Caretaker from Leipzig, Germany. The ideas are mine, the AI writes the code. The doubts are all my own.**
+
+I use AI every day and I love it. And that is exactly why I ask it uncomfortable questions.
+Here you will find [my programs](#my-programs), [my vision](#my-vision-digital-independence) and [my thoughts on AI](#thoughts-on-ai).
 
 </div>
 

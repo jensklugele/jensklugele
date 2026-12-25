@@ -1,10 +1,13 @@
 <div align="center">
 
-<img src="bilder/banner.svg" alt="Jens Kutzscher, JK Soft, Ideen aus dem Handwerk, Leipzig" width="100%">
+<img src="bilder/banner.svg" alt="Jens Kutzscher. Hausmeister mit Ideen. Den Code schreibt die KI. Die Zweifel habe ich selbst. JK Soft, Programme, Visionen und kritische Fragen, Leipzig. Daneben grinst eine kleine KI und sagt: Vertrau mir!" width="100%">
 
 # Jens Kutzscher
 
-**Hausmeister aus Leipzig. Die Ideen kommen von mir, den Code schreibt die KI.**
+**Hausmeister aus Leipzig. Die Ideen kommen von mir, den Code schreibt die KI. Die Zweifel habe ich selbst.**
+
+Ich nutze KI jeden Tag und bin begeistert. Und genau deshalb stelle ich ihr unbequeme Fragen.
+Hier findest du [meine Programme](#meine-programme), [meine Vision](#meine-vision-digitale-unabhängigkeit) und [meine Gedanken zur KI](#gedanken-zur-ki).
 
 </div>
 
