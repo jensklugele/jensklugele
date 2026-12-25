@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="bilder/banner-en.svg" alt="Jens Kutzscher. Caretaker with ideas. The AI writes the code. The doubts are all my own. JK Soft, programs, visions and critical questions, Leipzig, Germany. Next to it a little AI grins, winks and flatters: What a clever question! You are always right! Trust me!" width="100%">
+<img src="bilder/banner-ki-en.svg" alt="Jens Kutzscher. Caretaker with ideas. The AI writes the code. The doubts are all my own. JK Soft, programs, visions and critical questions, Leipzig, Germany. Next to it a little AI grins, winks and flatters: What a clever question! You are always right! Trust me!" width="100%">
 
 # Jens Kutzscher
 
