@@ -14,13 +14,23 @@
 
 ---
 
-## Who works here
+## Six programs. I didn't write a single line of them.
 
-I am Jens Kutzscher, and I run a caretaking business in Leipzig in the second generation. In German my job is called "Hausmeister": the person with the big bunch of keys who looks after buildings, clears the snow, fixes what is broken and knows every basement. I never learned programming, and I don't pretend to be a programmer.
+<img src="bilder/film-wer-en.svg" alt="Animated pixel story in four scenes: the caretaker chases flying paper notes. At night he drives his van through the city, talking. An old computer turns out six programs. In the end he stands with a torch at a fork in the road between the stars and a precipice." width="100%">
 
-**I am the creative department.** I know the problems from daily work, I have the ideas, and I know exactly how a program has to feel so that I can use it between two jobs. I explain that in conversation, mostly by voice, often from the van. **The programming department is the AI:** Claude by Anthropic writes the code, checks it and explains to me what it does.
+I am Jens Kutzscher, caretaker from Leipzig, second generation. In German my job is called "Hausmeister": the person with the big bunch of keys who looks after buildings, clears the snow, fixes what is broken and knows every basement. My tools were always keys, a screwdriver and paper notes. Above all paper notes. I never learned programming.
 
-I am an amateur who experiments to make working life easier. And I have learned something along the way: the programs that come out of my own head are the ones I can use best. They do exactly what I need, and nothing that holds me up.
+And yet my business now runs on programs that did not exist anywhere before. They write my invoices, sort my mail and turn a flat handover into a finished report. How is that possible? I talk. Mostly in the van, between two jobs, sometimes only in half sentences.
+
+**I am the creative department.** I know the problems from daily work, I have the ideas, and I notice at once when something feels wrong. **The programming department is the AI.** Claude by Anthropic writes the code, checks it and explains to me what it does. The result is exactly what I need, and nothing that holds me up.
+
+### Why would a caretaker do that?
+
+It started with the paperwork in the evening. Then something else came along that matters more to me today: I want to own my tools instead of just renting them. [Independence and freedom](#my-vision-digital-independence), on the computer too.
+
+And here comes the catch. The tool that gives me this freedom worries me. It flatters me. It comes from America. And not even its inventors can fully explain what goes on inside it. I use it anyway, every day, and I know exactly how that sounds.
+
+So there are two things to see here: [my programs](#my-programs) and [my doubts](#thoughts-on-ai). At the end I even report somebody. [Myself.](#and-me-guilty-as-charged-a-self-indictment) `[;-)]`
 
 ---
 
@@ -220,7 +230,7 @@ Maybe it will be fine. But "it'll be fine" would also have looked good on the fi
 
 ## And me? Guilty as charged. A self-indictment
 
-<img src="bilder/film-ertappt-en.svg" alt="Animated pixel story in four scenes: the light bulb comes on and everyone jumps for joy while a chimney smokes behind them. The caretaker pushes a full shopping trolley past his vegetable patch to the checkout. He swims with everyone in the river towards a precipice. In the mirror he winks at himself and asks: and you?" width="100%">
+<img src="bilder/film-ertappt-en.svg" alt="Animated pixel story in four scenes: the light bulb comes on and everyone jumps for joy while a chimney smokes behind them. The caretaker pushes a full shopping trolley past his vegetable patch to the checkout. Everyone swims in the river towards a precipice, a motorboat races ahead at full speed, the caretaker at least has a life ring. In the mirror he winks at himself and asks: and you?" width="100%">
 
 > [!IMPORTANT]
 > **Please don't skip this section.** So far it was about other people, and that is easy reading. From here on it is about me.

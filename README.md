@@ -14,19 +14,32 @@
 
 ---
 
-## Wer hier arbeitet
+## Sechs Programme. Keine einzige Zeile davon habe ich geschrieben.
 
-Ich bin Jens Kutzscher und führe in zweiter Generation einen Hausmeisterbetrieb in Leipzig.
-Programmieren habe ich nie gelernt, und ich gebe mich auch nicht als Programmierer aus.
+<img src="bilder/film-wer.svg" alt="Animierte Pixel-Bildgeschichte in vier Szenen: Der Hausmeister jagt fliegenden Zetteln hinterher. Nachts fährt er mit dem Transporter durch die Stadt und redet. Ein alter Rechner spuckt sechs Programme aus. Am Ende steht er mit der Taschenlampe an einer Weggabelung zwischen Sternen und Abgrund." width="100%">
 
-**Ich bin die Kreativabteilung.** Ich kenne die Probleme aus dem Alltag, habe die Ideen und weiß genau,
-wie ein Programm sich anfühlen muss, damit ich es zwischen zwei Aufträgen bedienen kann. Das erkläre ich
-im Gespräch, meistens per Sprache, oft aus dem Auto. **Die Programmierabteilung ist die KI:** Claude von
-Anthropic schreibt den Code, prüft ihn und erklärt mir, was er tut.
+Ich bin Jens Kutzscher, Hausmeister aus Leipzig, zweite Generation. Mein Handwerkszeug waren immer
+Schlüsselbund, Schraubendreher und Zettel. Vor allem Zettel. Programmieren habe ich nie gelernt.
 
-Ich bin ein Laie, der experimentiert, um sich das Arbeitsleben leichter zu machen. Und ich habe dabei
-etwas gelernt: Die Programme, die aus meinem eigenen Kopf entstehen, kann ich am besten bedienen.
-Sie machen genau das, was ich brauche, und nichts, was mich aufhält.
+Trotzdem laufen in meinem Betrieb heute Programme, die es vorher nirgends gab. Sie schreiben meine
+Rechnungen, sortieren meine Post und machen aus einer Wohnungsübergabe ein fertiges Protokoll. Wie das sein kann?
+Ich rede. Meistens im Auto, zwischen zwei Aufträgen, manchmal nur in halben Sätzen.
+
+**Ich bin die Kreativabteilung.** Ich kenne die Probleme aus dem Alltag, habe die Ideen und merke sofort, wenn sich
+etwas falsch anfühlt. **Die Programmierabteilung ist die KI.** Claude von Anthropic schreibt den Code, prüft ihn und erklärt
+mir, was er tut. Heraus kommt genau das, was ich brauche, und nichts, was mich aufhält.
+
+### Warum macht ein Hausmeister so etwas?
+
+Angefangen hat es mit dem Papierkram am Abend. Dann kam etwas dazu, das mir heute wichtiger ist: Ich möchte
+meine Werkzeuge besitzen und nicht nur mieten. [Unabhängigkeit und Freiheit](#meine-vision-digitale-unabhängigkeit), auch am Rechner.
+
+Und jetzt kommt der Haken. Das Werkzeug, das mir diese Freiheit gibt, macht mir Sorgen. Es schmeichelt mir.
+Es kommt aus Amerika. Und nicht einmal seine Erfinder können ganz erklären, was in ihm vorgeht. Ich benutze es
+trotzdem, jeden Tag, und ich weiß genau, wie das klingt.
+
+Darum gibt es hier zwei Dinge zu sehen: [meine Programme](#meine-programme) und [meine Zweifel](#gedanken-zur-ki). Am Ende zeige ich sogar
+jemanden an. [Mich selbst.](#und-ich-auch-ertappt-eine-selbstanzeige) `[;-)]`
 
 ---
 
@@ -333,7 +346,7 @@ erste Schritt ist schon geschafft.
 
 ## Und ich? Auch ertappt. Eine Selbstanzeige
 
-<img src="bilder/film-ertappt.svg" alt="Animierte Pixel-Bildgeschichte in vier Szenen: Die Glühbirne geht an und alle hüpfen vor Freude, dahinter raucht der Schornstein. Der Hausmeister schiebt einen vollen Einkaufswagen an seinem Gemüsebeet vorbei zur Kasse. Er schwimmt mit allen im Fluss auf einen Abgrund zu. Im Spiegel zwinkert er sich selbst zu und fragt: Und du?" width="100%">
+<img src="bilder/film-ertappt.svg" alt="Animierte Pixel-Bildgeschichte in vier Szenen: Die Glühbirne geht an und alle hüpfen vor Freude, dahinter raucht der Schornstein. Der Hausmeister schiebt einen vollen Einkaufswagen an seinem Gemüsebeet vorbei zur Kasse. Alle schwimmen im Fluss auf einen Abgrund zu, ein Motorboot prescht mit Vollgas voraus, der Hausmeister hat wenigstens einen Rettungsring. Im Spiegel zwinkert er sich selbst zu und fragt: Und du?" width="100%">
 
 > [!IMPORTANT]
 > **Diesen Abschnitt bitte nicht überspringen.** Bis hierher ging es um die anderen, das liest sich leicht.
