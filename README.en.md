@@ -146,7 +146,39 @@ Honestly, I am not there yet. For development itself I use American services suc
 
 The last goal is the biggest. I have never really warmed to any system I have met so far. So it will be one that works like my programs: clear, calm and reduced to what matters.
 
-And behind it is a dream bigger than my business: **an operating system and a network that belong to nobody and therefore to everybody.** No corporation that changes rules, raises prices or closes doors. A space where everyone can work, learn and create freely, no matter where they live and how much they earn. Linux and the open source community have shown that this is possible. My programs are meant to be a small contribution.
+And behind it is a dream bigger than my business: **an operating system and a network that belong to nobody and therefore to everybody.** At first that sounds like a crank's idea. So I will explain it the way I came to understand it myself, with a block of flats.
+
+### The house book that everyone has
+
+<img src="bilder/film-hausbuch-en.svg" alt="Animated pixel story in three scenes: in the basement of a block of flats a single person keeps the house book and secretly erases a page at night. Then every flat has its own copy, and whoever cheats is caught by the neighbours. In the end the houses turn into a glowing purple network without a centre." width="100%">
+
+Imagine a building with a hundred flats. In the basement there is a house book that records everything: who has which key, who has paid what and what has been decided. One person keeps this book alone. As long as he is honest, all is well. If he erases something at night, perhaps nobody notices. That is how most of the internet works today: one party keeps the book, and everyone else has to trust it.
+
+Now every flat gets its own copy. Each new entry is called out in the stairwell, everyone checks it, and everyone writes it down. Whoever secretly erases something in his own book now has ninety-nine other books against him. No boss is needed to convict him. The community is the authority.
+
+In 2008 somebody calling himself Satoshi Nakamoto wrote this down for money. It became Bitcoin. Who is behind the name has not been settled to this day. I don't care about prices or getting rich. To me Nakamoto is the pioneer of an idea: complete strangers can agree on something without anyone standing above them.
+
+### From landlord to caretaker
+
+What does that have to do with an operating system? Today it behaves like a landlord. It has the master key to the whole computer, changes the locks at night and calls that an update. It lets nobody look into its book.
+
+My hope is that this dependence will end one day. Programs, rules and changes will then be written in a public house book. Everyone may look inside, everyone may help develop it, and no change slips through unnoticed. My computer no longer asks a corporation whether a program is genuine. It asks the community.
+
+The operating system will not disappear completely, because somebody has to look after the screen, the keyboard and the memory. But it shrinks from landlord to caretaker. And that is a job I know. `[;-)]`
+
+Part of this already exists. At Debian, one of the big free Linux systems, new software packages have had to be [reproducible byte for byte](https://itsfoss.com/news/debian-makes-reproducible-builds-mandatory/) since May 2026. That lets anyone check for themselves whether the finished program really contains only what is in the open blueprint.
+
+### Where the dream still gets stuck
+
+**Nothing is impossible to forge.** Bitcoin is only secure as long as [the majority of the computing power stays honest](https://www.strategy.com/media/articles/bitcoin-whitepaper). And that is exactly where [four pools now bundle more than 70 percent](https://cryptoslate.com/bitcoin-mining-pools-in-2026-hashrate-consolidation-is-creating-a-two-tier-market-and-smaller-miners-are-feeling-it/). The code has had a nasty bug as well: in 2010 it created [184 billion bitcoins out of thin air](https://en.bitcoin.it/wiki/CVE-2010-5139). What saved the day was people who paid attention and fixed the bug within hours.
+
+**Verified does not mean true.** If a hundred neighbours copy the same wrong meter reading, it is wrong in the book a hundred times. The community can prove that nothing has been changed. Whether it was right in the first place still has to be checked by somebody who goes down to the basement.
+
+**Not everything belongs in the stairwell.** My customers' names, keys and addresses have no place in a public book. At most a fingerprint may go in, one that reveals whether something has been changed but not what it says.
+
+**It isn't free either.** By some estimates Bitcoin alone uses [up to 0.8 percent of the world's electricity](https://www.theblock.co/amp/post/383997/2026-bitcoin-mining-outlook). Not every community needs that much effort. But if you want independence, you have to talk about its price as well.
+
+So is it a dream or nonsense? The individual building blocks exist. Whether they will ever become a whole house, I don't know. But in 1991 Linux was just a student's hobby too, and today it runs a large part of the internet. My programs are meant to be a small contribution to more people looking into the book for themselves again.
 
 ---
 

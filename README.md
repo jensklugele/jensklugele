@@ -186,10 +186,62 @@ richtig warm geworden. Also wird es eins, das sich so bedient wie meine Programm
 ruhig und auf das Wesentliche gebracht.
 
 Und dahinter steht ein Traum, der größer ist als mein Betrieb: **ein Betriebssystem und ein Netz,
-die niemandem gehören und darum allen.** Kein Konzern, der Regeln ändert, Preise erhöht oder
-Türen schließt. Ein Raum, in dem jeder frei arbeiten, lernen und gestalten kann, egal wo er lebt
-und wie viel er verdient. Linux und die Open-Source-Gemeinschaft haben gezeigt, dass das möglich ist.
-Meine Programme sollen ein kleiner Beitrag dazu sein.
+die niemandem gehören und darum allen.** Das klingt erst einmal nach Spinnerei. Deshalb erkläre ich es so,
+wie ich es selbst verstanden habe, nämlich an einem Mietshaus.
+
+### Das Hausbuch, das jeder hat
+
+<img src="bilder/film-hausbuch.svg" alt="Animierte Pixel-Bildgeschichte in drei Szenen: Im Keller eines Mietshauses führt ein Einzelner das Hausbuch und radiert nachts heimlich eine Seite weg. Dann hat jede Wohnung ihr eigenes Exemplar, und wer schummelt, wird von den Nachbarn erwischt. Am Ende wird aus den Häusern ein leuchtendes lila Netz ohne Mittelpunkt." width="100%">
+
+Stell dir ein Haus mit hundert Wohnungen vor. Im Keller liegt ein Hausbuch, in dem alles steht: wer welchen
+Schlüssel hat, wer was bezahlt hat und was beschlossen wurde. Dieses Buch führt einer allein. Solange er ehrlich
+ist, geht das gut. Radiert er nachts etwas weg, merkt es vielleicht niemand. So funktioniert heute das meiste im
+Netz: Einer führt das Buch, und alle anderen müssen ihm vertrauen.
+
+Jetzt bekommt jede Wohnung ihr eigenes Exemplar. Jeder neue Eintrag wird im Treppenhaus ausgerufen, alle prüfen ihn,
+und alle schreiben ihn auf. Wer nun heimlich in seinem Buch radiert, hat neunundneunzig andere Bücher gegen sich.
+Es braucht keinen Chef, der ihn überführt. Die Hausgemeinschaft ist die Instanz.
+
+Für Geld hat das im Jahr 2008 jemand aufgeschrieben, der sich Satoshi Nakamoto nannte. Daraus wurde der Bitcoin. Wer
+dahintersteckt, ist bis heute nicht geklärt. Mir geht es dabei nicht um Kurse und nicht ums Reichwerden. Für mich ist
+Nakamoto der Vorreiter eines Gedankens: Wildfremde Menschen können sich auf etwas einigen, ohne dass einer über ihnen steht.
+
+### Vom Hausherrn zum Hausmeister
+
+Was hat das mit einem Betriebssystem zu tun? Heute benimmt es sich wie ein Hausherr. Es hat den Generalschlüssel für
+den ganzen Rechner, tauscht nachts die Schlösser aus und nennt das Update. In sein Buch lässt es niemanden schauen.
+
+Meine Hoffnung ist, dass diese Abhängigkeit eines Tages endet. Programme, Regeln und Änderungen stehen dann in einem öffentlichen
+Hausbuch. Jeder darf hineinsehen, jeder darf mitentwickeln, und keine Änderung rutscht unbemerkt durch. Mein Rechner
+fragt nicht mehr einen Konzern, ob ein Programm echt ist. Er fragt die Gemeinschaft.
+
+Ganz verschwinden wird das Betriebssystem dadurch nicht, denn irgendjemand muss Bildschirm, Tastatur und Speicher
+bedienen. Aber es schrumpft vom Hausherrn zum Hausmeister. Und damit kenne ich mich aus. `[;-)]`
+
+Ein Stück davon gibt es schon. Bei Debian, einem der großen freien Linux-Systeme, müssen sich neue Programmpakete seit Mai 2026
+[Byte für Byte nachbauen lassen](https://itsfoss.com/news/debian-makes-reproducible-builds-mandatory/). So kann jeder selbst prüfen, ob in dem fertigen Programm wirklich nur das steckt,
+was im offenen Bauplan steht.
+
+### Wo der Traum noch hakt
+
+**Unfälschbar ist nichts.** Bitcoin ist nur so lange sicher, wie [die Mehrheit der Rechenleistung ehrlich bleibt](https://www.strategy.com/media/articles/bitcoin-whitepaper).
+Und ausgerechnet dort bündeln inzwischen [vier Zusammenschlüsse über 70 Prozent](https://cryptoslate.com/bitcoin-mining-pools-in-2026-hashrate-consolidation-is-creating-a-two-tier-market-and-smaller-miners-are-feeling-it/). Auch der Code hatte schon einen
+bösen Fehler: 2010 entstanden durch ihn [184 Milliarden Bitcoin aus dem Nichts](https://en.bitcoin.it/wiki/CVE-2010-5139). Gerettet haben das Menschen, die
+hingesehen und den Fehler innerhalb weniger Stunden behoben haben.
+
+**Geprüft heißt nicht wahr.** Wenn hundert Nachbarn denselben falschen Zählerstand abschreiben, steht er hundertmal falsch
+im Buch. Die Gemeinschaft kann beweisen, dass nichts verändert wurde. Ob es von Anfang an stimmte, muss trotzdem einer
+nachsehen, der in den Keller geht.
+
+**Nicht alles gehört ins Treppenhaus.** Namen, Schlüssel und Adressen meiner Kunden haben in einem öffentlichen Buch nichts
+verloren. Hinein darf höchstens ein Fingerabdruck, der verrät, ob etwas verändert wurde, aber nicht, was darin steht.
+
+**Umsonst ist es auch nicht.** Allein der Bitcoin verbraucht nach Schätzungen [bis zu 0,8 Prozent des Stroms auf der Welt](https://www.theblock.co/amp/post/383997/2026-bitcoin-mining-outlook).
+So viel Aufwand braucht nicht jede Gemeinschaft. Aber wer Unabhängigkeit will, muss auch über ihren Preis reden.
+
+Ist das nun ein Traum oder Unsinn? Die einzelnen Bausteine gibt es. Ob daraus je ein ganzes Haus wird, weiß ich nicht. Aber
+Linux war 1991 auch nur das Hobby eines Studenten, und heute läuft ein großer Teil des Internets damit. Meine Programme sollen ein kleiner Beitrag
+dazu sein, dass wieder mehr Leute selbst ins Buch schauen.
 
 ---
 
