@@ -72,9 +72,9 @@ So there are two things to see here: [my programs](#my-programs) and [my doubts]
 <a href="https://github.com/jensklugele/hausmeister-hero/blob/main/README.en.md"><img src="bilder/hero-titel.png" alt="Hausmeister Hero title screen"></a>
 
 ### [Hausmeister Hero](https://github.com/jensklugele/hausmeister-hero/blob/main/README.en.md)
-**A pixel jump'n'run from a caretaker's daily life.** Rats, graffiti sprayers, pigeons and a water hose in a foul mood. Four characters from the real team, five levels, one final boss in the boiler room. Runs right in your browser.
+**A pixel jump'n'run from a caretaker's daily life.** Rats, graffiti sprayers, pigeons and a water hose in a foul mood. And a rat king who has stolen the master key to the whole city. Runs right in your browser.
 
-`Playable` · `World 2 in the works`
+`Playable to the credits` · `Runs in the browser`
 
 </td>
 <td width="50%" valign="top">
@@ -142,11 +142,15 @@ Honestly, I am not there yet. For development itself I use American services suc
 - [x] Business mailboxes with a German provider
 - [x] My own mail app with local AI
 - [ ] Goodbye to Microsoft and other US programs in the office
-- [ ] A Linux of my own, designed to suit me
+- [ ] A free Linux that suits me
 
-The last goal is the biggest. I have never really warmed to any system I have met so far. So it will be one that works like my programs: clear, calm and reduced to what matters.
+The last goal is the biggest. I have never really warmed to any system I have met so far. What I would like best is one that works like my programs: clear, calm and reduced to what matters.
 
-And behind it is a dream bigger than my business: **an operating system and a network that belong to nobody and therefore to everybody.** At first that sounds like a crank's idea. So I will explain it the way I came to understand it myself, with a block of flats.
+And behind it is a dream bigger than my business: **an operating system and a network that belong to nobody and therefore to everybody.**
+
+Let me say one thing right away: I am not the one building this. I am the wrong person for that. It is a thought and a question at the same time. Many people probably had it before me. Perhaps somebody has been working on it for years and I just haven't heard of it yet. I hope the community will bring something like it to life one day, exactly this, something similar or something completely different, and that I get to watch. Does it make any sense at all? [I would love to talk about that.](#so-what-do-you-think)
+
+At first it sounds like a crank's idea. So I will explain it the way I came to understand it myself, with a block of flats.
 
 ### The house book that everyone has
 
@@ -158,6 +162,20 @@ Now every flat gets its own copy. Each new entry is called out in the stairwell,
 
 In 2008 somebody calling himself Satoshi Nakamoto wrote this down for money. It became Bitcoin. Who is behind the name has not been settled to this day. I don't care about prices or getting rich. To me Nakamoto is the pioneer of an idea: complete strangers can agree on something without anyone standing above them.
 
+### Why is there always somebody in the middle?
+
+In Germany, anyone buying a house goes to a notary. Buyer and seller may like each other a lot, but they don't do the deal on their own. The most important ingredient is missing: trust. So you put somebody in the middle whom both sides believe. For money it is the bank, for land the land registry, on the internet the platform. And whoever stands in the middle has power.
+
+What if that middle were no longer needed? Not because people have suddenly become better, but because everyone sees the same thing. If anyone can check, nobody has to believe. There is still control, but it is the same for everyone and belongs to no one in particular. Nobody stands above the community. Bitcoin has shown since 2009 that something like this can work: [a successful majority takeover](https://www.bitcoin.com/de/get-started/blockchain-tech/infrastructure/51-percent-attack/) has not happened there to this day.
+
+You can take the idea further:
+
+- **Land registry.** Who owns what, since when, and has anything been changed? Sweden has already [tried this with a shared house book](https://www.netzwoche.ch/news/2016-06-20/schweden-integriert-blockchain-beim-grundbuchamt).
+- **World knowledge.** On Wikipedia, volunteers write down together what humanity knows. It belongs to no corporation and works anyway.
+- **Medicine.** What doctors have learned about an illness should help everyone. Who the patient was is nobody's business.
+
+To me that leads to a simple rule: **knowledge should be free, people should be protected.** Freedom of data and protection of data are not enemies. Today it is often the other way round: knowledge sits behind a paywall, and people lie wide open.
+
 ### From landlord to caretaker
 
 What does that have to do with an operating system? On most computers it behaves like a landlord today. It has the master key to the whole computer, changes the locks at night and calls that an update. It lets nobody look into its book.
@@ -168,6 +186,24 @@ The operating system will not disappear completely, because somebody has to look
 
 Part of this already exists. At Debian, one of the big free Linux systems, new software packages have had to be [reproducible byte for byte](https://itsfoss.com/news/debian-makes-reproducible-builds-mandatory/) since May 2026. That lets anyone check for themselves whether the finished program really contains only what is in the open blueprint.
 
+### What my computer has to do with it
+
+In future I would like to run AI at home. Not to show off. I have not written an AI and I never will. For me it is about time. In the office it already takes a lot off my hands: preparing invoices, sorting mail, writing reports, turning dictation into proper sentences. Every hour the paperwork doesn't get is mine again.
+
+And as a small business I want to keep up. Labour is getting more expensive, and a lot is regulated from above. The German minimum wage rises [to 14.60 euros on 1 January 2027](https://www.dgb.de/schwerpunkt/mindestlohn/++co++916083ea-bd10-11e4-93f3-52540023ef1a). That protects people who would otherwise earn too little, and rightly so. But something is missing for me: good work should pay off again, instead of someone deciding beforehand what it has to be worth. In East Germany wages and prices were set from above. It did the country no good.
+
+So my next step is a computer strong enough for the job, probably a Mac. Yes, America again. I can see the contradiction myself. But what runs on it and what happens with it will be up to me.
+
+Now imagine that not one person does this, but thousands. Everyone shares a bit of their computer when they don't need it. Then the AI no longer sits in a hall owned by a corporation, but in many living rooms, workshops and offices. My share makes me freer, and all the shares together make us a community.
+
+I came up with a formula for that. At first there was an equals sign everywhere: work equals chip equals time equals money. That isn't right, because a chip is not free time yet. But one turns into the other, and in the end it goes round in a circle:
+
+<img src="bilder/formel-en.svg" alt="Animated cycle: chips and power become computing power, with it AI takes over work, free time comes out, new things grow from it, that becomes currency, and part of it buys the next chip." width="100%">
+
+In plain words: I buy a computer. It takes work off my hands. That gives me time. With that time I do something new. That is worth something. And one day it pays for the next computer. Whether that value will then be called euros, bitcoin or computing time that people swap with each other, only the good Lord knows.
+
+There is one place where the circle can break, and it matters: time saved does not automatically belong to the person who saved it. If the machine belongs to somebody else, the time usually does too. That is exactly why it should stand in many places.
+
 ### Where the dream still gets stuck
 
 **Nothing is impossible to forge.** Bitcoin is only secure as long as [the majority of the computing power stays honest](https://www.strategy.com/media/articles/bitcoin-whitepaper). And that is exactly where [four pools now bundle more than 70 percent](https://cryptoslate.com/bitcoin-mining-pools-in-2026-hashrate-consolidation-is-creating-a-two-tier-market-and-smaller-miners-are-feeling-it/). The code has had a nasty bug as well: in 2010 it created [184 billion bitcoins out of thin air](https://en.bitcoin.it/wiki/CVE-2010-5139). What saved the day was people who paid attention and fixed the bug within hours.
@@ -176,9 +212,27 @@ Part of this already exists. At Debian, one of the big free Linux systems, new s
 
 **Not everything belongs in the stairwell.** My customers' names, keys and addresses have no place in a public book. At most a fingerprint may go in, one that reveals whether something has been changed but not what it says.
 
+Then there is the law: a right to have something deleted sits badly with a book that never forgets. The European data protection authorities have written [guidelines of their own](https://edpb.europa.eu/documents/guideline/guidelines-022025-on-processing-of-personal-data-through-blockchain_en) on this.
+
+**The person in the middle does more than stamp paper.** A notary also explains what you are signing and looks after the one who knows less. A book doesn't. So we won't get by entirely without such people, but perhaps with less power in one pair of hands.
+
+**Many small computers are not one big one yet.** There are already AI models that learned over the internet on scattered machines. But [a thousand times less computing work](https://epoch.ai/gradient-updates/how-far-can-decentralized-training-over-the-internet-scale) went into them than into the big ones. Using finished models at home, on the other hand, already works today.
+
 **It isn't free either.** By some estimates Bitcoin alone uses [up to 0.8 percent of the world's electricity](https://www.theblock.co/amp/post/383997/2026-bitcoin-mining-outlook). Not every community needs that much effort. But if you want independence, you have to talk about its price as well.
 
 So is it a dream or nonsense? The individual building blocks exist. Whether they will ever become a whole house, I don't know. But in 1991 Linux was just a student's hobby too, and today it runs a large part of the internet. My programs are meant to be a small contribution to more people looking into the book for themselves again.
+
+### So what do you think?
+
+I didn't get to all of this on my own. I had been leaning in this direction for a long time, but I was stuck and couldn't think my way out. Then came good conversations with Philipp. He sees some things differently, and with a few of them I had to nod straight away, because they are simply logical. Thank you for that.
+
+Conversations like that are rare. I know many people who play around with AI and make pictures. But I hardly know anyone who seriously asks what it does to us and what we could do with it. That is a pity. Perhaps only a few will understand what I am getting at here. I would be all the happier about those few.
+
+So this is an open question. Does something like this already exist? Are you perhaps even working on it? Or is it nonsense, and if so, why?
+
+<p align="center"><a href="https://github.com/jensklugele/jensklugele/issues/1"><img src="https://img.shields.io/badge/Dream%20or%20nonsense%3F-Join%20the%20talk-7c3aed?style=for-the-badge&labelColor=0d0614" alt="Dream or nonsense? Join the talk"></a></p>
+
+<sub>You need a free GitHub account to write, anyone can read. German or English, both are fine.</sub>
 
 ---
 
@@ -242,7 +296,9 @@ With AI we are standing at the point the others had already passed. At least I h
 
 And while I am writing this, I notice how fast it is all moving. Not long ago, asking an AI the right question was a small science of its own. There were courses for it and lists of magic words. Today I mumble half a sentence, only hint at the rest, and it understands me anyway. Sometimes it feels as if it could read my mind, commas included. Without that, the projects on this page would not exist at all. `[o_O]`
 
-That kind of thing easily goes to your head. You talk a little, a finished program appears, and suddenly you feel like a great programmer. I know the feeling, and I don't trust it. Shouting from the sidelines is not the same as scoring a goal. With Kontor, the ideas come from me. The AI does the work. And it can only do that thanks to clever people who spent decades on the research, and thanks to everyone whose texts and programs it learned from. The applause belongs to them first.
+That kind of thing easily goes to your head. You talk a little, a finished program appears, and suddenly you feel like a great programmer. I know the feeling, and I don't trust it. Shouting from the sidelines is not the same as scoring a goal. With Kontor, the ideas come from me. The AI does the work. And it can only do that thanks to clever people who spent decades on the research, and thanks to everyone whose texts and programs it learned from.
+
+<img src="bilder/applaus-en.svg" alt="The applause belongs to them first. Animated yellow LED sign, a colourful pixel audience claps in front of it in a shower of confetti." width="100%">
 
 But this very ability has two sides. The AI picks up my ideas, sometimes understands them better than I do, and takes them further. But what if an idea is aimed against people? That is when I get a queasy feeling. All I want is to get the paperwork off my back. But I could just as well be the mad professor from the movies, tinkering with something very different in his basement. Nuclear fission still took a laboratory and some of the brightest minds of their time. Here a sofa and an idea will do, and anyone can sit on a sofa. A few safeguards are built in, but whether they always hold, I don't know. Where is this going?
 

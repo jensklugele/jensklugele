@@ -87,10 +87,10 @@ gibt Aufträge mit allen Kundendaten direkt an Kontor weiter. Oben im Banner dre
 
 ### [Hausmeister Hero](https://github.com/jensklugele/hausmeister-hero)
 **Pixel-Jump'n'Run aus dem Hausmeister-Alltag.** Ratten, Sprayer, Tauben und ein Wasserschlauch mit
-schlechter Laune. Vier Figuren aus dem echten Team, fünf Level, ein Endboss im Heizungskeller.
+schlechter Laune. Und ein Rattenkönig, der den Generalschlüssel der Stadt geklaut hat.
 Läuft direkt im Browser.
 
-`Spielbar` · `Welt 2 in Entwicklung`
+`Durchspielbar bis zum Abspann` · `Läuft im Browser`
 
 </td>
 <td width="50%" valign="top">
@@ -179,15 +179,21 @@ gehören nicht dorthin, und der Weg geht Schritt für Schritt weiter:
 - [x] Geschäftspostfächer bei einem deutschen Anbieter
 - [x] Eigenes Mailprogramm mit lokaler KI
 - [ ] Abschied von Microsoft und anderen US-Programmen im Büroalltag
-- [ ] Ein eigenes Linux, so gestaltet, dass es zu mir passt
+- [ ] Ein freies Linux, das zu mir passt
 
 Das letzte Ziel ist das größte. Mit keinem System, das ich bisher kennengelernt habe, bin ich
-richtig warm geworden. Also wird es eins, das sich so bedient wie meine Programme: klar,
+richtig warm geworden. Am liebsten wäre mir eins, das sich so bedient wie meine Programme: klar,
 ruhig und auf das Wesentliche gebracht.
 
 Und dahinter steht ein Traum, der größer ist als mein Betrieb: **ein Betriebssystem und ein Netz,
-die niemandem gehören und darum allen.** Das klingt erst einmal nach Spinnerei. Deshalb erkläre ich es so,
-wie ich es selbst verstanden habe, nämlich an einem Mietshaus.
+die niemandem gehören und darum allen.**
+
+Eins gleich vorweg: Das baue nicht ich. Dafür bin ich der Falsche. Es ist ein Gedanke und zugleich eine Frage. Wahrscheinlich
+hatten ihn viele schon vor mir. Vielleicht arbeitet längst jemand daran, und ich kenne es nur noch nicht. Ich hoffe, dass die
+Gemeinschaft so etwas eines Tages entstehen lässt, genau so, so ähnlich oder ganz anders, und dass ich dabei zusehen darf.
+Ob das überhaupt Sinn ergibt? [Darüber würde ich gern reden.](#und-was-meinst-du)
+
+Es klingt erst einmal nach Spinnerei. Deshalb erkläre ich es so, wie ich es selbst verstanden habe, nämlich an einem Mietshaus.
 
 ### Das Hausbuch, das jeder hat
 
@@ -206,6 +212,26 @@ Für Geld hat das im Jahr 2008 jemand aufgeschrieben, der sich Satoshi Nakamoto 
 dahintersteckt, ist bis heute nicht geklärt. Mir geht es dabei nicht um Kurse und nicht ums Reichwerden. Für mich ist
 Nakamoto der Vorreiter eines Gedankens: Wildfremde Menschen können sich auf etwas einigen, ohne dass einer über ihnen steht.
 
+### Warum steht da immer einer in der Mitte?
+
+Wer ein Haus kauft, geht zum Notar. Käufer und Verkäufer können sich noch so sympathisch sein, das Geschäft machen sie nicht
+allein. Es fehlt die wichtigste Zutat, nämlich Vertrauen. Also stellt man jemanden in die Mitte, dem beide trauen. Beim Geld ist es die Bank,
+beim Grundstück das Grundbuchamt, im Netz die Plattform. Und wer in der Mitte steht, hat Macht.
+
+Was wäre, wenn man diese Mitte gar nicht mehr brauchte? Nicht, weil die Menschen plötzlich besser geworden sind, sondern weil alle
+dasselbe sehen. Wenn jeder nachschauen kann, muss keiner mehr glauben. Kontrolle gibt es dann immer noch, aber sie gilt für jeden
+gleich, und sie gehört keinem allein. Über der Gemeinschaft steht niemand. Bitcoin zeigt seit 2009, dass so etwas funktionieren kann:
+[Eine erfolgreiche Übernahme durch eine Mehrheit](https://www.bitcoin.com/de/get-started/blockchain-tech/infrastructure/51-percent-attack/) hat es dort bis heute nicht gegeben.
+
+Das lässt sich weiterdenken:
+
+- **Grundbuch.** Wem gehört was, seit wann, und wurde etwas geändert? Schweden hat das [mit so einem Hausbuch für alle schon erprobt](https://www.netzwoche.ch/news/2016-06-20/schweden-integriert-blockchain-beim-grundbuchamt).
+- **Weltwissen.** Bei Wikipedia schreiben Freiwillige gemeinsam auf, was die Menschheit weiß. Das gehört keinem Konzern und funktioniert trotzdem.
+- **Medizin.** Was Ärzte über eine Krankheit gelernt haben, sollte allen helfen. Wer der Patient war, geht niemanden etwas an.
+
+Daraus wird für mich eine einfache Regel: **Wissen soll frei sein, Menschen sollen geschützt sein.** Datenfreiheit und Datenschutz sind
+keine Gegner. Heute ist es oft genau andersherum: Das Wissen liegt hinter einer Bezahlschranke, und die Menschen liegen offen da.
+
 ### Vom Hausherrn zum Hausmeister
 
 Was hat das mit einem Betriebssystem zu tun? Auf den meisten Rechnern benimmt es sich heute wie ein Hausherr. Es hat den Generalschlüssel für
@@ -222,6 +248,36 @@ Ein Stück davon gibt es schon. Bei Debian, einem der großen freien Linux-Syste
 [Byte für Byte nachbauen lassen](https://itsfoss.com/news/debian-makes-reproducible-builds-mandatory/). So kann jeder selbst prüfen, ob in dem fertigen Programm wirklich nur das steckt,
 was im offenen Bauplan steht.
 
+### Was mein Rechner damit zu tun hat
+
+Ich möchte KI in Zukunft bei mir zu Hause laufen lassen. Nicht, um damit anzugeben. Ich habe keine KI geschrieben und werde auch
+keine schreiben. Mir geht es um Zeit. Im Büro nimmt sie mir schon heute vieles ab: Rechnungen vorbereiten, Post sortieren,
+Protokolle schreiben, Diktiertes in sauberes Deutsch bringen. Jede Stunde, die der Papierkram nicht bekommt, ist wieder meine.
+
+Und ich möchte als kleiner Betrieb mithalten können. Arbeit wird teurer, und vieles wird von oben geregelt. Der Mindestlohn steigt
+[am 1. Januar 2027 auf 14,60 Euro](https://www.dgb.de/schwerpunkt/mindestlohn/++co++916083ea-bd10-11e4-93f3-52540023ef1a). Das schützt Leute, die sonst zu wenig bekämen, und das ist richtig so. Aber mir fehlt dabei etwas:
+dass sich gute Leistung wieder lohnt, statt dass vorher feststeht, was sie wert zu sein hat. In der DDR wurden Löhne und Preise von oben
+festgelegt. Gutgetan hat ihr das nicht.
+
+Mein nächster Schritt ist darum ein Rechner, der stark genug dafür ist, wahrscheinlich ein Mac. Ja, schon wieder Amerika. Den
+Widerspruch sehe ich selbst. Aber was darauf läuft und was damit passiert, bestimme dann ich.
+
+Jetzt stell dir vor, das macht nicht einer, sondern Tausende. Jeder gibt von seinem Rechner etwas ab, wenn er ihn gerade nicht braucht.
+Dann steht die KI nicht in einer Halle, die einem Konzern gehört, sondern in vielen Wohnzimmern, Werkstätten und Büros. Mein Beitrag macht
+mich freier, und alle Beiträge zusammen machen uns zu einer Gemeinschaft.
+
+Dafür habe ich mir eine Formel ausgedacht. Erst stand da überall ein Gleichheitszeichen: Arbeit ist gleich Chip ist gleich Zeit ist gleich
+Geld. Das stimmt so nicht, denn ein Chip ist noch keine Freizeit. Aber das eine wird zum anderen, und am Ende geht es im Kreis:
+
+<img src="bilder/formel.svg" alt="Animierter Kreislauf: Chip und Strom werden zu Rechenleistung, damit nimmt die KI Arbeit ab, dabei kommt freie Zeit heraus, daraus entsteht Neues, daraus wird Währung, und ein Teil davon kauft den nächsten Chip." width="100%">
+
+Ganz einfach gesagt: Ich kaufe einen Rechner. Er nimmt mir Arbeit ab. Dadurch habe ich Zeit. Mit der Zeit mache ich etwas Neues. Das ist
+etwas wert. Und davon kaufe ich irgendwann den nächsten Rechner. Ob dieser Wert dann Euro heißt, Bitcoin oder
+Rechenzeit, die man untereinander tauscht, das weiß nur der liebe Gott.
+
+An einer Stelle kann der Kreis reißen, und die ist wichtig: Gesparte Zeit gehört nicht automatisch dem, der sie gespart hat. Wenn die
+Maschine einem anderen gehört, gehört ihm meistens auch die Zeit. Genau deshalb sollte sie bei vielen stehen.
+
 ### Wo der Traum noch hakt
 
 **Unfälschbar ist nichts.** Bitcoin ist nur so lange sicher, wie [die Mehrheit der Rechenleistung ehrlich bleibt](https://www.strategy.com/media/articles/bitcoin-whitepaper).
@@ -236,12 +292,37 @@ nachsehen, der in den Keller geht.
 **Nicht alles gehört ins Treppenhaus.** Namen, Schlüssel und Adressen meiner Kunden haben in einem öffentlichen Buch nichts
 verloren. Hinein darf höchstens ein Fingerabdruck, der verrät, ob etwas verändert wurde, aber nicht, was darin steht.
 
+Dazu kommt das Recht: Wer verlangen darf, dass etwas gelöscht wird, passt schlecht zu einem Buch, das nichts vergisst. Die
+europäischen Datenschützer haben dazu [eigene Leitlinien](https://edpb.europa.eu/documents/guideline/guidelines-022025-on-processing-of-personal-data-through-blockchain_en) geschrieben.
+
+**Der in der Mitte kann mehr als stempeln.** Ein Notar erklärt auch, was man da unterschreibt, und passt auf den auf, der weniger
+Ahnung hat. Ein Buch macht das nicht. Ganz ohne solche Menschen wird es also nicht gehen, aber vielleicht mit weniger Macht in einer Hand.
+
+**Viele kleine Rechner sind noch kein großer.** Es gibt schon KI-Modelle, die übers Internet auf verteilten Rechnern gelernt haben. Dahinter steckte
+aber [tausendmal weniger Rechenarbeit](https://epoch.ai/gradient-updates/how-far-can-decentralized-training-over-the-internet-scale) als hinter den großen. Fertige Modelle zu Hause benutzen, das geht dagegen heute schon.
+
 **Umsonst ist es auch nicht.** Allein der Bitcoin verbraucht nach Schätzungen [bis zu 0,8 Prozent des Stroms auf der Welt](https://www.theblock.co/amp/post/383997/2026-bitcoin-mining-outlook).
 So viel Aufwand braucht nicht jede Gemeinschaft. Aber wer Unabhängigkeit will, muss auch über ihren Preis reden.
 
 Ist das nun ein Traum oder Unsinn? Die einzelnen Bausteine gibt es. Ob daraus je ein ganzes Haus wird, weiß ich nicht. Aber
 Linux war 1991 auch nur das Hobby eines Studenten, und heute läuft ein großer Teil des Internets damit. Meine Programme sollen ein kleiner Beitrag
 dazu sein, dass wieder mehr Leute selbst ins Buch schauen.
+
+### Und was meinst du?
+
+Auf manches davon bin ich nicht allein gekommen. Die Richtung hatte ich schon länger im Kopf, aber ich steckte fest und konnte mich nicht
+herausdenken. Dann kamen gute Gespräche mit Philipp. Er sieht manches anders als ich, und bei einigem musste ich sofort nicken, weil es
+einfach logisch ist. Danke dafür.
+
+Solche Gespräche sind selten. Ich kenne viele, die mit KI herumspielen und Bilder machen. Aber ich kenne kaum jemanden, der sich
+ernsthaft damit auseinandersetzt, was sie mit uns macht und was wir mit ihr machen könnten. Das ist schade. Vielleicht verstehen auch
+nur wenige, worauf ich hier hinauswill. Umso mehr würde ich mich über die wenigen freuen.
+
+Darum ist das hier eine offene Frage. Gibt es so etwas schon? Arbeitest du vielleicht sogar daran? Oder ist es Unsinn, und wenn ja, warum?
+
+<p align="center"><a href="https://github.com/jensklugele/jensklugele/issues/1"><img src="https://img.shields.io/badge/Traum%20oder%20Unsinn%3F-Hier%20mitreden-7c3aed?style=for-the-badge&labelColor=0d0614" alt="Traum oder Unsinn? Hier mitreden"></a></p>
+
+<sub>Zum Schreiben braucht man ein kostenloses GitHub-Konto, lesen kann jeder. Deutsch oder Englisch, beides ist recht.</sub>
 
 ---
 
@@ -361,7 +442,9 @@ So etwas steigt einem leicht zu Kopf. Man erzählt ein bisschen, am Ende steht e
 schon fühlt man sich wie ein großer Programmierer. Ich kenne das Gefühl, und ich traue ihm nicht. Wer am
 Spielfeldrand hineinruft, hat noch kein Tor geschossen. Bei Kontor kommen die Ideen von mir. Die Arbeit
 macht die KI. Und dass sie das kann, verdankt sie klugen Leuten, die über Jahrzehnte daran geforscht
-haben, und all den Menschen, aus deren Texten und Programmen sie gelernt hat. Der Applaus gehört zuerst ihnen.
+haben, und all den Menschen, aus deren Texten und Programmen sie gelernt hat.
+
+<img src="bilder/applaus.svg" alt="Der Applaus gehört zuerst ihnen. Animierte gelbe Leuchtschrift, davor klatscht ein buntes Pixel-Publikum im Konfettiregen." width="100%">
 
 Nur hat genau diese Fähigkeit zwei Seiten. Die KI greift meine Ideen auf, versteht sie manchmal besser als
 ich und spinnt sie weiter. Was aber, wenn eine Idee sich gegen Menschen richtet? Da wird mir mulmig. Ich
