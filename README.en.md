@@ -218,9 +218,9 @@ Maybe it will be fine. But "it'll be fine" would also have looked good on the fi
 
 ---
 
-## Self-indictment
+## And me? Guilty as charged. A self-indictment
 
-<img src="bilder/dos-selbstanzeige-en.svg" alt="Green DOS screen with a mirror: self-indictment of the caretaker. Uses AI every day: yes. Knows the flip side: yes. Carries on anyway: yes. Benefits the most: himself. Mitigating circumstances: none claimed. Skip: out of order" width="100%">
+<img src="bilder/film-ertappt-en.svg" alt="Animated pixel story in four scenes: the light bulb comes on and everyone jumps for joy while a chimney smokes behind them. The caretaker pushes a full shopping trolley past his vegetable patch to the checkout. He swims with everyone in the river towards a precipice. In the mirror he winks at himself and asks: and you?" width="100%">
 
 > [!IMPORTANT]
 > **Please don't skip this section.** So far it was about other people, and that is easy reading. From here on it is about me.
@@ -232,6 +232,8 @@ Maybe it will be fine. But "it'll be fine" would also have looked good on the fi
 **Count 3: I preach independence and shop in America.** All of this is written with Claude, an AI from America. On GitHub, also America. My database is in Frankfurt, but it runs on Amazon's technology. For me, Claude is the best model right now, and unfortunately it doesn't come from Leipzig. So I rave about the home-grown vegetable patch while standing at the checkout with a full trolley. `[$_$]` There is hardly anything I wish for as much as independence and freedom. Maybe it will remain an illusion. I am sticking with it anyway. In my mail program an AI from France is already at work, right on my own computer. It is a small patch, but it is mine.
 
 **Count 4: I don't know either.** I am not a scientist and not a judge. I see something, but I don't know how it will end. Nobody does, not even the one who talks the loudest.
+
+<img src="bilder/dos-selbstanzeige-en.svg" alt="Green DOS screen with a mirror: self-indictment of the caretaker. Uses AI every day: yes. Knows the flip side: yes. Carries on anyway: yes. Benefits the most: himself. Mitigating circumstances: none claimed. Skip: out of order" width="100%">
 
 ### This is not a lament
 

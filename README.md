@@ -331,9 +331,9 @@ erste Schritt ist schon geschafft.
 
 ---
 
-## Selbstanzeige
+## Und ich? Auch ertappt. Eine Selbstanzeige
 
-<img src="bilder/dos-selbstanzeige.svg" alt="Grüner DOS-Bildschirm mit einem Spiegel: Selbstanzeige gegen den Hausmeister. Nutzt die KI jeden Tag: ja. Kennt die Kehrseite: ja. Macht trotzdem weiter: ja. Hat am meisten davon: er selbst. Mildernde Umstände: keine beantragt. Überspringen: außer Betrieb" width="100%">
+<img src="bilder/film-ertappt.svg" alt="Animierte Pixel-Bildgeschichte in vier Szenen: Die Glühbirne geht an und alle hüpfen vor Freude, dahinter raucht der Schornstein. Der Hausmeister schiebt einen vollen Einkaufswagen an seinem Gemüsebeet vorbei zur Kasse. Er schwimmt mit allen im Fluss auf einen Abgrund zu. Im Spiegel zwinkert er sich selbst zu und fragt: Und du?" width="100%">
 
 > [!IMPORTANT]
 > **Diesen Abschnitt bitte nicht überspringen.** Bis hierher ging es um die anderen, das liest sich leicht.
@@ -360,6 +360,8 @@ eigenen Rechner. Das ist ein kleines Beet, aber es ist meins.
 
 **Punkt 4: Ich weiß es auch nicht.** Ich bin kein Forscher und kein Richter. Ich sehe etwas, aber ich weiß
 nicht, wie es ausgeht. Das weiß niemand, auch der nicht, der am lautesten redet.
+
+<img src="bilder/dos-selbstanzeige.svg" alt="Grüner DOS-Bildschirm mit einem Spiegel: Selbstanzeige gegen den Hausmeister. Nutzt die KI jeden Tag: ja. Kennt die Kehrseite: ja. Macht trotzdem weiter: ja. Hat am meisten davon: er selbst. Mildernde Umstände: keine beantragt. Überspringen: außer Betrieb" width="100%">
 
 ### Das ist kein Klagelied
 
