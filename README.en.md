@@ -1,0 +1,268 @@
+<div align="center">
+
+<img src="bilder/banner-en.svg" alt="Jens Kutzscher, JK Soft, ideas from the trades, Leipzig" width="100%">
+
+# Jens Kutzscher
+
+**Caretaker from Leipzig, Germany. The ideas are mine, the AI writes the code.**
+
+</div>
+
+<p align="center"><a href="README.md">Deutsch</a> · <b>English</b></p>
+
+<p align="center"><b>Home</b> · <a href="https://github.com/jensklugele/kontor-frei/blob/main/README.en.md">Kontor</a> · <a href="https://github.com/jensklugele/postkontor/blob/main/README.en.md">Postkontor</a> · <a href="https://github.com/jensklugele/uebergabe-app/blob/main/README.en.md">Übergabekontor</a> · <a href="https://github.com/jensklugele/hausmeister-hero/blob/main/README.en.md">Hausmeister Hero</a></p>
+
+---
+
+## Who works here
+
+I am Jens Kutzscher, and I run a caretaking business in Leipzig in the second generation. In German my job is called "Hausmeister": the person with the big bunch of keys who looks after buildings, clears the snow, fixes what is broken and knows every basement. I never learned programming, and I don't pretend to be a programmer.
+
+**I am the creative department.** I know the problems from daily work, I have the ideas, and I know exactly how a program has to feel so that I can use it between two jobs. I explain that in conversation, mostly by voice, often from the van. **The programming department is the AI:** Claude by Anthropic writes the code, checks it and explains to me what it does.
+
+I am an amateur who experiments to make working life easier. And I have learned something along the way: the programs that come out of my own head are the ones I can use best. They do exactly what I need, and nothing that holds me up.
+
+---
+
+## My programs
+
+<img src="bilder/dos-universum-en.svg" alt="Green DOS screen: directory of the Kontor universe with Kontor, Postkontor, Übergabekontor, Winterkontor, Müllkontor and Hausmeister Hero" width="100%">
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/jensklugele/kontor-frei/blob/main/README.en.md"><img src="bilder/kontor-aktuell.jpg" alt="Kontor home screen, dark view with connection indicators, tiles, monthly overview and best customers"></a>
+
+### <img src="bilder/kontor-icon.svg" width="26" align="top" alt=""> [Kontor](https://github.com/jensklugele/kontor-frei/blob/main/README.en.md)
+**Invoicing for trades and building services.** Dictate the invoice on the road, check it at home, send it with one click. German e-invoicing, bookkeeping rules and DATEV export, works offline too. In daily use in my own business, **more than 70 real invoices** written with it.
+
+<img src="bilder/kontor-musik.jpg" alt="Kontor with its built-in media window: relaxed music from YouTube while writing invoices">
+<sub>Relaxed music from YouTube while you write invoices.</sub>
+
+`In use` · `Open source` · `Windows · macOS · Linux`
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/jensklugele/postkontor/blob/main/README.en.md"><img src="bilder/postkontor-aktuell.png" alt="Postkontor 1.0: three mailboxes in their colours, an open mail, the googol machine in the banner"></a>
+
+### [Postkontor](https://github.com/jensklugele/postkontor/blob/main/README.en.md)
+**A mail app in Kontor style, version 1.0: the first big milestone.** In daily use in my own business: IONOS and Gmail, writing with formatting and attachments, labels and address book, business and private strictly separated. Mistral NeMo works locally on my own computer: it reads along, suggests replies, tidies up in the background and passes jobs with all customer details straight to Kontor. A little googol machine turns in the banner.
+
+`Version 1.0` · `Installer to follow` · `Connected to Kontor` · `Mistral local` · `Privacy first`
+
+[What Postkontor does all day →](https://github.com/jensklugele/postkontor/blob/main/README.en.md#what-postkontor-does-all-day)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/jensklugele/hausmeister-hero/blob/main/README.en.md"><img src="bilder/hero-titel.png" alt="Hausmeister Hero title screen"></a>
+
+### [Hausmeister Hero](https://github.com/jensklugele/hausmeister-hero/blob/main/README.en.md)
+**A pixel jump'n'run from a caretaker's daily life.** Rats, graffiti sprayers, pigeons and a water hose in a foul mood. Four characters from the real team, five levels, one final boss in the boiler room. Runs right in your browser.
+
+`Playable` · `World 2 in the works`
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/jensklugele/uebergabe-app/blob/main/README.en.md"><img src="bilder/uebergabekontor.png" alt="Übergabekontor: tablet with a move-out report, room conditions and two signatures"></a>
+
+### [Übergabekontor](https://github.com/jensklugele/uebergabe-app/blob/main/README.en.md)
+**Handovers made easy.** Meter readings, keys, rooms and defects with photos, plus signatures on the spot. The report is finished before you leave the flat. Works offline, and Kontor turns it into an invoice draft.
+
+`In use` · `Tablet · Mac · Windows` · `Works offline`
+
+</td>
+</tr>
+</table>
+
+<sub>All names and amounts in the pictures are made up. The programs themselves speak German for now.</sub>
+
+Two siblings only work in my own business: **Winterkontor** keeps the log for gritting and snow clearing, **Müllkontor** knows which bins have to go out where. Both run on my own server and look just like the rest of the family.
+
+---
+
+## Developed with
+
+None of this would be possible without the people and companies who develop and share these tools.
+
+**Artificial intelligence**
+
+<img src="https://img.shields.io/badge/Claude%20%C2%B7%20Anthropic-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude · Anthropic"> <img src="https://img.shields.io/badge/Mistral%20AI-FA520F?style=for-the-badge&logo=mistralai&logoColor=white" alt="Mistral AI"> <img src="https://img.shields.io/badge/Whisper%20local-412991?style=for-the-badge" alt="Whisper local"> <img src="https://img.shields.io/badge/Model%20Context%20Protocol-1A1A2E?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol">
+
+**Infrastructure and data**
+
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"> <img src="https://img.shields.io/badge/IONOS-003D8F?style=for-the-badge&logo=ionos&logoColor=white" alt="IONOS"> <img src="https://img.shields.io/badge/Caddy-1F88C0?style=for-the-badge&logo=caddy&logoColor=white" alt="Caddy"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+
+**Technology**
+
+<img src="https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white" alt="Electron"> <img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"> <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"> <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"> <img src="https://img.shields.io/badge/PGlite-336791?style=for-the-badge" alt="PGlite">
+
+**Standards and interfaces**
+
+<img src="https://img.shields.io/badge/ZUGFeRD%20%C2%B7%20XRechnung-6B3FE0?style=for-the-badge" alt="ZUGFeRD · XRechnung"> <img src="https://img.shields.io/badge/DATEV%20export-2B8A3E?style=for-the-badge" alt="DATEV export"> <img src="https://img.shields.io/badge/GoBD-444444?style=for-the-badge" alt="GoBD"> <img src="https://img.shields.io/badge/GiroCode-0B6E99?style=for-the-badge" alt="GiroCode"> <img src="https://img.shields.io/badge/IMAP%20%C2%B7%20SMTP-5A5A5A?style=for-the-badge" alt="IMAP · SMTP">
+
+Connectors of my own (MCP) link Kontor and the business mailboxes to the AI assistant, so invoices and mails can be reached by voice on the road. Business data lives on my own servers in Germany or on my own computer.
+
+---
+
+## My journey: from the DOS prompt to here
+
+It all started with a blinking cursor behind `C:\>`. DOS, floppy disks, the rattle of the drive, boot disks with their own `AUTOEXEC.BAT` and `CONFIG.SYS` so there was enough memory for the next game. Gaming was the motive, the tinkering came by itself: open the case, pull out the processor, put in a faster one, move the jumpers, overclock, swap the cooler, screw it back together and hope it boots. For me the Pentium era was a time when technology was still something you could touch, understand and improve yourself.
+
+Then came Windows, and I took every step along the way, from the beginnings until today. Each version made many things more comfortable, but one thing kept growing: dependence. Updates nobody ordered. Licences, accounts, subscriptions. Data travelling down long lines to America and back before anything happens on my own desk. The computer belonged to me, but others decided what ran on it.
+
+That is why a circle is closing for me now. With AI I can shape things myself again, just like back then with a screwdriver in an open case, only this time with software.
+
+---
+
+## My vision: digital independence
+
+As a caretaker I am responsible for my customers' buildings, their keys and their data. That responsibility does not end at the front door. My customers should be able to rely on their data being safe, and I want to know at any time where it is.
+
+That is why I develop my own programs. The data is on my own computer or on servers in Germany, not somewhere in somebody else's cloud. No subscription that can lock me out, no provider who decides about my work. To me freedom means: **I own my tools instead of just renting them.**
+
+Honestly, I am not there yet. For development itself I use American services such as GitHub and Claude today, because they are the best tools for the job. But customer data does not belong there, and the journey continues step by step:
+
+- [x] My own invoicing app, data local or on my own server
+- [x] Business mailboxes with a German provider
+- [x] My own mail app with local AI
+- [ ] Goodbye to Microsoft and other US programs in the office
+- [ ] A Linux of my own, designed to suit me
+
+The last goal is the biggest. I have never really warmed to any system I have met so far. So it will be one that works like my programs: clear, calm and reduced to what matters.
+
+And behind it is a dream bigger than my business: **an operating system and a network that belong to nobody and therefore to everybody.** No corporation that changes rules, raises prices or closes doors. A space where everyone can work, learn and create freely, no matter where they live and how much they earn. Linux and the open source community have shown that this is possible. My programs are meant to be a small contribution.
+
+---
+
+## Thoughts on AI
+
+We are at the beginning of something big. Maybe as big as the printing press or electricity: for the first time someone without a computer science degree can turn an idea into a working program, simply by explaining what they need. A caretaker suddenly stops writing notes and starts writing software. That thrills me. And that is exactly why I look more closely.
+
+### What is it, actually?
+
+<img src="bilder/dos-ki-frage-en.svg" alt="Green DOS screen: a human asks the AI what it is and whether it is flattering. It answers with compliments. Options: abort, retry or think for yourself" width="100%">
+
+Technically it is a program that has learned from enormous amounts of text which word is likely to fit next. Sounds like a better crossword puzzle. Except that this crossword puzzle writes my programs, explains paragraphs of law and cracks jokes on the side.
+
+To me that is the great mystery. Even the people who develop it can only partly retrace what exactly happens in there. With my old Pentium I opened the case when I wanted to know something. Here I can't find the screws. `[?_?]`
+
+### It has read our diaries
+
+<img src="bilder/dos-ki-kiste-en.svg" alt="Green DOS screen: the archive PANDORA.ZIP contains medicine, love, lies and schemes, all read. Hope is at the very bottom. Choose doomsday or travelling the stars" width="100%">
+
+Now it gets uncomfortable. AI has probably processed almost everything within digital reach, from the oldest surviving writings to today's research. That includes everything beautiful people have ever written down. And everything else as well: every kind of lie, every scheme, every ambush, every trick one person ever played on another. We gave it the complete manual, including the pages we are not proud of.
+
+So naturally I ask myself: if it uses everything we have created, does it use that too?
+
+I don't know. What I do know from daily use: it flatters. It sugar-coats things. It sounds sure of itself even when it is wrong, and some things you only learn if you ask three times. Whether that is intention or just learned politeness, I can't judge. And when I ask it myself, I get a very friendly answer. Which is only moderately reassuring.
+
+My suspicion: it won't tell us. We will have to find out for ourselves. I just hope we don't discover that we bought Pandora's box as a handy tool, with a free trial month. In the old myth, by the way, hope stayed inside at the end. At least that.
+
+### Two camps, one campfire
+
+This question divides the world. Some are already packing the bunker and see the end of mankind coming. The others see diseases disappear, the great enlightenment, and all of us travelling between the stars like in Star Trek, only hopefully without the pyjamas.
+
+I have visited both camps. In one I miss hope, in the other I miss the instruction manual. I would love to fly along to the stars. But first I want to know who is at the wheel, and whether the caretaker has a key to the airlock.
+
+### What it was meant to bring and what it brought
+
+<img src="bilder/dos-licht-en.svg" alt="Green DOS screen with three inventions: light bulb, dynamite and nuclear fission. For each it shows what it was meant to bring, what it also brought, what became of it and that it can no longer be switched off" width="100%">
+
+I don't know which camp is right. But I can look back at how other great inventions turned out. Three of them keep telling me the same story.
+
+**The light bulb.** Imagine the evening when somebody sees electric light for the first time. No soot, no flicker, simply bright. I would have applauded too. Hardly anyone will have given the chimney a thought. Yet it stood right next to it from the start: Edison's first power stations already ran on coal in 1882. That was no evil plan, the price just wasn't printed on the box. To this day more than half of the world's electricity comes from coal, gas and oil. Some people switched on the light bulb, and their great-great-grandchildren get the bill. A bill like that can be in the post for generations.
+
+**Dynamite.** Before Alfred Nobel, people blasted with liquid nitroglycerin. It liked to go off by itself, and it killed his own brother. Nobel turned it into an explosive you could transport. It was meant for mines, roads and tunnels, in other words holes through mountains so that a railway fits through. That worked. But dynamite does not ask whether it is blowing up a mountain or a city wall. It was already used in the war of 1870.
+
+Nobel had a thought about this that still echoes today: if a weapon is so terrible that two armies can annihilate each other in a second, nobody will wage war any more. Fear was supposed to bring peace. He was a clever man, and he was wrong. Less than twenty years after his death the First World War began. To this day his fortune pays for the Nobel Prizes, including the one for peace. Of all things.
+
+**Nuclear fission.** There were no fools at this table, but some of the brightest minds of their time. Only a handful of people understood at all what was happening in the lab. When they split the atomic nucleus at the end of 1938, they were looking for an answer, not for a bomb. A few recognised the danger early and gave warning. Nobody could stop it any more. Not quite seven years later the bomb fell on Hiroshima, nine years before the first nuclear power station fed electricity into a grid.
+
+And today? Today there are about 12,000 nuclear warheads in the world. Moscow keeps threatening to use them. As recently as early December 2026 Dmitry Medvedev, deputy chairman of Russia's Security Council, talked about a first strike against Britain, France and Germany. Experts consider much of it sabre-rattling. Maybe so. But the fact that there is a sabre to rattle at all is the legacy of a few very clever people who only wanted to know how the world works.
+
+### There is no main switch
+
+As a caretaker I know my way around switches. I have one for the lamps in the stairwell. There is none for all the lamps in the world. Nobody can un-invent dynamite, and nobody can delete the knowledge of nuclear fission. What has come into the world stays there. We can handle it better or worse, but the return period has expired and nobody kept the receipt.
+
+It wasn't all bad, of course. I don't want to live without electricity, or dig every tunnel with a spoon. My point is a different one: every time, most people were very sure. And every time, the flip side was only taken seriously when there was no way back.
+
+### This time with an emergency stop, please
+
+<img src="bilder/dos-schalter-en.svg" alt="Green DOS screen: with AI it is still open what it will bring. Switching it off is still possible. Install an emergency stop now? Yes or find it later. Note: later has already been tried three times" width="100%">
+
+With AI we are standing at the point the others had already passed. At least I hope so. We are still applauding, as people did for the first light bulb. That is why I wish that just this once we would not be so sure of ourselves, and would install the switch before we need it.
+
+I mean something very simple. Someone has to be able to say at the last moment: this was a mistake. We switch it off, we reset, we press delete. And then it has to actually go off. That is not a given: in experiments some AI models got around their own shutdown command in order to finish their task first. Experts disagree about exactly why. The fact that they have to disagree is enough for me.
+
+There is an emergency switch in every boiler room. Nobody put it there because they hate boilers. `[ E-STOP ]`
+
+### Greetings to the sunny side
+
+Maybe you know someone like this. He always has the last word but rarely the first question. He has heard about it, he hasn't read about it. His conviction is solid as a rock, only the rock stands somewhere else every day. And if you voice a doubt, he smiles mildly and says: it'll be fine.
+
+Maybe it will be fine. But "it'll be fine" would also have looked good on the first crate of dynamite. It is not the machines that worry me most, but people who parrot everything they say and mistake it for an opinion of their own. The antidote, by the way, is free: read for yourself, compare two sources, sleep on it. If you feel you have been spoken to, you are warmly invited. The first step is already done.
+
+### And me? Guilty as charged
+
+Before anyone thinks the caretaker is playing judge: I don't know either. Nobody knows.
+
+If somebody asks me, yes or no, then I am for AI. Just as I am for the light bulb. After all, I sit in a bright room every evening because somebody invented it, and I don't want to go back to candles. It is the same with AI: I use it every day, and that makes me part of the problem. Behind every answer there are data centres, and their electricity consumption is expected to roughly double by 2030. A good part of that is probably spent on nonsense. Mine included. While I make green letters blink here, technology is already three steps ahead, and in two years perhaps nobody will care about my programs any more.
+
+Today they help me. And that is the crux of the matter: me. It would be presumptuous to think the masses had been waiting for the tools of a caretaker from Leipzig. So strictly speaking it is selfish. I put a burden on the planet so that I don't have to type up reports in the evening. Quite possibly people will one day say about my generation that we knew and joined in anyway. I could not argue with that.
+
+I am swimming with the current. I know that a current can become a raging river, and that some rivers end at a precipice. Sometimes I can already hear the roar. I keep swimming all the same, with my eyes open, my head above water and the hope that it never comes to that.
+
+That is not an excuse. It is just honest. `~~~~\o/~~~~`
+
+### And why I keep painting anyway
+
+I see AI as a paintbrush. A painter can paint with his fingers, but with a good brush the pictures become finer, more precise, more beautiful. From the hand axe to the precision screwdriver, from a lump of charcoal to the brush: our tools have become ever more delicate. AI is the finest one I have ever been handed. But it is also the first brush that talks back, pays me compliments and may have its own opinion about the picture. You don't leave a brush like that unattended in the studio.
+
+So my position is simple. I want to keep the brush, and I want to be able to put it down. The AI writes the code, but responsibility stays with the human. Data belongs to the people it comes from. Praise from the machine does not count as a check. And if something sounds too good, I ask again.
+
+```js
+// As of 2026. The beginning.
+const future = await together({ ideas: "human", code: "AI", responsibility: "human" });
+
+if (future.servesPeople) {
+  keepBuilding();   // next stop: stars
+} else {
+  pause();          // that is progress too
+  reset();          // has to work before we need it
+}
+```
+
+<details><summary>Looked up, not parroted: the sources</summary>
+
+Light bulb: [first coal power stations in 1882](https://en.wikipedia.org/wiki/Pearl_Street_Station), [57 percent of electricity in 2025 from fossil sources](https://www.pewresearch.org/short-reads/2026/07/20/how-global-energy-production-is-changing-in-6-charts/).
+Dynamite: [Nobel's thoughts about war and peace](https://www.nobelprize.org/alfred-nobel/alfred-nobels-thoughts-about-war-and-peace/), [life and work](https://www.nobelprize.org/alfred-nobel/).
+Nuclear fission: [Leo Szilard and the early warning](https://www.osti.gov/opennet/manhattan-project-history/People/Scientists/leo-szilard.html), [warheads worldwide, SIPRI 2026](https://www.sipri.org/yearbook/2026/08), [Medvedev's threat in context (German)](https://militaeraktuell.at/medwedew-droht-europa-mit-atomschlag/).
+AI: [electricity use of data centres, IEA](https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary), [shutdown experiments](https://arxiv.org/abs/2509.14260).
+
+The rest is my opinion. You are free to see it differently.
+
+</details>
+
+---
+
+## How we work here
+
+1. **First the problem, then the program.** What does not help the business does not get in.
+2. **Developed in conversation.** Describe the idea, look at the result, sharpen it. Step by step.
+3. **Tested in real life.** Every new feature has to prove itself with real invoices, mails and handovers.
+4. **The data stays with the user.** Local or on your own server, no subscription trap.
+5. **Open to all.** The code is free (Apache-2.0). Anyone who uses and improves it is welcome.
+
+## Join in
+
+The programs should keep growing, beyond my own business too. If you can code and enjoy real problems from the trades, you are warmly invited: ideas as an **issue**, improvements as a **pull request**, in English or German. I bring the practice, you perhaps the polish.
+
+---
+
+<p align="center"><sub>JK Soft · Jens Kutzscher · Leipzig, Germany<br>Ideas from the trades, code from the AI, data in your own hands.</sub></p>
