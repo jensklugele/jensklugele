@@ -129,7 +129,11 @@ wird daraus ein Rechnungsentwurf.
 
 <sub>Alle Namen und Beträge auf den Bildern sind erfunden.</sub>
 
-Zwei Geschwister arbeiten nur im eigenen Betrieb mit: Das **Winterkontor** führt Streubuch und Räumnachweis, das **Müllkontor** weiß, welche Tonnen wo rausmüssen. Beide laufen auf dem eigenen Server und sehen genauso aus wie der Rest der Familie.
+Zwei Geschwister arbeiten nur im eigenen Betrieb mit: Das **Winterkontor** führt Streubuch und Räumnachweis, das **Müllkontor** weiß, welche Tonnen wo rausmüssen. Beide laufen auf dem eigenen Server und sehen genauso aus wie der Rest der Familie. Seit dem ersten Weihnachtstag 2026 gibt es beide in Fassung 2.1: Sie suchen selbst nach Updates, zeigen ihre Versionsnummer und lassen sich auf hell oder dunkel stellen.
+
+<a href="https://github.com/jensklugele/uebergabe-app"><img src="bilder/drei-apps.png" alt="Drei Tablets nebeneinander: Übergabekontor, Müllkontor und Winterkontor im gleichen Aussehen, erfundene Daten" width="100%"></a>
+
+Auch das Übergabekontor hat ein neues Protokollblatt bekommen. Ein [Muster als PDF](https://github.com/jensklugele/uebergabe-app/blob/main/muster/Musterprotokoll-Wohnungsabnahme.pdf) liegt bereit, alle Angaben darin sind erfunden.
 
 ### Wie hier gearbeitet wird
 

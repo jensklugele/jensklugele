@@ -112,7 +112,11 @@ This part is about what is up and running: the programs, how they come about and
 
 <sub>All names and amounts in the pictures are made up. The programs themselves speak German for now.</sub>
 
-Two siblings only work in my own business: **Winterkontor** keeps the log for gritting and snow clearing, **Müllkontor** knows which bins have to go out where. Both run on my own server and look just like the rest of the family.
+Two siblings only work in my own business: **Winterkontor** keeps the log for gritting and snow clearing, **Müllkontor** knows which bins have to go out where. Both run on my own server and look just like the rest of the family. Since Christmas Day 2026 both are at version 2.1: they look for updates on their own, show their version number and can switch between light and dark.
+
+<a href="https://github.com/jensklugele/uebergabe-app/blob/main/README.en.md"><img src="bilder/drei-apps-en.png" alt="Three tablets side by side: Übergabekontor, Müllkontor and Winterkontor with the same look, made-up data" width="100%"></a>
+
+The Übergabekontor has a new report layout as well. Have a look at a [sample PDF](https://github.com/jensklugele/uebergabe-app/blob/main/muster/Musterprotokoll-Wohnungsabnahme.pdf) (in German, all data made up).
 
 ### How we work here
 
