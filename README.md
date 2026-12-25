@@ -8,10 +8,10 @@
 
 Ich nutze KI jeden Tag und bin begeistert. Und genau deshalb stelle ich ihr unbequeme Fragen.
 
-<a href="#meine-programme"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/knopf-programme.svg"><img src="bilder/knopf-programme.svg" alt="Grüner Roboter winkt: Zu meinen Programmen" width="170"></picture></a>
-<a href="GEDANKEN.md#5-meine-vision-digitale-unabhängigkeit"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/knopf-vision.svg"><img src="bilder/knopf-vision.svg" alt="Goldener Roboter winkt: Zu meiner Vision" width="170"></picture></a>
-<a href="GEDANKEN.md#6-und-was-meinst-du"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/knopf-mitreden.svg"><img src="bilder/knopf-mitreden.svg" alt="Blauer Roboter winkt: Und was meinst du? Zum Mitreden" width="170"></picture></a>
-<a href="GEDANKEN.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/knopf-gedanken.svg"><img src="bilder/knopf-gedanken.svg" alt="Lila Roboter winkt: Zu meinen Gedanken zur KI" width="170"></picture></a>
+<a href="#meine-programme"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/knopf-programme.svg"><img src="bilder/knopf-programme.svg" alt="Grüner Roboter winkt: Zu meinen Programmen" width="148"></picture></a>
+<a href="GEDANKEN.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/knopf-gedanken.svg"><img src="bilder/knopf-gedanken.svg" alt="Lila Roboter winkt: Zu meinen Gedanken zur KI" width="148"></picture></a>
+<a href="GEDANKEN.md#5-meine-vision-digitale-unabhängigkeit"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/knopf-vision.svg"><img src="bilder/knopf-vision.svg" alt="Goldener Roboter winkt: Zu meiner Vision" width="148"></picture></a>
+<a href="GEDANKEN.md#6-und-was-meinst-du"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/knopf-mitreden.svg"><img src="bilder/knopf-mitreden.svg" alt="Blauer Roboter winkt: Und was meinst du? Zum Mitreden" width="148"></picture></a>
 
 </div>
 

@@ -4,10 +4,10 @@
 
 **Teil 2: Was ich darüber denke. Von Jens Kutzscher, Hausmeister aus Leipzig.**
 
-<a href="README.md#meine-programme"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/knopf-programme.svg"><img src="bilder/knopf-programme.svg" alt="Grüner Roboter winkt: Zurück in die Werkstatt, zu meinen Programmen" width="170"></picture></a>
-<a href="#2-können-wir-ki-vertrauen"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/knopf-gedanken.svg"><img src="bilder/knopf-gedanken.svg" alt="Lila Roboter winkt: Können wir KI vertrauen?" width="170"></picture></a>
-<a href="#5-meine-vision-digitale-unabhängigkeit"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/knopf-vision.svg"><img src="bilder/knopf-vision.svg" alt="Goldener Roboter winkt: Zu meiner Vision" width="170"></picture></a>
-<a href="#6-und-was-meinst-du"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/knopf-mitreden.svg"><img src="bilder/knopf-mitreden.svg" alt="Blauer Roboter winkt: Und was meinst du? Zum Mitreden" width="170"></picture></a>
+<a href="README.md#meine-programme"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/knopf-programme.svg"><img src="bilder/knopf-programme.svg" alt="Grüner Roboter winkt: Zurück in die Werkstatt, zu meinen Programmen" width="148"></picture></a>
+<a href="#2-können-wir-ki-vertrauen"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/knopf-gedanken.svg"><img src="bilder/knopf-gedanken.svg" alt="Lila Roboter winkt: Können wir KI vertrauen?" width="148"></picture></a>
+<a href="#5-meine-vision-digitale-unabhängigkeit"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/knopf-vision.svg"><img src="bilder/knopf-vision.svg" alt="Goldener Roboter winkt: Zu meiner Vision" width="148"></picture></a>
+<a href="#6-und-was-meinst-du"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/knopf-mitreden.svg"><img src="bilder/knopf-mitreden.svg" alt="Blauer Roboter winkt: Und was meinst du? Zum Mitreden" width="148"></picture></a>
 
 </div>
 

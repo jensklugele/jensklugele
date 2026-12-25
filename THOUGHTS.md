@@ -4,10 +4,10 @@
 
 **Part 2: What I think about it. By Jens Kutzscher, caretaker from Leipzig, Germany.**
 
-<a href="README.en.md#my-programs"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/knopf-programme-en.svg"><img src="bilder/knopf-programme-en.svg" alt="Green robot waves: back to the workshop, to my programs" width="170"></picture></a>
-<a href="#2-can-we-trust-ai"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/knopf-gedanken-en.svg"><img src="bilder/knopf-gedanken-en.svg" alt="Purple robot waves: Can we trust AI?" width="170"></picture></a>
-<a href="#5-my-vision-digital-independence"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/knopf-vision-en.svg"><img src="bilder/knopf-vision-en.svg" alt="Golden robot waves: to my vision" width="170"></picture></a>
-<a href="#6-so-what-do-you-think"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/knopf-mitreden-en.svg"><img src="bilder/knopf-mitreden-en.svg" alt="Blue robot waves: So what do you think? Join in" width="170"></picture></a>
+<a href="README.en.md#my-programs"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/knopf-programme-en.svg"><img src="bilder/knopf-programme-en.svg" alt="Green robot waves: back to the workshop, to my programs" width="148"></picture></a>
+<a href="#2-can-we-trust-ai"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/knopf-gedanken-en.svg"><img src="bilder/knopf-gedanken-en.svg" alt="Purple robot waves: Can we trust AI?" width="148"></picture></a>
+<a href="#5-my-vision-digital-independence"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/knopf-vision-en.svg"><img src="bilder/knopf-vision-en.svg" alt="Golden robot waves: to my vision" width="148"></picture></a>
+<a href="#6-so-what-do-you-think"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/knopf-mitreden-en.svg"><img src="bilder/knopf-mitreden-en.svg" alt="Blue robot waves: So what do you think? Join in" width="148"></picture></a>
 
 </div>
 
