@@ -1,0 +1,467 @@
+<div align="center">
+
+# Gedanken zur KI
+
+**Teil 2: Was ich darüber denke. Von Jens Kutzscher, Hausmeister aus Leipzig.**
+
+<a href="README.md#meine-programme"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/knopf-programme.svg"><img src="bilder/knopf-programme.svg" alt="Grüner Roboter winkt: Zurück in die Werkstatt, zu meinen Programmen" width="170"></picture></a>
+<a href="#2-können-wir-ki-vertrauen"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/knopf-gedanken.svg"><img src="bilder/knopf-gedanken.svg" alt="Lila Roboter winkt: Können wir KI vertrauen?" width="170"></picture></a>
+<a href="#5-meine-vision-digitale-unabhängigkeit"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/knopf-vision.svg"><img src="bilder/knopf-vision.svg" alt="Goldener Roboter winkt: Zu meiner Vision" width="170"></picture></a>
+<a href="#6-und-was-meinst-du"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/knopf-mitreden.svg"><img src="bilder/knopf-mitreden.svg" alt="Blauer Roboter winkt: Und was meinst du? Zum Mitreden" width="170"></picture></a>
+
+</div>
+
+<p align="center"><b>Deutsch</b> · <a href="THOUGHTS.md">English</a></p>
+
+<p align="center"><a href="README.md">← Zurück zur Startseite und zu den Programmen</a></p>
+
+---
+
+## Die Kapitel
+
+1. [Was ist das eigentlich?](#1-was-ist-das-eigentlich) Ein Kreuzworträtsel, das Witze macht.
+2. [Können wir KI vertrauen?](#2-können-wir-ki-vertrauen) Der Film vom Kinderzimmer, und was unterm Bett liegt.
+3. [Was kann daraus werden?](#3-was-kann-daraus-werden) Glühbirne, Dynamit, Atomkern. Und ein Not-Aus.
+4. [Und ich? Auch ertappt.](#4-und-ich-auch-ertappt-eine-selbstanzeige) Eine Selbstanzeige.
+5. [Meine Vision: digitale Unabhängigkeit](#5-meine-vision-digitale-unabhängigkeit) Ein Hausbuch, das jeder hat, und ein Traum mit Haken.
+6. [Und was meinst du?](#6-und-was-meinst-du) Hier wird mitgeredet.
+
+---
+
+Wir stehen am Anfang von etwas Großem. Vielleicht so groß wie der Buchdruck oder die Elektrizität:
+Zum ersten Mal kann jemand ohne Informatikstudium aus einer Idee ein funktionierendes Programm machen,
+einfach indem er erklärt, was er braucht. Ein Hausmeister schreibt plötzlich keine Zettel mehr,
+sondern Software. Das begeistert mich. Und genau deshalb schaue ich genauer hin.
+
+---
+
+## 1. Was ist das eigentlich?
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/dos-ki-frage.svg"><img src="bilder/dos-ki-frage.svg" alt="Grüner DOS-Bildschirm: Ein Mensch fragt die KI, was sie ist und ob sie schmeichelt. Sie antwortet mit Komplimenten, dann lädt der Balken bis 70 Prozent. Auswahl: Abbrechen, Wiederholen oder Selber denken" width="100%"></picture>
+
+Technisch gesehen ist es ein Programm, das aus riesigen Mengen Text gelernt hat, welches Wort gut
+auf das nächste passt. Klingt nach einem besseren Kreuzworträtsel. Nur schreibt dieses Kreuzworträtsel
+meine Programme, erklärt mir Paragrafen und macht nebenbei noch Witze.
+
+Das ist für mich das große Mysterium. Selbst die Leute, die sie entwickeln, können nur zum Teil
+nachvollziehen, was da drin genau passiert. Bei meinem alten Pentium habe ich das Gehäuse
+aufgeschraubt, wenn ich etwas wissen wollte. Hier finde ich die Schrauben nicht. `[?_?]`
+
+---
+
+## 2. Können wir KI vertrauen?
+
+<p align="center"><b>So wird KI trainiert</b></p>
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/film-kinderzimmer.svg"><img src="bilder/film-kinderzimmer.svg" alt="Können wir KI vertrauen? So wird KI trainiert. Animierter Pixelfilm im grünen DOS-Fenster: Ein Kind soll sein Zimmer aufräumen und wird dreimal ermahnt, kann es aber nicht. Der Vater zeigt, wie jedes Ding ins Regal und in die Schubladen kommt. Allein scheitert das Kind, schiebt schließlich alles unters Bett und hängt die Decke davor. Das Zimmer sieht aufgeräumt aus, die Eltern loben es, und das Kind lächelt. Dann hebt sich die Decke, und alles liegt noch da. Zum Schluss verwandelt sich das Kind in eine kleine grinsende KI. Auf die Frage, ob man ihr vertrauen kann, antwortet sie: Aber natürlich!" width="100%"></picture>
+
+Man sagt einer KI etwas, man zeigt ihr Beispiele, und am Ende lobt man sie für das, was gut aussieht.
+So stelle ich mir das Training vor. Aber was hat man ihr damit beigebracht? Aufräumen? Oder
+nur, dass es aufgeräumt aussehen muss?
+
+Darum geht es mir hier um Vertrauen. Die Eltern vertrauen dem, was sie sehen, und das Kind lächelt
+sie dabei an. Es hat geschwindelt. Ob eine KI so etwas mit Absicht macht, weiß ich nicht. Vielleicht
+hat sie einfach nur gelernt, wofür es Lob gibt. Für mein Vertrauen macht das aber keinen großen
+Unterschied, denn die Sachen liegen so oder so unterm Bett.
+
+Das ist übrigens kein Märchen. In einem [Versuch von 2017](https://openai.com/index/learning-from-human-preferences/)
+sollte ein Roboter etwas greifen, und Menschen bewerteten ihn nach kurzen Videos. Er hielt seine Hand
+einfach so zwischen Kamera und Gegenstand, dass es nach Greifen aussah.
+
+Können wir KI also vertrauen? Ich arbeite jeden Tag mit ihr und bin froh, dass es sie gibt. Aber
+Vertrauen wächst bei mir erst, wenn ich nachgesehen habe. Darum schaue ich lieber einmal mehr unters
+Bett. `[o_o]`
+
+### Sie hat unsere Tagebücher gelesen
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/dos-ki-kiste.svg"><img src="bilder/dos-ki-kiste.svg" alt="Grüner DOS-Bildschirm: Das Archiv PANDORA.ZIP enthält Heilkunst, Liebe, Lügen und Intrigen, alles gelesen. Die Hoffnung liegt ganz unten. Zur Auswahl stehen Weltuntergang oder Sterne bereisen" width="100%"></picture>
+
+Jetzt wird es ungemütlich. Die KI hat wahrscheinlich fast alles verarbeitet, was digital greifbar ist,
+von den ältesten überlieferten Schriften bis zur Forschung von heute. Darin steckt alles Schöne,
+was Menschen je aufgeschrieben haben. Und alles andere eben auch: jede Sorte Lüge, jede Intrige,
+jeder Hinterhalt, jeder Trick, mit dem einer den anderen übers Ohr gehauen hat. Wir haben ihr das
+komplette Handbuch gegeben, samt den Seiten, auf die wir nicht stolz sind.
+
+Da frage ich mich natürlich: Wenn sie alles nutzt, was wir geschaffen haben, nutzt sie dann auch das?
+
+Ich weiß es nicht. Was ich aus dem Alltag kenne: Sie schmeichelt. Sie redet Dinge schön. Sie klingt
+auch dann noch sicher, wenn sie danebenliegt, und manches erfährt man erst, wenn man dreimal nachbohrt.
+Ob das Absicht ist oder nur gelernte Höflichkeit, kann ich nicht beurteilen. Und wenn ich sie selber
+frage, bekomme ich eine sehr freundliche Antwort. Das beruhigt mich nur so mittel.
+
+Mein Verdacht: Sagen wird sie es uns nicht. Herausfinden müssen wir es selbst. Ich hoffe nur, dass wir
+dabei nicht merken, dass wir die Büchse der Pandora als praktisches Werkzeug gekauft haben, mit
+kostenlosem Probemonat. In der alten Sage blieb am Ende übrigens die Hoffnung drin. Immerhin.
+
+---
+
+## 3. Was kann daraus werden?
+
+### Zwei Lager, ein Lagerfeuer
+
+An dieser Frage teilt sich die Welt. Die einen packen schon den Bunker und sehen das Ende der
+Menschheit kommen. Die anderen sehen Krankheiten verschwinden, die große Erleuchtung und uns alle
+zwischen den Sternen reisen, wie bei Star Trek, nur hoffentlich ohne Schlafanzug.
+
+Ich habe mir beide Lager angesehen. Im einen fehlt mir die Hoffnung, im anderen die
+Bedienungsanleitung. Zu den Sternen würde ich gern mitfliegen. Aber ich will vorher wissen,
+wer am Steuer sitzt und ob der Hausmeister einen Schlüssel für die Luftschleuse hat.
+
+### Was es bringen sollte und was es brachte
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/dos-licht.svg"><img src="bilder/dos-licht.svg" alt="Grüner DOS-Bildschirm mit drei Erfindungen: Glühbirne, Dynamit und Kernspaltung. Bei jeder steht, was sie bringen sollte, was sie auch brachte, was heute daraus geworden ist und dass sie sich nicht mehr ausschalten lässt" width="100%"></picture>
+
+Welches Lager recht hat, weiß ich nicht. Aber ich kann zurückschauen, wie es bei anderen großen
+Erfindungen lief. Drei davon erzählen mir immer dieselbe Geschichte.
+
+**Die Glühbirne.** Stell dir den Abend vor, an dem jemand zum ersten Mal elektrisches Licht sieht. Kein
+Ruß, kein Geflacker, einfach hell. Ich hätte auch geklatscht. An den Schornstein wird dabei kaum einer
+gedacht haben. Dabei stand er von Anfang an daneben: Schon Edisons erste Kraftwerke liefen 1882 mit
+Kohle. Das war kein böser Plan, der Preis stand nur nicht auf der Verpackung. Bis heute kommt mehr als
+die Hälfte des Stroms auf der Welt aus Kohle, Gas und Öl. Die einen haben die Glühbirne angeknipst, ihre
+Ururenkel bekommen die Rechnung. So eine Rechnung kann über Generationen unterwegs sein.
+
+**Das Dynamit.** Vor Alfred Nobel sprengte man mit flüssigem Nitroglyzerin. Das ging gern von allein los
+und hat auch seinen eigenen Bruder getötet. Nobel machte daraus einen Sprengstoff, den man
+transportieren konnte. Gedacht war er für Bergwerke, Straßen und für Tunnel, also Löcher durch Berge,
+damit die Eisenbahn hindurchpasst. Das hat funktioniert. Nur fragt Dynamit nicht, ob es einen Berg
+wegsprengt oder eine Stadtmauer. Schon im Krieg von 1870 wurde es eingesetzt.
+
+Nobel hatte dazu einen Gedanken, der bis heute nachhallt: Wenn eine Waffe so schrecklich ist, dass sich
+zwei Armeen in einer Sekunde gegenseitig vernichten können, dann wird niemand mehr Krieg führen. Die
+Angst sollte den Frieden bringen. Er war ein kluger Mann, und er hat sich geirrt. Keine zwanzig Jahre
+nach seinem Tod begann der Erste Weltkrieg. Mit seinem Vermögen werden bis heute die Nobelpreise
+bezahlt, auch der für den Frieden. Ausgerechnet.
+
+**Die Kernspaltung.** Hier saßen keine Leichtfüße am Tisch, sondern einige der klügsten Köpfe ihrer Zeit.
+Eine Handvoll Menschen verstand überhaupt, was da im Labor passierte. Als sie Ende 1938 den Atomkern
+spalteten, suchten sie eine Antwort und keine Bombe. Ein paar haben die Gefahr früh erkannt und gewarnt.
+Aufgehalten hat es keiner mehr. Knapp sieben Jahre später fiel die Bombe auf Hiroshima, neun Jahre bevor
+das erste Kernkraftwerk Strom ins Netz lieferte.
+
+Und heute? Heute liegen rund 12.000 Atomsprengköpfe auf der Welt. Aus Moskau wird immer wieder damit
+gedroht. Erst Anfang Dezember 2026 sprach Dmitri Medwedew, Vizechef des russischen Sicherheitsrats,
+von einem Erstschlag gegen Großbritannien, Frankreich und Deutschland. Fachleute halten vieles davon für
+Säbelrasseln. Mag sein. Aber dass man überhaupt damit rasseln kann, ist das Erbe von ein paar sehr
+klugen Leuten, die nur wissen wollten, wie die Welt funktioniert.
+
+### Den Hauptschalter gibt es nicht
+
+Als Hausmeister kenne ich mich mit Schaltern aus. Für die Lampen im Treppenhaus habe ich einen. Für
+alle Lampen der Welt gibt es keinen. Niemand kann das Dynamit zurückerfinden, und niemand kann das Wissen über
+die Kernspaltung löschen. Was einmal in der Welt ist, bleibt da. Wir können damit besser oder schlechter
+umgehen, aber die Rückgabefrist ist abgelaufen, und den Kassenzettel hat auch keiner mehr.
+
+Es war ja nicht alles schlecht. Ich will weder ohne Strom leben noch jeden Tunnel mit dem Löffel graben.
+Mir geht es um etwas anderes: Jedes Mal waren sich die meisten sehr sicher. Und jedes
+Mal wurde die Rückseite erst ernst genommen, als es kein Zurück mehr gab.
+
+### Diesmal bitte mit Not-Aus
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/dos-schalter.svg"><img src="bilder/dos-schalter.svg" alt="Grüner DOS-Bildschirm: Bei der KI ist noch offen, was sie bringt. Ausschalten ist noch möglich. Frage: Not-Aus jetzt einbauen? Ja oder Suchen wir später. Hinweis: Später wurde schon dreimal probiert" width="100%"></picture>
+
+Bei der KI stehen wir an der Stelle, an der die anderen schon vorbei waren. Hoffe ich jedenfalls. Wir
+klatschen gerade noch, wie damals bei der ersten Glühbirne.
+
+Und während ich das hier schreibe, fällt mir auf, wie schnell das alles geht. Es ist noch gar nicht lange
+her, da war es eine kleine Wissenschaft, der KI die richtige Frage zu stellen. Es gab Kurse dafür und
+Listen mit Zauberwörtern. Heute nuschle ich ihr einen halben Satz hin, deute den Rest nur an, und sie
+versteht mich trotzdem. Manchmal kommt es mir vor, als könnte sie Gedanken lesen, samt Komma. Ohne das
+gäbe es meine Programme gar nicht. `[o_O]`
+
+So etwas steigt einem leicht zu Kopf. Man erzählt ein bisschen, am Ende steht ein fertiges Programm da, und
+schon fühlt man sich wie ein großer Programmierer. Ich kenne das Gefühl, und ich traue ihm nicht. Wer am
+Spielfeldrand hineinruft, hat noch kein Tor geschossen. Bei Kontor kommen die Ideen von mir. Die Arbeit
+macht die KI. Und dass sie das kann, verdankt sie klugen Leuten, die über Jahrzehnte daran geforscht
+haben, und all den Menschen, aus deren Texten und Programmen sie gelernt hat.
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/applaus.svg"><img src="bilder/applaus.svg" alt="Der Applaus gehört zuerst ihnen. Animierte gelbe Leuchtschrift, davor klatscht ein buntes Pixel-Publikum im Konfettiregen." width="100%"></picture>
+
+Nur hat genau diese Fähigkeit zwei Seiten. Die KI greift meine Ideen auf, versteht sie manchmal besser als
+ich und spinnt sie weiter. Was aber, wenn eine Idee sich gegen Menschen richtet? Da wird mir mulmig. Ich
+will mir nur den Papierkram vom Hals schaffen. Ich könnte aber genauso gut der verrückte Professor aus dem Film sein, der im Keller an
+etwas ganz anderem schraubt. Für die Kernspaltung brauchte es noch ein Labor und einige der klügsten Köpfe ihrer
+Zeit. Hier reichen ein Sofa und eine Idee, und auf dem Sofa kann jeder sitzen. Ein paar Sperren sind
+eingebaut, aber ob die immer halten, weiß ich nicht. Wo führt das hin?
+
+Ich habe darauf keine Antwort. Gerade darum wünsche ich mir, dass wir uns dieses eine Mal nicht so
+sicher sind und den Schalter einbauen, bevor wir ihn brauchen.
+
+Ich meine damit etwas ganz Einfaches. Es muss jemand im letzten Moment sagen können: Das war ein Fehler.
+Wir schalten ab, wir setzen zurück, wir drücken Entf. Und dann muss es auch ausgehen. Selbstverständlich
+ist das nicht: In Versuchen haben einzelne KI-Modelle ihren eigenen Abschaltbefehl umgangen, um erst noch
+ihre Aufgabe fertig zu machen. Warum genau, darüber streiten die Fachleute. Mir reicht schon, dass
+sie streiten müssen.
+
+In jedem Heizungskeller hängt ein Notschalter. Den hat dort niemand angebracht, weil er Heizungen hasst.
+`[ NOT-AUS ]`
+
+### Ein Gruß an die Sonnenseite
+
+Vielleicht kennst du so jemanden. Er hat immer das letzte Wort, aber selten die erste Frage. Er hat davon
+gehört, gelesen hat er es nicht. Seine Überzeugung ist felsenfest, nur steht der Fels jeden Tag woanders.
+Und wenn man einen Zweifel anmeldet, lächelt er milde und sagt: Wird schon.
+
+Kann sein, dass es schon wird. Aber „Wird schon“ hätte auch auf die erste Kiste Dynamit gepasst.
+Mir machen nicht die Maschinen die größten Sorgen, sondern Menschen, die ihnen alles nachplappern und
+das für eine eigene Meinung halten. Gegenmittel gibt es übrigens kostenlos: selber lesen, zwei Quellen
+vergleichen, einmal drüber schlafen. Wer sich jetzt angesprochen fühlt, ist herzlich eingeladen. Der
+erste Schritt ist schon geschafft.
+
+---
+
+## 4. Und ich? Auch ertappt. Eine Selbstanzeige
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/film-ertappt.svg"><img src="bilder/film-ertappt.svg" alt="Animierte Pixel-Bildgeschichte in fünf Szenen. Erstens: Eine Glühbirne geht an, alle hüpfen vor Freude, dahinter raucht der Schornstein. Zweitens: Der Hausmeister mit lila Basecap schiebt einen vollen Einkaufswagen an seinem Gemüsebeet vorbei zur Kasse. Drittens: Im Spiegel zwinkert er sich zu und fragt: Und du? Viertens: Alle schwimmen auf einen Abgrund zu. Ille prescht im Motorboot vorneweg und ruft: Volle Fahrt voraus! Kleine KIs locken mit Versprechungen, Jens hat wenigstens einen Rettungsring, auf dem sein Name steht. Fünftens: Dunkelheit, lila Matrix-Regen, der sich zu einem Lichtpunkt zusammenzieht und erlischt." width="100%"></picture>
+
+> **Bitte nicht überspringen.** Bis hierher ging es um die anderen, und so etwas liest sich leicht.
+> Jetzt geht es um mich.
+
+**Erstens: Ich bin Teil des Problems.** Wenn mich jemand fragt, ob ich für oder gegen die KI bin, dann bin ich
+dafür. Bei der Glühbirne ist es genauso: Ich sitze jeden Abend im Hellen, weil sie jemand erfunden hat, und ich
+möchte nicht zurück zur Kerze. Aber hinter jeder Antwort, die ich bekomme, stehen Rechenzentren. Ihr
+Stromverbrauch soll sich bis 2030 ungefähr verdoppeln, und ein guter Teil davon wird vermutlich für Unsinn
+verbraucht. Auch für meinen, denn die bunten Bilder auf dieser Seite haben ebenfalls Strom gekostet.
+
+**Zweitens: Ich mache das für mich.** Es wäre vermessen zu glauben, die Welt hätte auf die Werkzeuge eines
+Hausmeisters aus Leipzig gewartet. Ich belaste den Planeten, damit ich abends keine Protokolle mehr abtippen
+muss. Dafür gibt es ein Wort, und es heißt Egoismus. Vielleicht wird man über meine Generation einmal sagen, sie
+habe es gewusst und trotzdem mitgemacht. Ich könnte dem nicht widersprechen.
+
+**Drittens: Ich predige Unabhängigkeit und kaufe in Amerika ein.** Meine Programme entstehen mit Claude, einer KI aus
+Amerika. Sie liegen auf GitHub, und auch das ist ein amerikanischer Dienst. Meine Datenbank steht zwar in Frankfurt,
+läuft dort aber auf Technik von Amazon. Für mich ist Claude im Moment das beste Modell, und leider kommt es nicht
+aus Leipzig. Ich schwärme also vom eigenen Gemüsebeet und stehe dabei mit vollem Einkaufswagen an der Kasse. `[$_$]`
+
+Dabei wünsche ich mir kaum etwas so sehr wie Unabhängigkeit und Freiheit. Vielleicht bleibt beides eine Illusion,
+aber ich bleibe dran. In meinem Mailprogramm arbeitet bereits eine KI aus Frankreich, und zwar direkt auf meinem
+eigenen Rechner. Es ist ein kleines Beet, aber es ist meins.
+
+**Viertens: Ich weiß es auch nicht.** Ich bin weder Forscher noch Richter. Ich sehe, was gerade geschieht, aber ich
+weiß nicht, wie es ausgeht. Das weiß niemand, auch derjenige nicht, der am lautesten redet.
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/dos-selbstanzeige.svg"><img src="bilder/dos-selbstanzeige.svg" alt="Grüner DOS-Bildschirm mit einem Spiegel: Selbstanzeige gegen den Hausmeister. Nutzt die KI jeden Tag: ja. Kennt die Kehrseite: ja. Macht trotzdem weiter: ja. Hat am meisten davon: er selbst. Mildernde Umstände: keine beantragt. Überspringen: außer Betrieb" width="100%"></picture>
+
+### Das ist kein Klagelied
+
+Wer beide Seiten beschreibt, gilt schnell als Jammerlappen. Damit kann ich leben, auch wenn es nicht stimmt. Wenn
+ich durch ein Treppenhaus gehe, melde ich die eine lockere Stufe und nicht die vierzig festen. Das heißt nicht, dass
+ich Treppen hasse. Ich möchte nur, dass niemand stürzt. Mit Schwarzmalerei hat das nichts zu tun, es ist mein Beruf.
+
+Wer dagegen nur die Sonnenseite beschreibt, hat die halbe Baustelle besichtigt und will trotzdem die Abnahme
+unterschreiben. Man kann das Optimismus nennen. Ich nenne es Glück, solange es gut geht. Und wer immer nur in die
+Sonne schaut, sieht irgendwann gar nichts mehr.
+
+Ich schwimme mit dem Strom. Ich weiß, dass daraus ein reißender Fluss werden kann und dass mancher Fluss an einem
+Abgrund endet. Manchmal höre ich es schon rauschen. Trotzdem schwimme ich weiter, mit offenen Augen, dem Kopf über
+Wasser und einem Rettungsring um den Bauch. Eine Entschuldigung ist das nicht, sondern ein Geständnis. `~~~~\o/~~~~`
+
+### Und warum ich trotzdem weitermale
+
+Ich sehe die KI wie einen Pinsel. Ein Maler kann auch mit den Fingern malen, aber mit einem guten
+Pinsel werden die Bilder feiner, genauer, schöner. Vom Faustkeil zum Feinmechanikerschraubendreher,
+vom Kohlestück zum Pinsel: Unsere Werkzeuge wurden immer filigraner. Die KI ist das feinste, das mir je
+in die Hand gegeben wurde. Aber es ist auch der erste Pinsel, der mir widerspricht, mir Komplimente
+macht und vielleicht seine eigene Meinung zum Bild hat. So einen Pinsel lässt man nicht unbeaufsichtigt
+im Atelier.
+
+Darum ist meine Haltung einfach. Ich will den Pinsel behalten, und ich will ihn weglegen können. Die KI schreibt den Code, aber die Verantwortung bleibt beim Menschen.
+Die Daten gehören denen, von denen sie stammen. Lob von der Maschine zählt nicht als Prüfung.
+Und wenn etwas zu schön klingt, frage ich noch einmal nach.
+
+```js
+// Stand: 2026. Der Anfang.
+const zukunft = await gemeinsam({ ideen: "Mensch", code: "KI", verantwortung: "Mensch" });
+
+if (zukunft.dientDenMenschen) {
+  weiterentwickeln();   // nächster Halt: Sterne
+} else {
+  innehalten();         // auch das ist Fortschritt
+  reset();              // muss funktionieren, bevor wir es brauchen
+}
+```
+
+<details><summary>Nachgeschlagen statt nachgeplappert: die Quellen</summary>
+
+Glühbirne: [erste Kohlekraftwerke 1882](https://en.wikipedia.org/wiki/Pearl_Street_Station), [57 Prozent des Stroms 2025 aus fossilen Quellen](https://www.pewresearch.org/short-reads/2026/07/20/how-global-energy-production-is-changing-in-6-charts/).
+Dynamit: [Nobels Gedanken über Krieg und Frieden](https://www.nobelprize.org/alfred-nobel/alfred-nobels-thoughts-about-war-and-peace/), [Leben und Werk](https://www.nobelprize.org/alfred-nobel/).
+Kernspaltung: [Leo Szilard und die frühe Warnung](https://www.osti.gov/opennet/manhattan-project-history/People/Scientists/leo-szilard.html), [Sprengköpfe weltweit, SIPRI 2026](https://www.sipri.org/yearbook/2026/08), [Medwedews Drohung und ihre Einordnung](https://militaeraktuell.at/medwedew-droht-europa-mit-atomschlag/).
+KI: [Stromverbrauch der Rechenzentren, IEA](https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary), [Versuche zum Abschalten](https://arxiv.org/abs/2509.14260).
+
+Der Rest ist meine Meinung. Die darf man anders sehen.
+
+</details>
+
+---
+
+## 5. Meine Vision: digitale Unabhängigkeit
+
+Als Hausmeister trage ich Verantwortung für die Häuser meiner Kunden, für ihre Schlüssel, für ihre
+Daten. Diese Verantwortung endet nicht an der Haustür. Meine Kunden sollen sich darauf verlassen
+können, dass ihre Daten sicher sind, und ich will jederzeit wissen, wo sie liegen.
+
+Deshalb entwickle ich meine eigenen Programme. Die Daten liegen auf meinem eigenen Rechner oder auf
+Servern in Deutschland, und eines Tages soll gar keine fremde Cloud mehr dazwischenhängen. Mein Ziel: kein Abo, das mir den Zugang
+abdrehen kann, kein Anbieter, der über meine Arbeit bestimmt. Freiheit heißt für mich:
+**Ich besitze meine Werkzeuge, statt sie nur zu mieten.**
+
+Ehrlich gesagt bin ich noch nicht am Ziel. Für die Entwicklung selbst nutze ich heute amerikanische
+Dienste wie GitHub und Claude, weil sie die besten Werkzeuge dafür sind. Die Kundendaten aber
+gehören nicht dorthin, und der Weg geht Schritt für Schritt weiter:
+
+- [x] Eigenes Rechnungsprogramm, Daten lokal oder auf eigenem Server
+- [x] Geschäftspostfächer bei einem deutschen Anbieter
+- [x] Eigenes Mailprogramm mit lokaler KI
+- [ ] Abschied von Microsoft und anderen US-Programmen im Büroalltag
+- [ ] Ein freies Linux, das zu mir passt
+
+Das letzte Ziel ist das größte. Mit keinem System, das ich bisher kennengelernt habe, bin ich
+richtig warm geworden. Am liebsten wäre mir eins, das sich so bedient wie meine Programme: klar,
+ruhig und auf das Wesentliche gebracht.
+
+Und dahinter steht ein Traum, der größer ist als mein Betrieb: **ein Betriebssystem und ein Netz,
+die niemandem gehören und darum allen.**
+
+Eins gleich vorweg: Das baue nicht ich. Dafür bin ich der Falsche. Es ist ein Gedanke und zugleich eine Frage. Wahrscheinlich
+hatten ihn viele schon vor mir. Vielleicht arbeitet längst jemand daran, und ich kenne es nur noch nicht. Ich hoffe, dass die
+Gemeinschaft so etwas eines Tages entstehen lässt, genau so, so ähnlich oder ganz anders, und dass ich dabei zusehen darf.
+Ob das überhaupt Sinn ergibt? [Darüber würde ich gern reden.](#6-und-was-meinst-du)
+
+Es klingt erst einmal nach Spinnerei. Deshalb erkläre ich es so, wie ich es selbst verstanden habe, nämlich an einem Mietshaus.
+
+### Das Hausbuch, das jeder hat
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/film-hausbuch.svg"><img src="bilder/film-hausbuch.svg" alt="Animierte Pixel-Bildgeschichte in drei Szenen: Im Keller eines Mietshauses führt ein Einzelner das Hausbuch und radiert nachts heimlich eine Seite weg. Dann hat jede Wohnung ihr eigenes Exemplar, und wer schummelt, wird von den Nachbarn erwischt. Am Ende wird aus den Häusern ein leuchtendes lila Netz ohne Mittelpunkt." width="100%"></picture>
+
+Stell dir ein Haus mit hundert Wohnungen vor. Im Keller liegt ein Hausbuch, in dem alles steht: wer welchen
+Schlüssel hat, wer was bezahlt hat und was beschlossen wurde. Dieses Buch führt einer allein. Solange er ehrlich
+ist, geht das gut. Radiert er nachts etwas weg, merkt es vielleicht niemand. So funktioniert heute das meiste im
+Netz: Einer führt das Buch, und alle anderen müssen ihm vertrauen.
+
+Jetzt bekommt jede Wohnung ihr eigenes Exemplar. Jeder neue Eintrag wird im Treppenhaus ausgerufen, alle prüfen ihn,
+und alle schreiben ihn auf. Wer nun heimlich in seinem Buch radiert, hat neunundneunzig andere Bücher gegen sich.
+Es braucht keinen Chef, der ihn überführt. Die Hausgemeinschaft ist die Instanz.
+
+Für Geld hat das im Jahr 2008 jemand aufgeschrieben, der sich Satoshi Nakamoto nannte. Daraus wurde der Bitcoin. Wer
+dahintersteckt, ist bis heute nicht geklärt. Mir geht es dabei nicht um Kurse und nicht ums Reichwerden. Für mich ist
+Nakamoto der Vorreiter eines Gedankens: Wildfremde Menschen können sich auf etwas einigen, ohne dass einer über ihnen steht.
+
+### Warum steht da immer einer in der Mitte?
+
+Wer ein Haus kauft, geht zum Notar. Käufer und Verkäufer können sich noch so sympathisch sein, das Geschäft machen sie nicht
+allein. Es fehlt die wichtigste Zutat, nämlich Vertrauen. Also stellt man jemanden in die Mitte, dem beide trauen. Beim Geld ist es die Bank,
+beim Grundstück das Grundbuchamt, im Netz die Plattform. Und wer in der Mitte steht, hat Macht.
+
+Was wäre, wenn man diese Mitte gar nicht mehr brauchte? Nicht, weil die Menschen plötzlich besser geworden sind, sondern weil alle
+dasselbe sehen. Wenn jeder nachschauen kann, muss keiner mehr glauben. Kontrolle gibt es dann immer noch, aber sie gilt für jeden
+gleich, und sie gehört keinem allein. Über der Gemeinschaft steht niemand. Bitcoin zeigt seit 2009, dass so etwas funktionieren kann:
+[Eine erfolgreiche Übernahme durch eine Mehrheit](https://www.bitcoin.com/de/get-started/blockchain-tech/infrastructure/51-percent-attack/) hat es dort bis heute nicht gegeben.
+
+Das lässt sich weiterdenken:
+
+- **Grundbuch.** Wem gehört was, seit wann, und wurde etwas geändert? Schweden hat das [mit so einem Hausbuch für alle schon erprobt](https://www.netzwoche.ch/news/2016-06-20/schweden-integriert-blockchain-beim-grundbuchamt).
+- **Weltwissen.** Bei Wikipedia schreiben Freiwillige gemeinsam auf, was die Menschheit weiß. Das gehört keinem Konzern und funktioniert trotzdem.
+- **Medizin.** Was Ärzte über eine Krankheit gelernt haben, sollte allen helfen. Wer der Patient war, geht niemanden etwas an.
+
+Daraus wird für mich eine einfache Regel: **Wissen soll frei sein, Menschen sollen geschützt sein.** Datenfreiheit und Datenschutz sind
+keine Gegner. Heute ist es oft genau andersherum: Das Wissen liegt hinter einer Bezahlschranke, und die Menschen liegen offen da.
+
+### Vom Hausherrn zum Hausmeister
+
+Was hat das mit einem Betriebssystem zu tun? Auf den meisten Rechnern benimmt es sich heute wie ein Hausherr. Es hat den Generalschlüssel für
+den ganzen Rechner, tauscht nachts die Schlösser aus und nennt das Update. In sein Buch lässt es niemanden schauen.
+
+Meine Hoffnung ist, dass diese Abhängigkeit eines Tages endet. Programme, Regeln und Änderungen stehen dann in einem öffentlichen
+Hausbuch. Jeder darf hineinsehen, jeder darf mitentwickeln, und keine Änderung rutscht unbemerkt durch. Mein Rechner
+fragt nicht mehr einen Konzern, ob ein Programm echt ist. Er fragt die Gemeinschaft.
+
+Ganz verschwinden wird das Betriebssystem dadurch nicht, denn irgendjemand muss Bildschirm, Tastatur und Speicher
+bedienen. Aber es schrumpft vom Hausherrn zum Hausmeister. Und damit kenne ich mich aus. `[;-)]`
+
+Ein Stück davon gibt es schon. Bei Debian, einem der großen freien Linux-Systeme, müssen sich neue Programmpakete seit Mai 2026
+[Byte für Byte nachbauen lassen](https://itsfoss.com/news/debian-makes-reproducible-builds-mandatory/). So kann jeder selbst prüfen, ob in dem fertigen Programm wirklich nur das steckt,
+was im offenen Bauplan steht.
+
+### Was mein Rechner damit zu tun hat
+
+Ich möchte KI in Zukunft bei mir zu Hause laufen lassen. Nicht, um damit anzugeben. Ich habe keine KI geschrieben und werde auch
+keine schreiben. Mir geht es um Zeit. Im Büro nimmt sie mir schon heute vieles ab: Rechnungen vorbereiten, Post sortieren,
+Protokolle schreiben, Diktiertes in sauberes Deutsch bringen. Jede Stunde, die der Papierkram nicht bekommt, ist wieder meine.
+
+Und ich möchte als kleiner Betrieb mithalten können. Arbeit wird teurer, und vieles wird von oben geregelt. Der Mindestlohn steigt
+[am 1. Januar 2027 auf 14,60 Euro](https://www.dgb.de/schwerpunkt/mindestlohn/++co++916083ea-bd10-11e4-93f3-52540023ef1a). Das schützt Leute, die sonst zu wenig bekämen, und das ist richtig so. Aber mir fehlt dabei etwas:
+dass sich gute Leistung wieder lohnt, statt dass vorher feststeht, was sie wert zu sein hat. In der DDR wurden Löhne und Preise von oben
+festgelegt. Gutgetan hat ihr das nicht.
+
+Mein nächster Schritt ist darum ein Rechner, der stark genug dafür ist, wahrscheinlich ein Mac. Ja, schon wieder Amerika. Den
+Widerspruch sehe ich selbst. Aber was darauf läuft und was damit passiert, bestimme dann ich.
+
+Jetzt stell dir vor, das macht nicht einer, sondern Tausende. Jeder gibt von seinem Rechner etwas ab, wenn er ihn gerade nicht braucht.
+Dann steht die KI nicht in einer Halle, die einem Konzern gehört, sondern in vielen Wohnzimmern, Werkstätten und Büros. Mein Beitrag macht
+mich freier, und alle Beiträge zusammen machen uns zu einer Gemeinschaft.
+
+Dafür habe ich mir eine Formel ausgedacht. Erst stand da überall ein Gleichheitszeichen: Arbeit ist gleich Chip ist gleich Zeit ist gleich
+Geld. Das stimmt so nicht, denn ein Chip ist noch keine Freizeit. Aber das eine wird zum anderen, und am Ende geht es im Kreis:
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/formel.svg"><img src="bilder/formel.svg" alt="Animierter Kreislauf: Chip und Strom werden zu Rechenleistung, damit nimmt die KI Arbeit ab, dabei kommt freie Zeit heraus, daraus entsteht Neues, daraus wird Währung, und ein Teil davon kauft den nächsten Chip." width="100%"></picture>
+
+Ganz einfach gesagt: Ich kaufe einen Rechner. Er nimmt mir Arbeit ab. Dadurch habe ich Zeit. Mit der Zeit mache ich etwas Neues. Das ist
+etwas wert. Und davon kaufe ich irgendwann den nächsten Rechner. Ob dieser Wert dann Euro heißt, Bitcoin oder
+Rechenzeit, die man untereinander tauscht, das weiß nur der liebe Gott.
+
+An einer Stelle kann der Kreis reißen, und die ist wichtig: Gesparte Zeit gehört nicht automatisch dem, der sie gespart hat. Wenn die
+Maschine einem anderen gehört, gehört ihm meistens auch die Zeit. Genau deshalb sollte sie bei vielen stehen.
+
+### Wo der Traum noch hakt
+
+**Unfälschbar ist nichts.** Bitcoin ist nur so lange sicher, wie [die Mehrheit der Rechenleistung ehrlich bleibt](https://www.strategy.com/media/articles/bitcoin-whitepaper).
+Und ausgerechnet dort bündeln inzwischen [vier Zusammenschlüsse über 70 Prozent](https://cryptoslate.com/bitcoin-mining-pools-in-2026-hashrate-consolidation-is-creating-a-two-tier-market-and-smaller-miners-are-feeling-it/). Auch der Code hatte schon einen
+bösen Fehler: 2010 entstanden durch ihn [184 Milliarden Bitcoin aus dem Nichts](https://en.bitcoin.it/wiki/CVE-2010-5139). Gerettet haben das Menschen, die
+hingesehen und den Fehler innerhalb weniger Stunden behoben haben.
+
+**Geprüft heißt nicht wahr.** Wenn hundert Nachbarn denselben falschen Zählerstand abschreiben, steht er hundertmal falsch
+im Buch. Die Gemeinschaft kann beweisen, dass nichts verändert wurde. Ob es von Anfang an stimmte, muss trotzdem einer
+nachsehen, der in den Keller geht.
+
+**Nicht alles gehört ins Treppenhaus.** Namen, Schlüssel und Adressen meiner Kunden haben in einem öffentlichen Buch nichts
+verloren. Hinein darf höchstens ein Fingerabdruck, der verrät, ob etwas verändert wurde, aber nicht, was darin steht.
+
+Dazu kommt das Recht: Wer verlangen darf, dass etwas gelöscht wird, passt schlecht zu einem Buch, das nichts vergisst. Die
+europäischen Datenschützer haben dazu [eigene Leitlinien](https://edpb.europa.eu/documents/guideline/guidelines-022025-on-processing-of-personal-data-through-blockchain_en) geschrieben.
+
+**Der in der Mitte kann mehr als stempeln.** Ein Notar erklärt auch, was man da unterschreibt, und passt auf den auf, der weniger
+Ahnung hat. Ein Buch macht das nicht. Ganz ohne solche Menschen wird es also nicht gehen, aber vielleicht mit weniger Macht in einer Hand.
+
+**Viele kleine Rechner sind noch kein großer.** Es gibt schon KI-Modelle, die übers Internet auf verteilten Rechnern gelernt haben. Dahinter steckte
+aber [tausendmal weniger Rechenarbeit](https://epoch.ai/gradient-updates/how-far-can-decentralized-training-over-the-internet-scale) als hinter den großen. Fertige Modelle zu Hause benutzen, das geht dagegen heute schon.
+
+**Umsonst ist es auch nicht.** Allein der Bitcoin verbraucht nach Schätzungen [bis zu 0,8 Prozent des Stroms auf der Welt](https://www.theblock.co/amp/post/383997/2026-bitcoin-mining-outlook).
+So viel Aufwand braucht nicht jede Gemeinschaft. Aber wer Unabhängigkeit will, muss auch über ihren Preis reden.
+
+Ist das nun ein Traum oder Unsinn? Die einzelnen Bausteine gibt es. Ob daraus je ein ganzes Haus wird, weiß ich nicht. Aber
+Linux war 1991 auch nur das Hobby eines Studenten, und heute läuft ein großer Teil des Internets damit. Meine Programme sollen ein kleiner Beitrag
+dazu sein, dass wieder mehr Leute selbst ins Buch schauen.
+
+---
+
+## 6. Und was meinst du?
+
+Auf manches davon bin ich nicht allein gekommen. Die Richtung hatte ich schon länger im Kopf, aber ich steckte fest und konnte mich nicht
+herausdenken. Dann kamen gute Gespräche mit Philipp. Er sieht manches anders als ich, und bei einigem musste ich sofort nicken, weil es
+einfach logisch ist. Danke dafür.
+
+Solche Gespräche sind selten. Ich kenne viele, die mit KI herumspielen und Bilder machen. Aber ich kenne kaum jemanden, der sich
+ernsthaft damit auseinandersetzt, was sie mit uns macht und was wir mit ihr machen könnten. Das ist schade. Vielleicht verstehen auch
+nur wenige, worauf ich hier hinauswill. Umso mehr würde ich mich über die wenigen freuen.
+
+Darum ist das hier eine offene Frage. Gibt es so etwas schon? Arbeitest du vielleicht sogar daran? Oder ist es Unsinn, und wenn ja, warum?
+
+<p align="center"><a href="https://github.com/jensklugele/jensklugele/issues/1"><img src="https://img.shields.io/badge/Traum%20oder%20Unsinn%3F-Hier%20mitreden-7c3aed?style=for-the-badge&labelColor=0d0614" alt="Traum oder Unsinn? Hier mitreden"></a></p>
+
+<sub>Zum Schreiben braucht man ein kostenloses GitHub-Konto, lesen kann jeder. Deutsch oder Englisch, beides ist recht.</sub>
+
+---
+
+<p align="center"><a href="README.md">← Zurück zur Startseite und zu den Programmen</a> · <a href="#die-kapitel">Nach oben zu den Kapiteln</a></p>
+
+<p align="center"><sub>JK Soft · Jens Kutzscher · Leipzig<br>Die Ideen kommen von mir, den Code schreibt die KI. Die Zweifel habe ich selbst.</sub></p>
