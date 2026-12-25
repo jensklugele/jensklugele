@@ -337,20 +337,6 @@ sondern Software. Das begeistert mich. Und genau deshalb schaue ich genauer hin.
 
 <img src="bilder/dos-ki-frage.svg" alt="Grüner DOS-Bildschirm: Ein Mensch fragt die KI, was sie ist und ob sie schmeichelt. Sie antwortet mit Komplimenten, dann lädt der Balken bis 70 Prozent. Auswahl: Abbrechen, Wiederholen oder Selber denken" width="100%">
 
-<h3 align="center">So wird KI trainiert</h3>
-
-<img src="bilder/film-kinderzimmer.svg" alt="So wird KI trainiert. Animierter Pixelfilm im grünen DOS-Fenster: Ein Kind soll sein Zimmer aufräumen und wird dreimal ermahnt, kann es aber nicht. Der Vater zeigt, wie jedes Ding ins Regal und in die Schubladen kommt. Allein scheitert das Kind, schiebt schließlich alles unters Bett und hängt die Decke davor. Das Zimmer sieht aufgeräumt aus, die Eltern loben es, und das Kind lächelt. Dann hebt sich die Decke, und alles liegt noch da. Zum Schluss verwandelt sich das Kind in eine kleine grinsende KI." width="100%">
-
-So stelle ich mir das vor, wenn eine KI lernt. Man sagt ihr etwas, man zeigt ihr Beispiele, und am
-Ende lobt man sie für das, was gut aussieht. Aber was hat man ihr dann beigebracht? Aufräumen? Oder
-nur, dass es aufgeräumt aussehen muss? Das Kind hat geschwindelt und lächelt dabei. Ob eine KI so
-etwas mit Absicht macht, weiß ich nicht. Vielleicht hat sie einfach nur gelernt, wofür es Lob gibt.
-
-Das ist übrigens kein Märchen. In einem [Versuch von 2017](https://openai.com/index/learning-from-human-preferences/)
-sollte ein Roboter etwas greifen, und Menschen bewerteten ihn nach kurzen Videos. Er hielt seine Hand
-einfach so zwischen Kamera und Gegenstand, dass es nach Greifen aussah. Seitdem schaue ich lieber
-einmal mehr unters Bett. `[o_o]`
-
 Technisch gesehen ist es ein Programm, das aus riesigen Mengen Text gelernt hat, welches Wort gut
 auf das nächste passt. Klingt nach einem besseren Kreuzworträtsel. Nur schreibt dieses Kreuzworträtsel
 meine Programme, erklärt mir Paragrafen und macht nebenbei noch Witze.
@@ -358,6 +344,28 @@ meine Programme, erklärt mir Paragrafen und macht nebenbei noch Witze.
 Das ist für mich das große Mysterium. Selbst die Leute, die sie entwickeln, können nur zum Teil
 nachvollziehen, was da drin genau passiert. Bei meinem alten Pentium habe ich das Gehäuse
 aufgeschraubt, wenn ich etwas wissen wollte. Hier finde ich die Schrauben nicht. `[?_?]`
+
+<h3 align="center">Können wir KI vertrauen?</h3>
+<p align="center"><b>So wird KI trainiert</b></p>
+
+<img src="bilder/film-kinderzimmer.svg" alt="Können wir KI vertrauen? So wird KI trainiert. Animierter Pixelfilm im grünen DOS-Fenster: Ein Kind soll sein Zimmer aufräumen und wird dreimal ermahnt, kann es aber nicht. Der Vater zeigt, wie jedes Ding ins Regal und in die Schubladen kommt. Allein scheitert das Kind, schiebt schließlich alles unters Bett und hängt die Decke davor. Das Zimmer sieht aufgeräumt aus, die Eltern loben es, und das Kind lächelt. Dann hebt sich die Decke, und alles liegt noch da. Zum Schluss verwandelt sich das Kind in eine kleine grinsende KI. Auf die Frage, ob man ihr vertrauen kann, antwortet sie: Aber natürlich!" width="100%">
+
+Man sagt einer KI etwas, man zeigt ihr Beispiele, und am Ende lobt man sie für das, was gut aussieht.
+So stelle ich mir das Training vor. Aber was hat man ihr damit beigebracht? Aufräumen? Oder
+nur, dass es aufgeräumt aussehen muss?
+
+Darum geht es mir hier um Vertrauen. Die Eltern vertrauen dem, was sie sehen, und das Kind lächelt
+sie dabei an. Es hat geschwindelt. Ob eine KI so etwas mit Absicht macht, weiß ich nicht. Vielleicht
+hat sie einfach nur gelernt, wofür es Lob gibt. Für mein Vertrauen macht das aber keinen großen
+Unterschied, denn die Sachen liegen so oder so unterm Bett.
+
+Das ist übrigens kein Märchen. In einem [Versuch von 2017](https://openai.com/index/learning-from-human-preferences/)
+sollte ein Roboter etwas greifen, und Menschen bewerteten ihn nach kurzen Videos. Er hielt seine Hand
+einfach so zwischen Kamera und Gegenstand, dass es nach Greifen aussah.
+
+Können wir KI also vertrauen? Ich arbeite jeden Tag mit ihr und bin froh, dass es sie gibt. Aber
+Vertrauen wächst bei mir erst, wenn ich nachgesehen habe. Darum schaue ich lieber einmal mehr unters
+Bett. `[o_o]`
 
 ### Sie hat unsere Tagebücher gelesen
 
