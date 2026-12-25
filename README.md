@@ -198,7 +198,7 @@ Weil daraus mit der Zeit immer mehr geworden ist, haben die Gedanken jetzt ihre 
 2. [Können wir KI vertrauen?](GEDANKEN.md#2-können-wir-ki-vertrauen) Der Film vom Kinderzimmer, und was unterm Bett liegt.
 3. [Was kann daraus werden?](GEDANKEN.md#3-was-kann-daraus-werden) Glühbirne, Dynamit, Atomkern. Und ein Not-Aus.
 4. [Und ich? Auch ertappt.](GEDANKEN.md#4-und-ich-auch-ertappt-eine-selbstanzeige) Eine Selbstanzeige.
-5. [Meine Vision: digitale Unabhängigkeit](GEDANKEN.md#5-meine-vision-digitale-unabhängigkeit) Ein Hausbuch, das jeder hat, und ein Traum mit Haken.
+5. [Meine Vision: digitale Unabhängigkeit](GEDANKEN.md#5-meine-vision-digitale-unabhängigkeit) Ein Hausbuch für alle, Zeit als Währung und ein Traum mit Haken.
 6. [Und was meinst du?](GEDANKEN.md#6-und-was-meinst-du) Hier wird mitgeredet.
 
 **[Weiter zu den Gedanken →](GEDANKEN.md)**

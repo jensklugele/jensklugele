@@ -23,7 +23,7 @@
 2. [Können wir KI vertrauen?](#2-können-wir-ki-vertrauen) Der Film vom Kinderzimmer, und was unterm Bett liegt.
 3. [Was kann daraus werden?](#3-was-kann-daraus-werden) Glühbirne, Dynamit, Atomkern. Und ein Not-Aus.
 4. [Und ich? Auch ertappt.](#4-und-ich-auch-ertappt-eine-selbstanzeige) Eine Selbstanzeige.
-5. [Meine Vision: digitale Unabhängigkeit](#5-meine-vision-digitale-unabhängigkeit) Ein Hausbuch, das jeder hat, und ein Traum mit Haken.
+5. [Meine Vision: digitale Unabhängigkeit](#5-meine-vision-digitale-unabhängigkeit) Ein Hausbuch für alle, Zeit als Währung und ein Traum mit Haken.
 6. [Und was meinst du?](#6-und-was-meinst-du) Hier wird mitgeredet.
 
 ---
@@ -400,22 +400,43 @@ Jetzt stell dir vor, das macht nicht einer, sondern Tausende. Jeder gibt von sei
 Dann steht die KI nicht in einer Halle, die einem Konzern gehört, sondern in vielen Wohnzimmern, Werkstätten und Büros. Mein Beitrag macht
 mich freier, und alle Beiträge zusammen machen uns zu einer Gemeinschaft.
 
+### Die Währung heißt Zeit
+
 Dafür habe ich mir eine Formel ausgedacht. Erst stand da überall ein Gleichheitszeichen: Arbeit ist gleich Chip ist gleich Zeit ist gleich
-Geld. Das stimmt so nicht, denn ein Chip ist noch keine Freizeit. Aber das eine wird zum anderen, und am Ende geht es im Kreis:
+Geld. Das stimmt so nicht, denn ein Chip ist noch keine Freizeit. Aber das eine wird zum anderen. Und was am Ende zählt, ist nicht das Geld,
+sondern die Zeit:
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/formel.svg"><img src="bilder/formel.svg" alt="Animierter Kreislauf: Chip und Strom werden zu Rechenleistung, damit nimmt die KI Arbeit ab, dabei kommt freie Zeit heraus, daraus entsteht Neues, daraus wird Währung, und ein Teil davon kauft den nächsten Chip." width="100%"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/formel-zeit.svg"><img src="bilder/formel-zeit.svg" alt="Animierte Kette: Chip und Strom werden zu Rechenleistung, damit nimmt die KI Arbeit ab. Dann kommt die Frage, wem die Maschine gehört. In der Mitte steht als Ergebnis eine große Uhr: Zeit, die Währung, die jeder hat. Ausgegeben wird sie für das, was ich will, und für das, was ich muss. Ein Stück davon wird zu Geld und kauft den nächsten Chip, und der Kreis beginnt von vorn." width="100%"></picture>
 
-Ganz einfach gesagt: Ich kaufe einen Rechner. Er nimmt mir Arbeit ab. Dadurch habe ich Zeit. Mit der Zeit mache ich etwas Neues. Das ist
-etwas wert. Und davon kaufe ich irgendwann den nächsten Rechner. Ob dieser Wert dann Euro heißt, Bitcoin oder
-Rechenzeit, die man untereinander tauscht, das weiß nur der liebe Gott.
+Ganz einfach gesagt: Ich kaufe einen Rechner. Er nimmt mir Arbeit ab. Dadurch habe ich Zeit. Und die gebe ich aus, wie ich will oder wie
+ich muss: für die Familie, für eine Idee, für die nächste Baustelle. Ein Stück davon wird zu Geld, davon kaufe ich den nächsten Rechner,
+und der Kreis geht von vorne los.
 
-An einer Stelle kann der Kreis reißen, und die ist wichtig: Gesparte Zeit gehört nicht automatisch dem, der sie gespart hat. Wenn die
-Maschine einem anderen gehört, gehört ihm meistens auch die Zeit. Genau deshalb sollte sie bei vielen stehen.
+Darum glaube ich, dass die Währung der Zukunft Zeit heißt. Geld kann man drucken, Zeit nicht. Jeder bekommt am Morgen dieselben 24 Stunden,
+der Konzernchef genauso wie der Hausmeister. Der Unterschied ist nur, wie viele davon einem selbst gehören. Und da kommt die Rechenleistung
+ins Spiel. Sie macht den Tag nicht länger, aber sie gibt mir Stunden zurück, die sonst der Papierkram bekommen hätte. Wer eigene
+Rechenleistung hat, hat am Ende also mehr eigene Zeit. Es ist die einzige Währung, die wirklich jeder besitzt. Nur den Kontostand kennt keiner.
+
+Ganz allein bin ich mit dem Gedanken nicht. Sam Altman, der Chef von OpenAI, sagte 2024, [Rechenleistung werde die Währung der Zukunft](https://lexfridman.com/sam-altman-2-transcript).
+Ich würde einen Schritt weitergehen. Für mich ist Rechenleistung nur der Geldschein. Was er wert ist, zeigt erst die Zeit, die ich dafür
+bekomme. Und mit Zeit bezahlen, das gibt es längst: In einer [Zeitbank](https://www.tips.at/nachrichten/gmunden/land-leute/710250-nachbarschaftshilfe-oeffnet-das-herz) hilft man eine Stunde und bekommt später selbst eine Stunde
+Hilfe. Welche Arbeit es war, spielt dabei keine Rolle.
+
+Drei schwache Glieder hat die Kette, und die gehören dazu:
+
+- **Wem gehört die Maschine?** Gesparte Zeit gehört nicht automatisch dem, der sie gespart hat. Wenn die Maschine einem anderen gehört,
+  gehört ihm meistens auch die Zeit. Genau deshalb sollte sie bei vielen stehen.
+- **Wer füllt die freie Stunde?** Wer schneller fertig ist, bekommt gern noch einen Stapel dazu. Dann ist die Arbeit mehr geworden und
+  nicht die Zeit. Eine freie Stunde muss man auch verteidigen.
+- **Zeit passt in kein Sparschwein.** Die Stunde von heute ist morgen weg. Tauschen kann man deshalb nie die Zeit selbst, sondern nur das,
+  was jemand in ihr geleistet hat, ein Mensch oder eine Maschine. Ob man das dann in Stunden aufschreibt, in Rechenzeit oder doch wieder in
+  Euro, das weiß nur der liebe Gott.
 
 ### Wo der Traum noch hakt
 
 **Unfälschbar ist nichts.** Bitcoin ist nur so lange sicher, wie [die Mehrheit der Rechenleistung ehrlich bleibt](https://www.strategy.com/media/articles/bitcoin-whitepaper).
-Und ausgerechnet dort bündeln inzwischen [vier Zusammenschlüsse über 70 Prozent](https://cryptoslate.com/bitcoin-mining-pools-in-2026-hashrate-consolidation-is-creating-a-two-tier-market-and-smaller-miners-are-feeling-it/). Auch der Code hatte schon einen
+Und ausgerechnet dort bündeln inzwischen [vier Zusammenschlüsse über 70 Prozent](https://cryptoslate.com/bitcoin-mining-pools-in-2026-hashrate-consolidation-is-creating-a-two-tier-market-and-smaller-miners-are-feeling-it/).
+Die Rechner gehören dabei meist vielen einzelnen Betreibern, und die können den Zusammenschluss wechseln. Bequem ist die Ballung trotzdem nicht. Auch der Code hatte schon einen
 bösen Fehler: 2010 entstanden durch ihn [184 Milliarden Bitcoin aus dem Nichts](https://en.bitcoin.it/wiki/CVE-2010-5139). Gerettet haben das Menschen, die
 hingesehen und den Fehler innerhalb weniger Stunden behoben haben.
 
@@ -423,8 +444,9 @@ hingesehen und den Fehler innerhalb weniger Stunden behoben haben.
 im Buch. Die Gemeinschaft kann beweisen, dass nichts verändert wurde. Ob es von Anfang an stimmte, muss trotzdem einer
 nachsehen, der in den Keller geht.
 
-**Nicht alles gehört ins Treppenhaus.** Namen, Schlüssel und Adressen meiner Kunden haben in einem öffentlichen Buch nichts
-verloren. Hinein darf höchstens ein Fingerabdruck, der verrät, ob etwas verändert wurde, aber nicht, was darin steht.
+**Nicht alles gehört ins Treppenhaus.** Namen, Schlüssel und Adressen meiner Kunden haben in einem öffentlichen Buch nichts verloren.
+Auch ein digitaler Fingerabdruck davon ist kein Freifahrtschein, denn er kann rechtlich immer noch zu einem Menschen gehören. Die Daten
+bleiben deshalb bei mir, und ins Buch kommt höchstens ein besonders geschützter Nachweis, dass nichts verändert wurde.
 
 Dazu kommt das Recht: Wer verlangen darf, dass etwas gelöscht wird, passt schlecht zu einem Buch, das nichts vergisst. Die
 europäischen Datenschützer haben dazu [eigene Leitlinien](https://edpb.europa.eu/documents/guideline/guidelines-022025-on-processing-of-personal-data-through-blockchain_en) geschrieben.
@@ -435,7 +457,8 @@ Ahnung hat. Ein Buch macht das nicht. Ganz ohne solche Menschen wird es also nic
 **Viele kleine Rechner sind noch kein großer.** Es gibt schon KI-Modelle, die übers Internet auf verteilten Rechnern gelernt haben. Dahinter steckte
 aber [tausendmal weniger Rechenarbeit](https://epoch.ai/gradient-updates/how-far-can-decentralized-training-over-the-internet-scale) als hinter den großen. Fertige Modelle zu Hause benutzen, das geht dagegen heute schon.
 
-**Umsonst ist es auch nicht.** Allein der Bitcoin verbraucht nach Schätzungen [bis zu 0,8 Prozent des Stroms auf der Welt](https://www.theblock.co/amp/post/383997/2026-bitcoin-mining-outlook).
+**Umsonst ist es auch nicht.** Allein der Bitcoin verbrauchte nach einer [Schätzung der Universität Cambridge](https://www.jbs.cam.ac.uk/2025/cambridge-study-sustainable-energy-rising-in-bitcoin-mining/)
+von 2025 rund ein halbes Prozent des Stroms auf der Welt, und es wird eher mehr.
 So viel Aufwand braucht nicht jede Gemeinschaft. Aber wer Unabhängigkeit will, muss auch über ihren Preis reden.
 
 Ist das nun ein Traum oder Unsinn? Die einzelnen Bausteine gibt es. Ob daraus je ein ganzes Haus wird, weiß ich nicht. Aber

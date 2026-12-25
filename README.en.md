@@ -167,7 +167,7 @@ Because there is more and more of it over time, the thoughts now have a page of 
 2. [Can we trust AI?](THOUGHTS.md#2-can-we-trust-ai) The film from the child's room, and what is under the bed.
 3. [What could become of it?](THOUGHTS.md#3-what-could-become-of-it) Light bulb, dynamite, atomic nucleus. And an emergency stop.
 4. [And me? Guilty as charged.](THOUGHTS.md#4-and-me-guilty-as-charged-a-self-indictment) A self-indictment.
-5. [My vision: digital independence](THOUGHTS.md#5-my-vision-digital-independence) A house book that everyone has, and a dream with a catch.
+5. [My vision: digital independence](THOUGHTS.md#5-my-vision-digital-independence) A house book for everyone, time as a currency, and a dream with a catch.
 6. [So what do you think?](THOUGHTS.md#6-so-what-do-you-think) This is where you join in.
 
 **[On to the thoughts →](THOUGHTS.md)**

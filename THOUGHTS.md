@@ -23,7 +23,7 @@
 2. [Can we trust AI?](#2-can-we-trust-ai) The film from the child's room, and what is under the bed.
 3. [What could become of it?](#3-what-could-become-of-it) Light bulb, dynamite, atomic nucleus. And an emergency stop.
 4. [And me? Guilty as charged.](#4-and-me-guilty-as-charged-a-self-indictment) A self-indictment.
-5. [My vision: digital independence](#5-my-vision-digital-independence) A house book that everyone has, and a dream with a catch.
+5. [My vision: digital independence](#5-my-vision-digital-independence) A house book for everyone, time as a currency, and a dream with a catch.
 6. [So what do you think?](#6-so-what-do-you-think) This is where you join in.
 
 ---
@@ -251,21 +251,31 @@ So my next step is a computer strong enough for the job, probably a Mac. Yes, Am
 
 Now imagine that not one person does this, but thousands. Everyone shares a bit of their computer when they don't need it. Then the AI no longer sits in a hall owned by a corporation, but in many living rooms, workshops and offices. My share makes me freer, and all the shares together make us a community.
 
-I came up with a formula for that. At first there was an equals sign everywhere: work equals chip equals time equals money. That isn't right, because a chip is not free time yet. But one turns into the other, and in the end it goes round in a circle:
+### The currency is time
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/formel-en.svg"><img src="bilder/formel-en.svg" alt="Animated cycle: chips and power become computing power, with it AI takes over work, free time comes out, new things grow from it, that becomes currency, and part of it buys the next chip." width="100%"></picture>
+I came up with a formula for that. At first there was an equals sign everywhere: work equals chip equals time equals money. That isn't right, because a chip is not free time yet. But one turns into the other. And what counts in the end is not the money but the time:
 
-In plain words: I buy a computer. It takes work off my hands. That gives me time. With that time I do something new. That is worth something. And one day it pays for the next computer. Whether that value will then be called euros, bitcoin or computing time that people swap with each other, only the good Lord knows.
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/formel-zeit-en.svg"><img src="bilder/formel-zeit-en.svg" alt="Animated chain: chips and power become computing power, with it AI takes over work. Then comes the question of who owns the machine. In the middle stands the result, a big clock: time, the currency everyone has. It is spent on what I want and on what I have to do. A piece of it turns into money and buys the next chip, and the circle starts again." width="100%"></picture>
 
-There is one place where the circle can break, and it matters: time saved does not automatically belong to the person who saved it. If the machine belongs to somebody else, the time usually does too. That is exactly why it should stand in many places.
+In plain words: I buy a computer. It takes work off my hands. That gives me time. And I spend it the way I want to or the way I have to: on my family, on an idea, on the next job. A piece of it turns into money, that buys the next computer, and the circle starts all over again.
+
+That is why I believe the currency of the future is time. You can print money, but not time. Everybody gets the same 24 hours in the morning, the head of a corporation just like the caretaker. The only difference is how many of them belong to yourself. And this is where computing power comes in. It doesn't make the day longer, but it gives me back hours that the paperwork would have taken. So if you have your own computing power, you end up with more time of your own. It is the only currency that everybody really owns. It's just that nobody knows their balance.
+
+I am not quite alone with this thought. Sam Altman, the head of OpenAI, said in 2024 that [computing power would be the currency of the future](https://lexfridman.com/sam-altman-2-transcript). I would go one step further. To me, computing power is only the banknote. What it is worth only shows in the time I get for it. And paying with time has been around for a while: in a [time bank](https://www.tips.at/nachrichten/gmunden/land-leute/710250-nachbarschaftshilfe-oeffnet-das-herz) (article in German) you help for an hour and later get an hour of help yourself. It doesn't matter what kind of work it was.
+
+The chain has three weak links, and they are part of the story:
+
+- **Who owns the machine?** Time saved does not automatically belong to the person who saved it. If the machine belongs to somebody else, the time usually does too. That is exactly why it should stand in many places.
+- **Who fills the free hour?** If you finish faster, you are easily handed another pile. Then there is more work, not more time. A free hour also has to be defended.
+- **Time doesn't fit into a piggy bank.** Today's hour is gone tomorrow. So you can never swap time itself, only what somebody has done in it, a person or a machine. Whether that will be written down in hours, in computing time or in euros after all, only the good Lord knows.
 
 ### Where the dream still gets stuck
 
-**Nothing is impossible to forge.** Bitcoin is only secure as long as [the majority of the computing power stays honest](https://www.strategy.com/media/articles/bitcoin-whitepaper). And that is exactly where [four pools now bundle more than 70 percent](https://cryptoslate.com/bitcoin-mining-pools-in-2026-hashrate-consolidation-is-creating-a-two-tier-market-and-smaller-miners-are-feeling-it/). The code has had a nasty bug as well: in 2010 it created [184 billion bitcoins out of thin air](https://en.bitcoin.it/wiki/CVE-2010-5139). What saved the day was people who paid attention and fixed the bug within hours.
+**Nothing is impossible to forge.** Bitcoin is only secure as long as [the majority of the computing power stays honest](https://www.strategy.com/media/articles/bitcoin-whitepaper). And that is exactly where [four pools now bundle more than 70 percent](https://cryptoslate.com/bitcoin-mining-pools-in-2026-hashrate-consolidation-is-creating-a-two-tier-market-and-smaller-miners-are-feeling-it/). The machines mostly belong to many separate operators, and those can switch pools. It is still an uncomfortable concentration. The code has had a nasty bug as well: in 2010 it created [184 billion bitcoins out of thin air](https://en.bitcoin.it/wiki/CVE-2010-5139). What saved the day was people who paid attention and fixed the bug within hours.
 
 **Verified does not mean true.** If a hundred neighbours copy the same wrong meter reading, it is wrong in the book a hundred times. The community can prove that nothing has been changed. Whether it was right in the first place still has to be checked by somebody who goes down to the basement.
 
-**Not everything belongs in the stairwell.** My customers' names, keys and addresses have no place in a public book. At most a fingerprint may go in, one that reveals whether something has been changed but not what it says.
+**Not everything belongs in the stairwell.** My customers' names, keys and addresses have no place in a public book. Even a digital fingerprint of them is no free pass, because legally it can still belong to a person. So the data stays with me, and at most a specially protected proof that nothing has been changed goes into the book.
 
 Then there is the law: a right to have something deleted sits badly with a book that never forgets. The European data protection authorities have written [guidelines of their own](https://edpb.europa.eu/documents/guideline/guidelines-022025-on-processing-of-personal-data-through-blockchain_en) on this.
 
@@ -273,7 +283,7 @@ Then there is the law: a right to have something deleted sits badly with a book 
 
 **Many small computers are not one big one yet.** There are already AI models that learned over the internet on scattered machines. But [a thousand times less computing work](https://epoch.ai/gradient-updates/how-far-can-decentralized-training-over-the-internet-scale) went into them than into the big ones. Using finished models at home, on the other hand, already works today.
 
-**It isn't free either.** By some estimates Bitcoin alone uses [up to 0.8 percent of the world's electricity](https://www.theblock.co/amp/post/383997/2026-bitcoin-mining-outlook). Not every community needs that much effort. But if you want independence, you have to talk about its price as well.
+**It isn't free either.** By an [estimate from the University of Cambridge](https://www.jbs.cam.ac.uk/2025/cambridge-study-sustainable-energy-rising-in-bitcoin-mining/) from 2025, bitcoin alone used around half a percent of the world's electricity, and that is more likely to go up than down. Not every community needs that much effort. But if you want independence, you have to talk about its price as well.
 
 So is it a dream or nonsense? The individual building blocks exist. Whether they will ever become a whole house, I don't know. But in 1991 Linux was just a student's hobby too, and today it runs a large part of the internet. My programs are meant to be a small contribution to more people looking into the book for themselves again.
 
