@@ -284,7 +284,21 @@ Mal wurde die Rückseite erst ernst genommen, als es kein Zurück mehr gab.
 <img src="bilder/dos-schalter.svg" alt="Grüner DOS-Bildschirm: Bei der KI ist noch offen, was sie bringt. Ausschalten ist noch möglich. Frage: Not-Aus jetzt einbauen? Ja oder Suchen wir später. Hinweis: Später wurde schon dreimal probiert" width="100%">
 
 Bei der KI stehen wir an der Stelle, an der die anderen schon vorbei waren. Hoffe ich jedenfalls. Wir
-klatschen gerade noch, wie damals bei der ersten Glühbirne. Darum wünsche ich mir, dass wir uns dieses eine Mal nicht so
+klatschen gerade noch, wie damals bei der ersten Glühbirne.
+
+Und während ich das hier schreibe, fällt mir auf, wie schnell das alles geht. Es ist noch gar nicht lange
+her, da war es eine kleine Wissenschaft, der KI die richtige Frage zu stellen. Es gab Kurse dafür und
+Listen mit Zauberwörtern. Heute nuschle ich ihr einen halben Satz hin, deute den Rest nur an, und sie
+versteht mich trotzdem. Manchmal kommt es mir vor, als könnte sie Gedanken lesen, samt Komma. Ohne das
+gäbe es die Projekte auf dieser Seite gar nicht. `[o_O]`
+
+Das ist fantastisch. Und im nächsten Moment wird mir mulmig. Ich will mir damit nur den Papierkram vom
+Hals schaffen. Ich könnte aber genauso gut der verrückte Professor aus dem Film sein, der im Keller an
+etwas ganz anderem schraubt. Für die Kernspaltung brauchte es noch ein Labor und einige der klügsten Köpfe ihrer
+Zeit. Hier reichen ein Sofa und eine Idee, und auf dem Sofa kann jeder sitzen. Ein paar Sperren sind
+eingebaut, aber ob die immer halten, weiß ich nicht. Wo führt das hin?
+
+Ich habe darauf keine Antwort. Gerade darum wünsche ich mir, dass wir uns dieses eine Mal nicht so
 sicher sind und den Schalter einbauen, bevor wir ihn brauchen.
 
 Ich meine damit etwas ganz Einfaches. Es muss jemand im letzten Moment sagen können: Das war ein Fehler.

@@ -196,7 +196,13 @@ It wasn't all bad, of course. I don't want to live without electricity, or dig e
 
 <img src="bilder/dos-schalter-en.svg" alt="Green DOS screen: with AI it is still open what it will bring. Switching it off is still possible. Install an emergency stop now? Yes or find it later. Note: later has already been tried three times" width="100%">
 
-With AI we are standing at the point the others had already passed. At least I hope so. We are still applauding, as people did for the first light bulb. That is why I wish that just this once we would not be so sure of ourselves, and would install the switch before we need it.
+With AI we are standing at the point the others had already passed. At least I hope so. We are still applauding, as people did for the first light bulb.
+
+And while I am writing this, I notice how fast it is all moving. Not long ago, asking an AI the right question was a small science of its own. There were courses for it and lists of magic words. Today I mumble half a sentence, only hint at the rest, and it understands me anyway. Sometimes it feels as if it could read my mind, commas included. Without that, the projects on this page would not exist at all. `[o_O]`
+
+That is fantastic. And a moment later I get a queasy feeling. All I want is to get the paperwork off my back. But I could just as well be the mad professor from the movies, tinkering with something very different in his basement. Nuclear fission still took a laboratory and some of the brightest minds of their time. Here a sofa and an idea will do, and anyone can sit on a sofa. A few safeguards are built in, but whether they always hold, I don't know. Where is this going?
+
+I have no answer to that. Which is exactly why I wish that just this once we would not be so sure of ourselves, and would install the switch before we need it.
 
 I mean something very simple. Someone has to be able to say at the last moment: this was a mistake. We switch it off, we reset, we press delete. And then it has to actually go off. That is not a given: in experiments some AI models got around their own shutdown command in order to finish their task first. Experts disagree about exactly why. The fact that they have to disagree is enough for me.
 
