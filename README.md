@@ -329,39 +329,52 @@ das für eine eigene Meinung halten. Gegenmittel gibt es übrigens kostenlos: se
 vergleichen, einmal drüber schlafen. Wer sich jetzt angesprochen fühlt, ist herzlich eingeladen. Der
 erste Schritt ist schon geschafft.
 
-### Und ich? Auch ertappt
+---
 
-Bevor hier einer denkt, der Hausmeister spielt den Richter: Ich weiß es auch nicht. Niemand weiß es.
+## Selbstanzeige
 
-Wenn mich einer fragt, Ja oder Nein, dann bin ich für die KI. So wie ich für die Glühbirne bin.
-Ich sitze ja selbst jeden Abend im Hellen, weil sie einer erfunden hat, und möchte nicht zurück zur
-Kerze. Mit der KI ist es genauso: Ich nutze sie jeden Tag, und damit bin ich Teil des Problems. Hinter
-jeder Antwort stehen Rechenzentren, und deren Stromverbrauch soll sich bis 2030 ungefähr verdoppeln. Ein guter Teil davon geht vermutlich für
-Unsinn drauf. Auch für meinen. Während ich hier grüne Buchstaben blinken lasse, ist die Technik längst
-drei Schritte weiter, und vielleicht kräht in zwei Jahren kein Hahn mehr nach meinen Programmen.
+<img src="bilder/dos-selbstanzeige.svg" alt="Grüner DOS-Bildschirm mit einem Spiegel: Selbstanzeige gegen den Hausmeister. Nutzt die KI jeden Tag: ja. Kennt die Kehrseite: ja. Macht trotzdem weiter: ja. Hat am meisten davon: er selbst. Mildernde Umstände: keine beantragt. Überspringen: außer Betrieb" width="100%">
 
-Heute helfen sie mir. Und da liegt der Hund begraben: mir. Zu glauben, die breite Masse hätte auf die
-Werkzeuge eines Hausmeisters aus Leipzig gewartet, wäre vermessen. Genau genommen ist es also egoistisch.
-Ich belaste den Planeten, damit ich abends keine Protokolle mehr abtippen muss. Gut möglich, dass man
-über meine Generation einmal sagt, sie habe es gewusst und trotzdem mitgemacht. Ich könnte nicht
-widersprechen.
+> [!IMPORTANT]
+> **Diesen Abschnitt bitte nicht überspringen.** Bis hierher ging es um die anderen, das liest sich leicht.
+> Ab hier geht es um mich.
 
-Und noch etwas passt nicht ganz zusammen. Weiter oben schwärme ich von digitaler Unabhängigkeit, und
-geschrieben wird das alles mit Claude, einer KI aus Amerika. Auf GitHub, auch Amerika. Meine Datenbank steht
-in Frankfurt, aber auf Technik von Amazon. Das ist mir klar. Für mich ist Claude im Moment das beste Modell,
-und leider kommt es nicht aus Leipzig. Ich predige also das eigene Gemüsebeet und stehe dabei mit vollem
-Einkaufswagen an der Kasse. `[$_$]`
+**Punkt 1: Ich bin Teil des Problems.** Fragt mich einer, Ja oder Nein, dann bin ich für die KI, so wie ich
+für die Glühbirne bin. Ich sitze jeden Abend im Hellen, weil sie einer erfunden hat, und will nicht zurück
+zur Kerze. Aber hinter jeder Antwort, die ich bekomme, stehen Rechenzentren, und deren Stromverbrauch soll
+sich bis 2030 ungefähr verdoppeln. Ein guter Teil davon geht vermutlich für Unsinn drauf. Auch für meinen.
+Diese grünen Buchstaben hier blinken nicht umsonst.
 
-Dabei wünsche ich mir kaum etwas so sehr wie Unabhängigkeit und Freiheit. Ganz erreichen werde ich sie
-wahrscheinlich nie, und vielleicht bleibt sie eine Illusion. Ich bleibe trotzdem dran. In meinem
-Mailprogramm arbeitet schon eine KI aus Frankreich, direkt auf meinem eigenen Rechner. Das ist ein kleines Beet,
-aber es ist meins.
+**Punkt 2: Ich mache das für mich.** Zu glauben, die breite Masse hätte auf die Werkzeuge eines Hausmeisters
+aus Leipzig gewartet, wäre vermessen. Ich belaste den Planeten, damit ich abends keine Protokolle mehr
+abtippen muss. Das nennt man egoistisch. Gut möglich, dass man über meine Generation einmal sagt, sie habe
+es gewusst und trotzdem mitgemacht. Ich könnte nicht widersprechen.
+
+**Punkt 3: Ich predige Unabhängigkeit und kaufe in Amerika ein.** Geschrieben wird das alles mit Claude,
+einer KI aus Amerika. Auf GitHub, auch Amerika. Meine Datenbank steht in Frankfurt, aber auf Technik von
+Amazon. Für mich ist Claude im Moment das beste Modell, und leider kommt es nicht aus Leipzig. Ich schwärme
+also vom eigenen Gemüsebeet und stehe dabei mit vollem Einkaufswagen an der Kasse. `[$_$]`
+Ich wünsche mir kaum etwas so sehr wie Unabhängigkeit und Freiheit. Vielleicht bleibt sie eine Illusion. Ich
+bleibe trotzdem dran. In meinem Mailprogramm arbeitet schon eine KI aus Frankreich, direkt auf meinem
+eigenen Rechner. Das ist ein kleines Beet, aber es ist meins.
+
+**Punkt 4: Ich weiß es auch nicht.** Ich bin kein Forscher und kein Richter. Ich sehe etwas, aber ich weiß
+nicht, wie es ausgeht. Das weiß niemand, auch der nicht, der am lautesten redet.
+
+### Das ist kein Klagelied
+
+Wer beide Seiten beschreibt, steht schnell als Jammerlappen da. Damit kann ich leben, es stimmt nur nicht.
+Wenn ich durch ein Treppenhaus gehe, melde ich die eine lockere Stufe und nicht die vierzig festen. Deshalb
+hasse ich keine Treppen. Ich möchte, dass keiner stürzt. Das ist kein Schwarzmalen, das ist mein Beruf.
+
+Wer nur die Sonnenseite beschreibt, hat die halbe Baustelle besichtigt und will trotzdem die Abnahme
+unterschreiben. Das kann man Optimismus nennen. Ich nenne es Glück, solange es gut geht. Und wer immer nur in die Sonne
+schaut, sieht irgendwann gar nichts mehr.
 
 Ich schwimme mit im Strom. Ich weiß, dass aus einem Strom ein reißender Fluss werden kann, und dass
-mancher Fluss an einem Abgrund endet. Ich höre es manchmal schon rauschen. Trotzdem schwimme ich weiter,
-mit offenen Augen, dem Kopf über Wasser und der Hoffnung, dass es nie so weit kommt.
-
-Das ist keine Entschuldigung. Es ist nur ehrlich. `~~~~\o/~~~~`
+mancher Fluss an einem Abgrund endet. Ich höre es manchmal schon rauschen. Ich schwimme weiter, weil ich
+es so entschieden habe, mit offenen Augen und dem Kopf über Wasser. Das ist keine Entschuldigung. Es ist
+ein Geständnis. `~~~~\o/~~~~`
 
 ### Und warum ich trotzdem weitermale
 

@@ -216,21 +216,30 @@ Maybe you know someone like this. He always has the last word but rarely the fir
 
 Maybe it will be fine. But "it'll be fine" would also have looked good on the first crate of dynamite. It is not the machines that worry me most, but people who parrot everything they say and mistake it for an opinion of their own. The antidote, by the way, is free: read for yourself, compare two sources, sleep on it. If you feel you have been spoken to, you are warmly invited. The first step is already done.
 
-### And me? Guilty as charged
+---
 
-Before anyone thinks the caretaker is playing judge: I don't know either. Nobody knows.
+## Self-indictment
 
-If somebody asks me, yes or no, then I am for AI. Just as I am for the light bulb. After all, I sit in a bright room every evening because somebody invented it, and I don't want to go back to candles. It is the same with AI: I use it every day, and that makes me part of the problem. Behind every answer there are data centres, and their electricity consumption is expected to roughly double by 2030. A good part of that is probably spent on nonsense. Mine included. While I make green letters blink here, technology is already three steps ahead, and in two years perhaps nobody will care about my programs any more.
+<img src="bilder/dos-selbstanzeige-en.svg" alt="Green DOS screen with a mirror: self-indictment of the caretaker. Uses AI every day: yes. Knows the flip side: yes. Carries on anyway: yes. Benefits the most: himself. Mitigating circumstances: none claimed. Skip: out of order" width="100%">
 
-Today they help me. And that is the crux of the matter: me. It would be presumptuous to think the masses had been waiting for the tools of a caretaker from Leipzig. So strictly speaking it is selfish. I put a burden on the planet so that I don't have to type up reports in the evening. Quite possibly people will one day say about my generation that we knew and joined in anyway. I could not argue with that.
+> [!IMPORTANT]
+> **Please don't skip this section.** So far it was about other people, and that is easy reading. From here on it is about me.
 
-And something else doesn't quite add up. Further up I rave about digital independence, and all of this is written with Claude, an AI from America. On GitHub, also America. My database is in Frankfurt, but it runs on Amazon's technology. I am well aware of that. For me, Claude is the best model right now, and unfortunately it doesn't come from Leipzig. So I preach the home-grown vegetable patch while standing at the checkout with a full trolley. `[$_$]`
+**Count 1: I am part of the problem.** If somebody asks me, yes or no, then I am for AI, just as I am for the light bulb. I sit in a bright room every evening because somebody invented it, and I don't want to go back to candles. But behind every answer I get there are data centres, and their electricity consumption is expected to roughly double by 2030. A good part of that is probably spent on nonsense. Mine included. These green letters don't blink for free.
 
-Yet there is hardly anything I wish for as much as independence and freedom. I will probably never get all the way there, and maybe it will remain an illusion. I am sticking with it anyway. In my mail program an AI from France is already at work, right on my own computer. It is a small patch, but it is mine.
+**Count 2: I do this for myself.** It would be presumptuous to think the masses had been waiting for the tools of a caretaker from Leipzig. I put a burden on the planet so that I don't have to type up reports in the evening. The word for that is selfish. Quite possibly people will one day say about my generation that we knew and joined in anyway. I could not argue with that.
 
-I am swimming with the current. I know that a current can become a raging river, and that some rivers end at a precipice. Sometimes I can already hear the roar. I keep swimming all the same, with my eyes open, my head above water and the hope that it never comes to that.
+**Count 3: I preach independence and shop in America.** All of this is written with Claude, an AI from America. On GitHub, also America. My database is in Frankfurt, but it runs on Amazon's technology. For me, Claude is the best model right now, and unfortunately it doesn't come from Leipzig. So I rave about the home-grown vegetable patch while standing at the checkout with a full trolley. `[$_$]` There is hardly anything I wish for as much as independence and freedom. Maybe it will remain an illusion. I am sticking with it anyway. In my mail program an AI from France is already at work, right on my own computer. It is a small patch, but it is mine.
 
-That is not an excuse. It is just honest. `~~~~\o/~~~~`
+**Count 4: I don't know either.** I am not a scientist and not a judge. I see something, but I don't know how it will end. Nobody does, not even the one who talks the loudest.
+
+### This is not a lament
+
+Describe both sides and you are quickly taken for a whiner. I can live with that, it just isn't true. When I walk through a stairwell, I report the one loose step and not the forty solid ones. That doesn't mean I hate stairs. I don't want anyone to fall. That is not doom-mongering, that is my job.
+
+Anyone who describes only the sunny side has inspected half the building site and still wants to sign it off. You can call that optimism. I call it luck, for as long as it lasts. And if you only ever look into the sun, at some point you see nothing at all.
+
+I am swimming with the current. I know that a current can become a raging river, and that some rivers end at a precipice. Sometimes I can already hear the roar. I keep swimming because that is what I have decided, with my eyes open and my head above water. That is not an excuse. It is a confession. `~~~~\o/~~~~`
 
 ### And why I keep painting anyway
 
