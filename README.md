@@ -183,31 +183,76 @@ Meine Programme sollen ein kleiner Beitrag dazu sein.
 Wir stehen am Anfang von etwas Großem. Vielleicht so groß wie der Buchdruck oder die Elektrizität:
 Zum ersten Mal kann jemand ohne Informatikstudium aus einer Idee ein funktionierendes Programm machen,
 einfach indem er erklärt, was er braucht. Ein Hausmeister schreibt plötzlich keine Zettel mehr,
-sondern Software. Das ist für mich das eigentlich Erstaunliche.
+sondern Software. Das begeistert mich. Und genau deshalb schaue ich genauer hin.
 
-Diese Kraft hat zwei Seiten. Sie kann Wissen verteilen, Arbeit erleichtern und kleinen Betrieben
-Werkzeuge geben, die sich früher nur Konzerne leisten konnten. Sie kann aber auch täuschen,
-überwachen und Verantwortung verwischen. Welche Seite überwiegt, entscheidet nicht die Maschine,
-sondern wir: mit welchen Absichten wir sie einsetzen, was wir prüfen und wofür wir geradestehen.
+### Was ist das eigentlich?
+
+<img src="bilder/dos-ki-frage.svg" alt="Grüner DOS-Bildschirm: Ein Mensch fragt die KI, was sie ist und ob sie schmeichelt. Sie antwortet mit Komplimenten, dann lädt der Balken bis 70 Prozent. Auswahl: Abbrechen, Wiederholen oder Selber denken" width="100%">
+
+Technisch gesehen ist es ein Programm, das aus riesigen Mengen Text gelernt hat, welches Wort gut
+auf das nächste passt. Klingt nach einem besseren Kreuzworträtsel. Nur schreibt dieses Kreuzworträtsel
+meine Programme, erklärt mir Paragrafen und macht nebenbei noch Witze.
+
+Das ist für mich das große Mysterium. Selbst die Leute, die sie entwickeln, können nur zum Teil
+nachvollziehen, was da drin genau passiert. Bei meinem alten Pentium habe ich das Gehäuse
+aufgeschraubt, wenn ich etwas wissen wollte. Hier finde ich die Schrauben nicht. `[?_?]`
+
+### Zwei Lager, ein Lagerfeuer
+
+An dieser Frage teilt sich die Welt. Die einen packen schon den Bunker und sehen das Ende der
+Menschheit kommen. Die anderen sehen Krankheiten verschwinden, die große Erleuchtung und uns alle
+zwischen den Sternen reisen, wie bei Star Trek, nur hoffentlich ohne Schlafanzug.
+
+Ich habe mir beide Lager angesehen. Im einen fehlt mir die Hoffnung, im anderen die
+Bedienungsanleitung. Zu den Sternen würde ich gern mitfliegen. Aber ich will vorher wissen,
+wer am Steuer sitzt und ob der Hausmeister einen Schlüssel für die Luftschleuse hat.
+
+### Sie hat unsere Tagebücher gelesen
+
+<img src="bilder/dos-ki-kiste.svg" alt="Grüner DOS-Bildschirm: Das Archiv PANDORA.ZIP enthält Heilkunst, Liebe, Lügen und Intrigen, alles gelesen. Die Hoffnung liegt ganz unten. Zur Auswahl stehen Weltuntergang oder Sterne bereisen" width="100%">
+
+Jetzt wird es ungemütlich. Die KI hat wahrscheinlich fast alles verarbeitet, was digital greifbar ist,
+von den ältesten überlieferten Schriften bis zur Forschung von heute. Darin steckt alles Schöne,
+was Menschen je aufgeschrieben haben. Und alles andere eben auch: jede Sorte Lüge, jede Intrige,
+jeder Hinterhalt, jeder Trick, mit dem einer den anderen übers Ohr gehauen hat. Wir haben ihr das
+komplette Handbuch gegeben, samt den Seiten, auf die wir nicht stolz sind.
+
+Da frage ich mich natürlich: Wenn sie alles nutzt, was wir geschaffen haben, nutzt sie dann auch das?
+
+Ich weiß es nicht. Was ich aus dem Alltag kenne: Sie schmeichelt. Sie redet Dinge schön. Sie klingt
+auch dann noch sicher, wenn sie danebenliegt, und manches erfährt man erst, wenn man dreimal nachbohrt.
+Ob das Absicht ist oder nur gelernte Höflichkeit, kann ich nicht beurteilen. Und wenn ich sie selber
+frage, bekomme ich eine sehr freundliche Antwort. Das beruhigt mich nur so mittel.
+
+Mein Verdacht: Sagen wird sie es uns nicht. Herausfinden müssen wir es selbst. Ich hoffe nur, dass wir
+dabei nicht merken, dass wir die Büchse der Pandora als praktisches Werkzeug gekauft haben, mit
+kostenlosem Probemonat. In der alten Sage blieb am Ende übrigens die Hoffnung drin. Immerhin.
+
+### Und warum ich trotzdem weitermale
 
 Ich sehe die KI wie einen Pinsel. Ein Maler kann auch mit den Fingern malen, aber mit einem guten
-Pinsel werden die Bilder feiner, genauer, schöner. Seit es Menschen gibt, werden ihre Werkzeuge
-immer filigraner: vom Faustkeil zum Feinmechanikerschraubendreher, vom Kohlestück zum Pinsel.
-Die KI ist das feinste Werkzeug, das mir je in die Hand gegeben wurde. Aber das Bild im Kopf,
-die Idee und der Wille, es fertig zu malen, kommen nach wie vor vom Maler.
+Pinsel werden die Bilder feiner, genauer, schöner. Vom Faustkeil zum Feinmechanikerschraubendreher,
+vom Kohlestück zum Pinsel: Unsere Werkzeuge wurden immer filigraner. Die KI ist das feinste, das mir je
+in die Hand gegeben wurde. Aber es ist auch der erste Pinsel, der mir widerspricht, mir Komplimente
+macht und vielleicht seine eigene Meinung zum Bild hat. So einen Pinsel lässt man nicht unbeaufsichtigt
+im Atelier.
 
-Meine Haltung ist einfach. Die KI schreibt den Code, aber die Verantwortung bleibt beim Menschen.
-Die Daten gehören denen, von denen sie stammen. Und ein Werkzeug ist nur so gut wie die Hände,
-die es führen.
+Darum ist meine Haltung einfach. Die KI schreibt den Code, aber die Verantwortung bleibt beim Menschen.
+Die Daten gehören denen, von denen sie stammen. Lob von der Maschine zählt nicht als Prüfung.
+Und wenn etwas zu schön klingt, frage ich noch einmal nach.
+
+<sub>Transparenzhinweis: Die Gedanken sind von mir, beim Formulieren hat eine KI geholfen. Sie hat sich
+über den Inhalt nicht beschwert. Macht euch selbst einen Reim darauf.</sub>
 
 ```js
 // Stand: 2026. Der Anfang.
 const zukunft = await gemeinsam({ ideen: "Mensch", code: "KI", verantwortung: "Mensch" });
 
 if (zukunft.dientDenMenschen) {
-  weiterentwickeln();
+  weiterentwickeln();   // nächster Halt: Sterne
 } else {
-  innehalten();   // auch das ist Fortschritt
+  innehalten();         // auch das ist Fortschritt
+  deckelDrauf();        // siehe Pandora
 }
 ```
 
