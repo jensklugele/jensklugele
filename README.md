@@ -90,7 +90,7 @@ gibt Aufträge mit allen Kundendaten direkt an Kontor weiter. Oben im Banner dre
 schlechter Laune. Und ein Rattenkönig, der den Generalschlüssel der Stadt geklaut hat.
 Läuft direkt im Browser.
 
-`Durchspielbar bis zum Abspann` · `Läuft im Browser`
+`Zwei Linien, 27 Level` · `Läuft im Browser`
 
 </td>
 <td width="50%" valign="top">

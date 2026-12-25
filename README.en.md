@@ -74,7 +74,7 @@ So there are two things to see here: [my programs](#my-programs) and [my doubts]
 ### [Hausmeister Hero](https://github.com/jensklugele/hausmeister-hero/blob/main/README.en.md)
 **A pixel jump'n'run from a caretaker's daily life.** Rats, graffiti sprayers, pigeons and a water hose in a foul mood. And a rat king who has stolen the master key to the whole city. Runs right in your browser.
 
-`Playable to the credits` · `Runs in the browser`
+`Two story lines, 27 levels` · `Runs in the browser`
 
 </td>
 <td width="50%" valign="top">
