@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="bilder/banner.svg" alt="Jens Kutzscher. Hausmeister mit Ideen. Den Code schreibt die KI. Die Zweifel habe ich selbst. JK Soft, Programme, Visionen und kritische Fragen, Leipzig. Daneben grinst eine kleine KI und sagt: Vertrau mir!" width="100%">
+<img src="bilder/banner.svg" alt="Jens Kutzscher. Hausmeister mit Ideen. Den Code schreibt die KI. Die Zweifel habe ich selbst. JK Soft, Programme, Visionen und kritische Fragen, Leipzig. Daneben grinst eine kleine KI, zwinkert und schmeichelt: Was für eine kluge Frage! Du hast immer recht! Vertrau mir!" width="100%">
 
 # Jens Kutzscher
 
