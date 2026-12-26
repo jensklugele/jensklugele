@@ -168,7 +168,7 @@ Ideas come to you alone. They get better when somebody takes a look and is hones
 
 - **Germaine**, for my website and for all her help and advice. Above all with the invoicing program.
 - **Ille**, my fellow developer. We spend all day philosophising, talking and arguing about AI.
-- **Flo**
+- **Flori**, for great conversations about AI, code and everything in between. They are a lot of fun, and when it comes to code, his word carries real weight with me.
 - **Philipp**, because it is simply good to philosophise and swap thoughts with him. What he says has depth, and I am grateful for that.
 
 ### My journey: from the DOS prompt to here
