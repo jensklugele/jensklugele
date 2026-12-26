@@ -112,7 +112,7 @@ This part is about what is up and running: the programs, how they come about and
 
 <sub>All names and amounts in the pictures are made up. The programs themselves speak German for now.</sub>
 
-### Kontor in 47 seconds
+### Kontor in just over a minute
 
 From a spoken sentence to the finished invoice, recorded in the running program. And when everything is done, Kontor takes a break. That looks a little different here than elsewhere.
 

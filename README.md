@@ -129,7 +129,7 @@ wird daraus ein Rechnungsentwurf.
 
 <sub>Alle Namen und Beträge auf den Bildern sind erfunden.</sub>
 
-### Kontor in 47 Sekunden
+### Kontor in gut einer Minute
 
 Vom gesprochenen Satz bis zur fertigen Rechnung, aufgenommen im laufenden Programm. Und wenn dann alles erledigt ist,
 macht Kontor Pause. Das sieht bei uns ein bisschen anders aus als bei anderen.
