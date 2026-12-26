@@ -244,6 +244,33 @@ The operating system will not disappear completely, because somebody has to look
 
 Part of this already exists. At Debian, one of the big free Linux systems, new software packages have only made it into the next release since May 2026 if they are [reproducible byte for byte](https://itsfoss.com/news/debian-makes-reproducible-builds-mandatory/). That lets anyone check for themselves whether the finished program really contains only what is in the open blueprint.
 
+### The waiter is called API
+
+Almost every program talks to other programs today, and there is a technical term for how they do it: API. A restaurant helped me understand it. My program sits at the table. It is not allowed into the kitchen, so it calls the waiter. He takes the order, brings it to the cook and comes back with the plate. That waiter is the API. You can only order what is on the menu.
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/api-restaurant-en.svg"><img src="bilder/api-restaurant-en.svg" alt="Two restaurants, one above the other. Line 1, dependent: my program orders from the waiter, the API. He walks into someone else's kitchen, where a king decides on menu, price and key. Line 2, free: the same waiter walks into my own kitchen, there is no king, the recipes are open and the neighbours help cook." width="100%"></picture>
+
+The waiter himself is not the problem. He is a wonderful invention, and some of his kind work in my programs too. What matters is who owns the kitchen. And that is where I see two lines:
+
+| | Line 1: Dependent | Line 2: Free |
+|---|---|---|
+| **The kitchen** | belongs to somebody else | is in my house, or I can switch to another |
+| **The menu** | may change tomorrow | I change it myself |
+| **The price** | is set by the landlord | computer, electricity and my time |
+| **The key** | can be blocked | hangs on my own key ring |
+
+Don't get me wrong: you can't eat without paying. The cook has to live too, and whoever does good work may charge for it. The bill is not what bothers me. What bothers me is a town with only one restaurant left. Then the king can ask whatever he likes, and those who don't pay stay hungry. At that point it is no longer just about money, but about freedom.
+
+The comparison limps in a few places, and I would rather point them out myself:
+
+- **Not every waiter costs money.** There are many free APIs, often just with a limit on how much you may order. That does not have to make the data worse. Sometimes, though, you pay with your own data instead of money.
+- **There are open buffets.** Since June 2024, certain valuable data held by public authorities in the EU has to be available [as a rule free of charge and under an open licence](https://www.bmv.de/SharedDocs/DE/Artikel/Z/open-data.html) (page in German). It has still been paid for, by all of us through taxes.
+- **A fact belongs to nobody.** But a collection built up with a lot of effort can be protected (in Germany by sections 87a ff. of the Copyright Act). So mostly you pay for collecting, maintaining and computing, not for the knowledge itself.
+- **Your own kitchen is not free either.** Stove, electricity and washing up are on me then. And the really big menus, meaning the most powerful AI models, are still beyond my kitchen at home.
+- **Open is not always fully open.** With many free AI models you get the finished dish to take away, but not the complete recipe. Still a lot better than going hungry.
+
+And me? I am still sitting at both tables. My invoicing program belongs to me, my AI assistant still comes from somebody else's kitchen. I don't want to abolish the restaurant at all. I just want to be able to get up at any time and cook for myself.
+
 ### What my computer has to do with it
 
 In future I would like to run AI at home. Not to show off. I can't program, and I will never write an AI. For me it is about time. In the office it already takes a lot off my hands: preparing invoices, sorting mail, writing reports, turning dictation into proper sentences. Every hour the paperwork doesn't get is mine again.

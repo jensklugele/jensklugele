@@ -389,6 +389,44 @@ Ein Stück davon gibt es schon. Bei Debian, einem der großen freien Linux-Syste
 Ausgabe, wenn sie sich [Byte für Byte nachbauen lassen](https://itsfoss.com/news/debian-makes-reproducible-builds-mandatory/). So kann jeder selbst prüfen, ob in dem fertigen Programm wirklich nur das steckt,
 was im offenen Bauplan steht.
 
+### Der Kellner heißt API
+
+Fast alle Programme reden heute mit anderen Programmen, und dafür gibt es einen Fachbegriff: API. Mir hat ein Restaurant geholfen, das zu
+verstehen. Mein Programm sitzt am Tisch. In die Küche darf es nicht, also ruft es den Kellner. Der nimmt die Bestellung auf, bringt
+sie zum Koch und kommt mit dem Teller zurück. Dieser Kellner ist die API. Bestellen kann man nur, was auf der Karte steht.
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/api-restaurant.svg"><img src="bilder/api-restaurant.svg" alt="Zwei Restaurants übereinander. Linie 1, abhängig: Mein Programm bestellt beim Kellner, der API. Er läuft in eine fremde Küche, dort bestimmt ein König Karte, Preis und Schlüssel. Linie 2, frei: Derselbe Kellner läuft in die eigene Küche, es gibt keinen König, die Rezepte sind offen und die Nachbarn kochen mit." width="100%"></picture>
+
+Der Kellner selbst ist nicht das Problem. Er ist sogar eine großartige Erfindung, und in meinen Programmen laufen auch welche herum.
+Entscheidend ist, wem die Küche gehört. Und da trennen sich für mich zwei Linien:
+
+| | Linie 1: Abhängig | Linie 2: Frei |
+|---|---|---|
+| **Die Küche** | gehört einem anderen | steht bei mir, oder ich kann sie wechseln |
+| **Die Karte** | kann sich morgen ändern | ändere ich selbst |
+| **Der Preis** | macht der Wirt | Rechner, Strom und meine Zeit |
+| **Der Schlüssel** | kann gesperrt werden | hängt an meinem Schlüsselbund |
+
+Damit mich keiner falsch versteht: Essen, ohne zu bezahlen, geht nicht. Der Koch will auch leben, und wer gute Arbeit macht, darf Geld
+dafür nehmen. Mich stört nicht die Rechnung. Mich stört, wenn es nur noch ein Restaurant in der Stadt gibt. Dann kann der König
+verlangen, was er will, und wer nicht zahlt, bleibt hungrig. Das ist dann nicht nur eine Frage des Geldes, sondern der Freiheit.
+
+Der Vergleich hinkt an ein paar Stellen, und die nenne ich lieber selbst:
+
+- **Nicht jeder Kellner kostet etwas.** Es gibt viele kostenlose APIs, oft nur mit einer Grenze, wie viel man bestellen darf. Schlechter
+  müssen die Daten deshalb nicht sein. Manchmal zahlt man aber mit den eigenen Daten statt mit Geld.
+- **Es gibt offene Buffets.** Bestimmte wertvolle Daten der Behörden müssen in der EU seit Juni 2024
+  [grundsätzlich kostenlos und mit offener Lizenz](https://www.bmv.de/SharedDocs/DE/Artikel/Z/open-data.html) bereitstehen. Bezahlt sind sie trotzdem, nämlich von uns allen über die Steuern.
+- **Eine Tatsache gehört niemandem.** Eine mühsam aufgebaute Sammlung davon kann aber geschützt sein (in Deutschland §§ 87a ff. Urheberrechtsgesetz).
+  Man bezahlt also meistens für das Sammeln, Pflegen und Rechnen und nicht für das Wissen selbst.
+- **Die eigene Küche ist nicht umsonst.** Herd, Strom und Abwasch zahle ich dann selbst. Und die ganz großen Menüs, also die stärksten KI-Modelle, bekomme
+  ich zu Hause noch nicht hin.
+- **Offen ist nicht immer ganz offen.** Bei vielen freien KI-Modellen bekommt man das fertige Gericht zum Mitnehmen, aber nicht das
+  vollständige Rezept. Besser als hungrig ist das allemal.
+
+Und ich selbst? Ich sitze noch an beiden Tischen. Mein Rechnungsprogramm gehört mir, mein KI-Assistent kommt noch aus einer fremden Küche.
+Ich will das Restaurant auch gar nicht abschaffen. Ich will nur jederzeit aufstehen und selbst kochen können.
+
 ### Was mein Rechner damit zu tun hat
 
 Ich möchte KI in Zukunft bei mir zu Hause laufen lassen. Nicht, um damit anzugeben. Ich kann nicht programmieren und werde auch nie eine KI
