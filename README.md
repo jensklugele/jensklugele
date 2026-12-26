@@ -189,7 +189,7 @@ aussieht, steht auf meiner Webseite. Die hat Germaine gemacht.
 Ideen hat man allein. Besser werden sie, wenn jemand draufschaut und ehrlich ist.
 
 - **Germaine**, für meine Webseite und dafür, dass sie mir mit Rat und Tat zur Seite steht. Gerade beim Rechnungsprogramm.
-- **Ille**, meinen Mitentwickler. Mit ihm philosophiere, rede und streite ich den ganzen Tag über KI.
+- **[Ille](https://github.com/illeArts)**, meinen Mitentwickler. Mit ihm philosophiere, rede und streite ich den ganzen Tag über KI.
 - **Flori**, für super Gespräche über KI, Code und alles Mögliche. Das macht richtig Spaß, und wenn es um Code geht, ist er für mich eine Instanz.
 - **Philipp**, mit dem es einfach schön ist, über die Dinge zu philosophieren und Gedanken auszutauschen. Was er sagt, hat Tiefgang, und dafür bin ich dankbar.
 
