@@ -42,10 +42,12 @@ I didn't draw any of it. I described what I see, and the AI painted it. And to m
 > **Someone who can't see** can paint a picture today, by telling it, and have the result described back.<br>
 > **Someone without hands** doesn't need any for it. A voice is enough.<br>
 > **Someone who never learned to write** can write a letter, simply by speaking it.<br>
-> **Someone who can't read** can have the answer read out.<br>
+> **Someone who can't read** can have the letter from the authorities read out and explained in simple words. The AI speaks the writing.<br>
 > **And a caretaker who can't program** suddenly has six programs.
 
 The idea was there all along, in every one of them. It just needed a way out.
+
+For all the things that bother me about AI, and there are plenty of them on these pages: this is its greatest advantage, and it matters to me. It can take people along who are otherwise left outside. But for that it has to be there for everyone, and not only for those who can afford it.
 
 ```
 C:\HOUSE>explain /with pictures

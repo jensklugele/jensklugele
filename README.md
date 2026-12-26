@@ -51,10 +51,14 @@ an dieser Technik drin:
 > **Wer nicht sehen kann,** kann heute ein Bild malen. Er erzählt es und lässt sich beschreiben, was daraus geworden ist.<br>
 > **Wer keine Hände hat,** braucht auch keine dafür. Die Stimme reicht.<br>
 > **Wer nie schreiben gelernt hat,** kann einen Brief schreiben. Er spricht ihn einfach.<br>
-> **Wer nicht lesen kann,** lässt sich die Antwort vorlesen.<br>
+> **Wer nicht lesen kann,** lässt sich den Brief vom Amt vorlesen und in einfachen Worten erklären. Die KI spricht die Schrift.<br>
 > **Und ein Hausmeister, der nicht programmieren kann,** hat auf einmal sechs Programme.
 
 Die Idee war bei allen längst da. Es fehlte nur der Weg nach draußen.
+
+Bei allem, was mich an der KI stört, und davon steht hier genug: Das ist ihr größter Vorteil, und der ist mir wichtig. Sie kann
+Menschen mitnehmen, die sonst draußen stehen. Dafür muss sie aber auch für alle da sein und nicht nur für die, die sie sich
+leisten können.
 
 ```
 C:\HAUS>erklaere /mit bildern
