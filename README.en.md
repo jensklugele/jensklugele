@@ -167,6 +167,7 @@ This here is what happens after work. My day job is looking after buildings in a
 Ideas come to you alone. They get better when somebody takes a look and is honest.
 
 - **Germaine**, for my website and for all her help and advice. Above all with the invoicing program.
+- **Ille**, my fellow developer. We spend all day philosophising, talking and arguing about AI.
 - **Flo**
 - **Philipp**
 

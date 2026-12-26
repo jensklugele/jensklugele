@@ -189,6 +189,7 @@ aussieht, steht auf meiner Webseite. Die hat Germaine gemacht.
 Ideen hat man allein. Besser werden sie, wenn jemand draufschaut und ehrlich ist.
 
 - **Germaine**, für meine Webseite und dafür, dass sie mir mit Rat und Tat zur Seite steht. Gerade beim Rechnungsprogramm.
+- **Ille**, meinen Mitentwickler. Mit ihm philosophiere, rede und streite ich den ganzen Tag über KI.
 - **Flo**
 - **Philipp**
 
