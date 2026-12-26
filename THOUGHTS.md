@@ -193,11 +193,12 @@ As a caretaker I am responsible for my customers' buildings, their keys and thei
 
 That is why I have my own programs today. The ideas are mine, the AI writes the code. The data is on my own computer or on servers in Germany, and one day there should be nobody else's cloud in between at all. My goal: no subscription that can lock me out, no provider who decides about my work. To me freedom means: **I own my tools instead of just renting them.**
 
-Honestly, I am not there yet. For development itself I use American services such as GitHub and Claude today, because they are the best tools for the job. But customer data does not belong there, and the journey continues step by step:
+Honestly, I am not there yet. My programs live on GitHub, and the AI assistant that helps me in the office still comes from America today as well. I use it because I haven't found anything equivalent for myself so far. That is a step along the way, not the goal. In the long run, only an AI that runs on my own computer should work with my customers' data. The journey there continues step by step:
 
 - [x] My own invoicing app, data local or on my own server
 - [x] Business mailboxes with a German provider
 - [x] My own mail app with local AI
+- [ ] An AI assistant that runs entirely on my own computer
 - [ ] Goodbye to Microsoft and other US programs in the office
 - [ ] A free Linux that suits me
 

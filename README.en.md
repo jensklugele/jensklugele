@@ -146,7 +146,7 @@ None of this would be possible without the people and companies who develop and 
 
 <img src="https://img.shields.io/badge/ZUGFeRD%20%C2%B7%20XRechnung-6B3FE0?style=for-the-badge" alt="ZUGFeRD · XRechnung"> <img src="https://img.shields.io/badge/DATEV%20export-2B8A3E?style=for-the-badge" alt="DATEV export"> <img src="https://img.shields.io/badge/GoBD-444444?style=for-the-badge" alt="GoBD"> <img src="https://img.shields.io/badge/GiroCode-0B6E99?style=for-the-badge" alt="GiroCode"> <img src="https://img.shields.io/badge/IMAP%20%C2%B7%20SMTP-5A5A5A?style=for-the-badge" alt="IMAP · SMTP">
 
-Connectors of my own (MCP) link Kontor and the business mailboxes to the AI assistant, so invoices and mails can be reached by voice on the road. Business data lives on servers in Germany or on my own computer.
+Connectors of my own (MCP) link Kontor and the business mailboxes to the AI assistant, so invoices and mails can be reached by voice on the road. Business data is stored on servers in Germany or on my own computer. The assistant itself still comes from America today. That is a step along the way, the goal is an AI on my own computer. [More about this in my vision.](THOUGHTS.md#5-my-vision-digital-independence)
 
 ### My journey: from the DOS prompt to here
 

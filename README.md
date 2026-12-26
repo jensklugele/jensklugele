@@ -164,8 +164,9 @@ Nichts davon wäre ohne die Menschen und Firmen möglich, die diese Werkzeuge en
 <img src="https://img.shields.io/badge/ZUGFeRD%20%C2%B7%20XRechnung-6B3FE0?style=for-the-badge" alt="ZUGFeRD · XRechnung"> <img src="https://img.shields.io/badge/DATEV--Export-2B8A3E?style=for-the-badge" alt="DATEV-Export"> <img src="https://img.shields.io/badge/GoBD-444444?style=for-the-badge" alt="GoBD"> <img src="https://img.shields.io/badge/GiroCode-0B6E99?style=for-the-badge" alt="GiroCode"> <img src="https://img.shields.io/badge/IMAP%20%C2%B7%20SMTP-5A5A5A?style=for-the-badge" alt="IMAP · SMTP">
 
 Eigene Verbinder (MCP-Connectoren) verknüpfen Kontor und die Geschäftspostfächer mit dem KI-Assistenten,
-damit Rechnungen und Mails auch unterwegs per Sprache erreichbar sind. Geschäftsdaten liegen auf
-Servern in Deutschland oder auf dem eigenen Rechner.
+damit Rechnungen und Mails auch unterwegs per Sprache erreichbar sind. Gespeichert sind die Geschäftsdaten auf
+Servern in Deutschland oder auf dem eigenen Rechner. Der Assistent selbst kommt heute noch aus Amerika. Das ist ein
+Zwischenschritt, das Ziel ist eine KI auf dem eigenen Rechner. [Mehr dazu in meiner Vision.](GEDANKEN.md#5-meine-vision-digitale-unabhängigkeit)
 
 ### Mein Weg: vom DOS-Prompt bis hierher
 

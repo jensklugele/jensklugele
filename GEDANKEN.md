@@ -307,13 +307,15 @@ Servern in Deutschland, und eines Tages soll gar keine fremde Cloud mehr dazwisc
 abdrehen kann, kein Anbieter, der über meine Arbeit bestimmt. Freiheit heißt für mich:
 **Ich besitze meine Werkzeuge, statt sie nur zu mieten.**
 
-Ehrlich gesagt bin ich noch nicht am Ziel. Für die Entwicklung selbst nutze ich heute amerikanische
-Dienste wie GitHub und Claude, weil sie die besten Werkzeuge dafür sind. Die Kundendaten aber
-gehören nicht dorthin, und der Weg geht Schritt für Schritt weiter:
+Ehrlich gesagt bin ich noch nicht am Ziel. Meine Programme liegen auf GitHub, und auch der KI-Assistent, der mir im Büro hilft, kommt
+heute noch aus Amerika. Ich nutze ihn, weil ich für mich bisher nichts Gleichwertiges gefunden habe. Das ist ein Zwischenschritt und nicht
+das Ziel. Auf Dauer soll nur noch eine KI mit den Daten meiner Kunden arbeiten, die bei mir auf dem eigenen Rechner läuft.
+Der Weg dorthin geht Schritt für Schritt weiter:
 
 - [x] Eigenes Rechnungsprogramm, Daten lokal oder auf eigenem Server
 - [x] Geschäftspostfächer bei einem deutschen Anbieter
 - [x] Eigenes Mailprogramm mit lokaler KI
+- [ ] Ein KI-Assistent, der ganz auf dem eigenen Rechner läuft
 - [ ] Abschied von Microsoft und anderen US-Programmen im Büroalltag
 - [ ] Ein freies Linux, das zu mir passt
 
