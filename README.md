@@ -190,7 +190,7 @@ Ideen hat man allein. Besser werden sie, wenn jemand draufschaut und ehrlich ist
 
 - **Germaine**, für meine Webseite und dafür, dass sie mir mit Rat und Tat zur Seite steht. Gerade beim Rechnungsprogramm.
 - **[Ille](https://github.com/illeArts)**, meinen Mitentwickler. Mit ihm philosophiere, rede und streite ich den ganzen Tag über KI.
-- **Flori**, für super Gespräche über KI, Code und alles Mögliche. Das macht richtig Spaß, und wenn es um Code geht, ist er für mich eine Instanz.
+- **[Flori](https://github.com/flov)**, Gründer von Hitchlog, einem Netzwerk für Leute, die per Anhalter reisen. Danke für super Gespräche über KI, Code und alles Mögliche. Das macht richtig Spaß, und wenn es um Code geht, ist er für mich eine Instanz.
 - **Philipp**, mit dem es einfach schön ist, über die Dinge zu philosophieren und Gedanken auszutauschen. Was er sagt, hat Tiefgang, und dafür bin ich dankbar.
 
 ### Mein Weg: vom DOS-Prompt bis hierher
