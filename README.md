@@ -42,8 +42,19 @@ Ich rede in Bildern, das war schon immer so. Wenn ich jemandem etwas erkläre, h
 Aus einer Schnittstelle wird dann ein Kellner, aus einer Blockchain ein Hausbuch und aus der Geschichte der Technik ein Fahrstuhl,
 der im Kohlenkeller losfährt.
 
-Hier kann ich nicht neben dir stehen und mit den Händen reden. Also versuche ich es mit Bildern, die sich bewegen. Man muss dafür
-nichts von Computern verstehen, hinschauen reicht.
+Hier kann ich nicht neben dir stehen und mit den Händen reden. Also versuche ich es mit Bildern, die sich bewegen. Daher kommt die
+Bildsprache auf diesen Seiten. Man muss dafür nichts von Computern verstehen, hinschauen reicht.
+
+Gezeichnet habe ich davon nichts. Ich habe erzählt, was ich sehe, und die KI hat es gemalt. Und da steckt für mich das Schönste
+an dieser Technik drin:
+
+> **Wer nicht sehen kann,** kann heute ein Bild malen. Er erzählt es und lässt sich beschreiben, was daraus geworden ist.<br>
+> **Wer keine Hände hat,** braucht auch keine dafür. Die Stimme reicht.<br>
+> **Wer nie schreiben gelernt hat,** kann einen Brief schreiben. Er spricht ihn einfach.<br>
+> **Wer nicht lesen kann,** lässt sich die Antwort vorlesen.<br>
+> **Und ein Hausmeister, der nicht programmieren kann,** hat auf einmal sechs Programme.
+
+Die Idee war bei allen längst da. Es fehlte nur der Weg nach draußen.
 
 ```
 C:\HAUS>erklaere /mit bildern

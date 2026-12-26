@@ -35,7 +35,17 @@ And yet my business now runs on programs that did not exist anywhere before. The
 
 I talk in pictures, I always have. When I explain something, people often tell me: "The way you put it, I can really see it." An interface turns into a waiter, a blockchain into a house book, and the history of technology into a lift that starts in the coal cellar.
 
-Here I can't stand next to you and talk with my hands. So I try it with pictures that move. You don't need to know anything about computers, just have a look.
+Here I can't stand next to you and talk with my hands. So I try it with pictures that move. That is why these pages speak in pictures. You don't need to know anything about computers, just have a look.
+
+I didn't draw any of it. I described what I see, and the AI painted it. And to me that is the most beautiful thing about this technology:
+
+> **Someone who can't see** can paint a picture today, by telling it, and have the result described back.<br>
+> **Someone without hands** doesn't need any for it. A voice is enough.<br>
+> **Someone who never learned to write** can write a letter, simply by speaking it.<br>
+> **Someone who can't read** can have the answer read out.<br>
+> **And a caretaker who can't program** suddenly has six programs.
+
+The idea was there all along, in every one of them. It just needed a way out.
 
 ```
 C:\HOUSE>explain /with pictures
