@@ -31,6 +31,18 @@ And yet my business now runs on programs that did not exist anywhere before. The
 
 **I am the creative department.** I know the problems from daily work, I have the ideas, and I notice at once when something feels wrong. **The programming department is the AI.** Claude by Anthropic writes the code, checks it and explains to me what it does. The result is exactly what I need, and nothing that holds me up.
 
+### Why there are so many pictures here
+
+I talk in pictures, I always have. When I explain something, people often tell me: "The way you put it, I can really see it." An interface turns into a waiter, a blockchain into a house book, and the history of technology into a lift that starts in the coal cellar.
+
+Here I can't stand next to you and talk with my hands. So I try it with pictures that move. You don't need to know anything about computers, just have a look.
+
+```
+C:\HOUSE>explain /with pictures
+        1 picture copied.
+    1,000 words saved.
+```
+
 ### Why would a caretaker do that?
 
 It started with the paperwork in the evening. Then something else came along that matters more to me today: I want to own my tools instead of just renting them. [Independence and freedom](THOUGHTS.md#5-my-vision-digital-independence), on the computer too.

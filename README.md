@@ -36,6 +36,21 @@ Ich rede. Meistens im Auto, zwischen zwei Aufträgen, manchmal nur in halben Sä
 etwas falsch anfühlt. **Die Programmierabteilung ist die KI.** Claude von Anthropic schreibt den Code, prüft ihn und erklärt
 mir, was er tut. Heraus kommt genau das, was ich brauche, und nichts, was mich aufhält.
 
+### Warum hier so viele Bilder sind
+
+Ich rede in Bildern, das war schon immer so. Wenn ich jemandem etwas erkläre, höre ich oft: „Bei dir sieht man das richtig vor sich.“
+Aus einer Schnittstelle wird dann ein Kellner, aus einer Blockchain ein Hausbuch und aus der Geschichte der Technik ein Fahrstuhl,
+der im Kohlenkeller losfährt.
+
+Hier kann ich nicht neben dir stehen und mit den Händen reden. Also versuche ich es mit Bildern, die sich bewegen. Man muss dafür
+nichts von Computern verstehen, hinschauen reicht.
+
+```
+C:\HAUS>erklaere /mit bildern
+        1 Bild kopiert.
+    1.000 Worte gespart.
+```
+
 ### Warum macht ein Hausmeister so etwas?
 
 Angefangen hat es mit dem Papierkram am Abend. Dann kam etwas dazu, das mir heute wichtiger ist: Ich möchte
