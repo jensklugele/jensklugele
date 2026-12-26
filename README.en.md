@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/banner-ki-en.svg"><img src="bilder/banner-ki-en.svg" alt="Jens Kutzscher. Caretaker with ideas. The AI writes the code. The doubts are all my own. JK Soft, programs, visions and critical questions, Leipzig, Germany. Next to it a little AI grins, winks and flatters: What a clever question! You are always right! Trust me!" width="100%"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/zeitreise-en.jpg"><img src="bilder/zeitreise-en.webp" alt="A journey through time in one banner: a caretaker is called on a black DOS screen. He opens a red valve, and with every turn the picture gets better: letters in 1981, four colours in 1982, sixteen in 1985, 256 in 1990, blocky 3D in 1996. Then a fuse blows. After that Leipzig glows at night and a black hole turns above the golden K. Jens Kutzscher, a caretaker with ideas. So what is in the basement?" width="100%"></picture>
 
 # Jens Kutzscher
 
@@ -112,6 +112,14 @@ This part is about what is up and running: the programs, how they come about and
 
 <sub>All names and amounts in the pictures are made up. The programs themselves speak German for now.</sub>
 
+### Kontor in 47 seconds
+
+From a spoken sentence to the finished invoice, recorded in the running program. And when everything is done, Kontor takes a break. That looks a little different here than elsewhere.
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/kontor-demo-en.jpg"><img src="bilder/kontor-demo-en.webp" alt="Kontor demo: one sentence is dictated, Kontor finds client, work and prices, the draft is checked, shown as an invoice and locked. The open amount appears on the home screen at once, sorted by year. Then the screensaver starts and buttons fly through a little universe." width="100%"></picture>
+
+<p align="center"><a href="https://github.com/jensklugele/kontor-frei/blob/main/README.en.md">Try it yourself: Kontor is free and open →</a></p>
+
 Two siblings only work in my own business: **Winterkontor** keeps the log for gritting and snow clearing, **Müllkontor** knows which bins have to go out where. Both run on my own server and look just like the rest of the family. Since Christmas Day 2026 both are at version 2.1: they look for updates on their own, show their version number and can switch between light and dark.
 
 <a href="https://github.com/jensklugele/uebergabe-app/blob/main/README.en.md"><img src="bilder/drei-apps-en.png" alt="Three tablets side by side: Übergabekontor, Müllkontor and Winterkontor with the same look, made-up data" width="100%"></a>
@@ -148,6 +156,20 @@ None of this would be possible without the people and companies who develop and 
 
 Connectors of my own (MCP) link Kontor and the business mailboxes to the AI assistant, so invoices and mails can be reached by voice on the road. Business data is stored on servers in Germany or on my own computer. The assistant itself still comes from America today. That is a step along the way, the goal is an AI on my own computer. [More about this in my vision.](THOUGHTS.md#5-my-vision-digital-independence)
 
+### And by day? A caretaker.
+
+This here is what happens after work. My day job is looking after buildings in and around Leipzig together with my team. You can see it on my website (in German). Germaine made it.
+
+**[www.hausmeister-kutzscher.de →](https://www.hausmeister-kutzscher.de)**
+
+### Thank you
+
+Ideas come to you alone. They get better when somebody takes a look and is honest.
+
+- **Germaine**, for my website and for all her help and advice. Above all with the invoicing program.
+- **Flo**
+- **Philipp**
+
 ### My journey: from the DOS prompt to here
 
 It all started with a blinking cursor behind `C:\>`. DOS, floppy disks, the rattle of the drive, boot disks with their own `AUTOEXEC.BAT` and `CONFIG.SYS` so there was enough memory for the next game. Gaming was the motive, the tinkering came by itself: open the case, pull out the processor, put in a faster one, move the jumpers, overclock, swap the cooler, screw it back together and hope it boots. For me the Pentium era was a time when technology was still something you could touch, understand and improve yourself.
@@ -163,6 +185,8 @@ The programs should keep growing, beyond my own business too. If you can code an
 ---
 
 ## Part 2: The thoughts
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/banner-ki-en.svg"><img src="bilder/banner-ki-en.svg" alt="Jens Kutzscher. Caretaker with ideas. The AI writes the code. The doubts are all my own. JK Soft, programs, visions and critical questions, Leipzig, Germany. Next to it a little AI grins, winks and flatters: What a clever question! You are always right! Trust me!" width="100%"></picture>
 
 And this part is about what keeps me thinking. I am not a programmer and I can't write code. I just think about things, as one of many. I use AI every day, but I don't believe everything it says.
 Because there is more and more of it over time, the thoughts now have a page of their own, with six chapters:

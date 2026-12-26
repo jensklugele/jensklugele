@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/banner-ki.svg"><img src="bilder/banner-ki.svg" alt="Jens Kutzscher. Hausmeister mit Ideen. Den Code schreibt die KI. Die Zweifel habe ich selbst. JK Soft, Programme, Visionen und kritische Fragen, Leipzig. Daneben grinst eine kleine KI, zwinkert und schmeichelt: Was für eine kluge Frage! Du hast immer recht! Vertrau mir!" width="100%"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/zeitreise-de.jpg"><img src="bilder/zeitreise-de.webp" alt="Zeitreise in einem Banner: Auf einem schwarzen DOS-Bildschirm wird ein Hausmeister gerufen. Er dreht ein rotes Ventil auf, und mit jeder Umdrehung wird das Bild besser: 1981 Buchstaben, 1982 vier Farben, 1985 sechzehn, 1990 zweihundertsechsundfünfzig, 1996 kantiges 3D. Dann fliegt die Sicherung raus. Danach leuchtet Leipzig bei Nacht, über dem goldenen K dreht sich ein schwarzes Loch. Jens Kutzscher, Hausmeister mit Ideen. Und was ist im Keller?" width="100%"></picture>
 
 # Jens Kutzscher
 
@@ -129,6 +129,15 @@ wird daraus ein Rechnungsentwurf.
 
 <sub>Alle Namen und Beträge auf den Bildern sind erfunden.</sub>
 
+### Kontor in 47 Sekunden
+
+Vom gesprochenen Satz bis zur fertigen Rechnung, aufgenommen im laufenden Programm. Und wenn dann alles erledigt ist,
+macht Kontor Pause. Das sieht bei uns ein bisschen anders aus als bei anderen.
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/kontor-demo-de.jpg"><img src="bilder/kontor-demo-de.webp" alt="Demo von Kontor: Ein Satz wird diktiert, Kontor erkennt Kunde, Leistungen und Preise, der Entwurf wird geprüft, als Rechnung angezeigt und festgeschrieben. Die offene Forderung steht sofort auf der Startseite, nach Jahren sortiert. Danach startet der Bildschirmschoner, in dem Knöpfe durch ein kleines Universum fliegen." width="100%"></picture>
+
+<p align="center"><a href="https://github.com/jensklugele/kontor-frei">Selbst ausprobieren: Kontor ist frei und kostenlos →</a></p>
+
 Zwei Geschwister arbeiten nur im eigenen Betrieb mit: Das **Winterkontor** führt Streubuch und Räumnachweis, das **Müllkontor** weiß, welche Tonnen wo rausmüssen. Beide laufen auf dem eigenen Server und sehen genauso aus wie der Rest der Familie. Seit dem ersten Weihnachtstag 2026 gibt es beide in Fassung 2.1: Sie suchen selbst nach Updates, zeigen ihre Versionsnummer und lassen sich auf hell oder dunkel stellen.
 
 <a href="https://github.com/jensklugele/uebergabe-app"><img src="bilder/drei-apps.png" alt="Drei Tablets nebeneinander: Übergabekontor, Müllkontor und Winterkontor im gleichen Aussehen, erfundene Daten" width="100%"></a>
@@ -168,6 +177,21 @@ damit Rechnungen und Mails auch unterwegs per Sprache erreichbar sind. Gespeiche
 Servern in Deutschland oder auf dem eigenen Rechner. Der Assistent selbst kommt heute noch aus Amerika. Das ist ein
 Zwischenschritt, das Ziel ist eine KI auf dem eigenen Rechner. [Mehr dazu in meiner Vision.](GEDANKEN.md#5-meine-vision-digitale-unabhängigkeit)
 
+### Und tagsüber? Hausmeister.
+
+Das hier ist der Feierabend. Im Hauptberuf kümmere ich mich mit meinen Leuten um Häuser in und um Leipzig. Wie das
+aussieht, steht auf meiner Webseite. Die hat Germaine gemacht.
+
+**[www.hausmeister-kutzscher.de →](https://www.hausmeister-kutzscher.de)**
+
+### Danke
+
+Ideen hat man allein. Besser werden sie, wenn jemand draufschaut und ehrlich ist.
+
+- **Germaine**, für meine Webseite und dafür, dass sie mir mit Rat und Tat zur Seite steht. Gerade beim Rechnungsprogramm.
+- **Flo**
+- **Philipp**
+
 ### Mein Weg: vom DOS-Prompt bis hierher
 
 Angefangen hat alles mit einem blinkenden Cursor hinter `C:\>`. DOS, Disketten, das Rattern des
@@ -195,6 +219,8 @@ Verbesserungen als **Pull Request**. Ich bringe die Praxis mit, ihr vielleicht d
 ---
 
 ## Teil 2: Die Gedanken
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/banner-ki.svg"><img src="bilder/banner-ki.svg" alt="Jens Kutzscher. Hausmeister mit Ideen. Den Code schreibt die KI. Die Zweifel habe ich selbst. JK Soft, Programme, Visionen und kritische Fragen, Leipzig. Daneben grinst eine kleine KI, zwinkert und schmeichelt: Was für eine kluge Frage! Du hast immer recht! Vertrau mir!" width="100%"></picture>
 
 Und hier geht es um das, was mich dabei umtreibt. Ich bin kein Programmierer und kann keinen Code
 schreiben. Ich denke nur über Dinge nach, als einer von vielen. Ich nutze die KI jeden Tag, aber ich glaube ihr nicht alles.
