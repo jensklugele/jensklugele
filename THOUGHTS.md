@@ -4,6 +4,8 @@
 
 **Part 2: What I think about it. By Jens Kutzscher, caretaker from Leipzig, Germany.**
 
+I am not a programmer and I can't write code. I think about things and leave my thoughts here. As one of many.
+
 <a href="README.en.md#my-programs"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/knopf-programme-en.svg"><img src="bilder/knopf-programme-en.svg" alt="Green robot waves: back to the workshop, to my programs" width="148"></picture></a>
 <a href="#2-can-we-trust-ai"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/knopf-gedanken-en.svg"><img src="bilder/knopf-gedanken-en.svg" alt="Purple robot waves: Can we trust AI?" width="148"></picture></a>
 <a href="#5-my-vision-digital-independence"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/knopf-vision-en.svg"><img src="bilder/knopf-vision-en.svg" alt="Golden robot waves: to my vision" width="148"></picture></a>
@@ -28,7 +30,7 @@
 
 ---
 
-We are at the beginning of something big. Maybe as big as the printing press or electricity: for the first time someone without a computer science degree can turn an idea into a working program, simply by explaining what they need. A caretaker suddenly stops writing notes and starts writing software. That thrills me. And that is exactly why I look more closely.
+We are at the beginning of something big. Maybe as big as the printing press or electricity: for the first time someone without a computer science degree can turn an idea into a working program, simply by explaining what they need. A caretaker who can't write a single line of code suddenly has software of his own. That thrills me. And that is exactly why I look more closely.
 
 ---
 
@@ -60,7 +62,7 @@ So can we trust AI? I work with it every day and I am glad it exists. But my tru
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/dos-ki-kiste-en.svg"><img src="bilder/dos-ki-kiste-en.svg" alt="Green DOS screen: the archive PANDORA.ZIP contains medicine, love, lies and schemes, all read. Hope is at the very bottom. Choose doomsday or travelling the stars" width="100%"></picture>
 
-Now it gets uncomfortable. AI has probably processed almost everything within digital reach, from the oldest surviving writings to today's research. That includes everything beautiful people have ever written down. And everything else as well: every kind of lie, every scheme, every ambush, every trick one person ever played on another. We gave it the complete manual, including the pages we are not proud of.
+Now it gets uncomfortable. AI has processed a huge part of what people have left behind in digital form, from ancient writings to today's research. That includes everything beautiful people have ever written down. And everything else as well: every kind of lie, every scheme, every ambush, every trick one person ever played on another. We gave it the complete manual, including the pages we are not proud of.
 
 So naturally I ask myself: if it uses everything we have created, does it use that too?
 
@@ -92,13 +94,13 @@ Nobel had a thought about this that still echoes today: if a weapon is so terrib
 
 **Nuclear fission.** There were no fools at this table, but some of the brightest minds of their time. Only a handful of people understood at all what was happening in the lab. When they split the atomic nucleus at the end of 1938, they were looking for an answer, not for a bomb. A few recognised the danger early and gave warning. Nobody could stop it any more. Not quite seven years later the bomb fell on Hiroshima, nine years before the first nuclear power station fed electricity into a grid.
 
-And today? Today there are about 12,000 nuclear warheads in the world. Moscow keeps threatening to use them. As recently as early December 2026 Dmitry Medvedev, deputy chairman of Russia's Security Council, talked about a first strike against Britain, France and Germany. Experts consider much of it sabre-rattling. Maybe so. But the fact that there is a sabre to rattle at all is the legacy of a few very clever people who only wanted to know how the world works.
+And today? Today there are about 12,000 nuclear warheads in the world. Moscow keeps threatening to use them. Only recently Dmitry Medvedev, deputy chairman of Russia's Security Council, was reported to have threatened Britain, France and Germany with a first strike. The report in the sources below calls it propaganda. Maybe so. But the fact that there is a sabre to rattle at all goes back to a discovery that nobody had a bomb in mind for at the start.
 
 ### There is no main switch
 
 As a caretaker I know my way around switches. I have one for the lamps in the stairwell. There is none for all the lamps in the world. Nobody can un-invent dynamite, and nobody can delete the knowledge of nuclear fission. What has come into the world stays there. We can handle it better or worse, but the return period has expired and nobody kept the receipt.
 
-It wasn't all bad, of course. I don't want to live without electricity, or dig every tunnel with a spoon. My point is a different one: every time, most people were very sure. And every time, the flip side was only taken seriously when there was no way back.
+It wasn't all bad, of course. I don't want to live without electricity, or dig every tunnel with a spoon. My point is a different one: every time, many people were very sure. And every time, the flip side was only taken really seriously when there was no way back.
 
 ### This time with an emergency stop, please
 
@@ -189,7 +191,7 @@ The rest is my opinion. You are free to see it differently.
 
 As a caretaker I am responsible for my customers' buildings, their keys and their data. That responsibility does not end at the front door. My customers should be able to rely on their data being safe, and I want to know at any time where it is.
 
-That is why I develop my own programs. The data is on my own computer or on servers in Germany, and one day there should be nobody else's cloud in between at all. My goal: no subscription that can lock me out, no provider who decides about my work. To me freedom means: **I own my tools instead of just renting them.**
+That is why I have my own programs today. The ideas are mine, the AI writes the code. The data is on my own computer or on servers in Germany, and one day there should be nobody else's cloud in between at all. My goal: no subscription that can lock me out, no provider who decides about my work. To me freedom means: **I own my tools instead of just renting them.**
 
 Honestly, I am not there yet. For development itself I use American services such as GitHub and Claude today, because they are the best tools for the job. But customer data does not belong there, and the journey continues step by step:
 
@@ -201,9 +203,9 @@ Honestly, I am not there yet. For development itself I use American services suc
 
 The last goal is the biggest. I have never really warmed to any system I have met so far. What I would like best is one that works like my programs: clear, calm and reduced to what matters.
 
-And behind it is a dream bigger than my business: **an operating system and a network that belong to nobody and therefore to everybody.**
+And behind it is a dream bigger than my business: **an operating system and a network that belong to nobody and therefore to everybody.** To me this is about independence and freedom. It is a vision, not a blueprint.
 
-Let me say one thing right away: I am not the one building this. I am the wrong person for that. It is a thought and a question at the same time. Many people probably had it before me. Perhaps somebody has been working on it for years and I just haven't heard of it yet. I hope the community will bring something like it to life one day, exactly this, something similar or something completely different, and that I get to watch. Does it make any sense at all? [I would love to talk about that.](#6-so-what-do-you-think)
+Let me say one thing right away: I can't build anything like this. I am not a programmer, all I can do is think about it. It is a thought and a question at the same time, and I am only one of many who ask it. Many people probably had it before me. Perhaps somebody has been working on it for years and I just haven't heard of it yet. I hope the community will bring something like it to life one day, exactly this, something similar or something completely different, and that I get to watch. Does it make any sense at all? [I would love to talk about that.](#6-so-what-do-you-think)
 
 At first it sounds like a crank's idea. So I will explain it the way I came to understand it myself, with a block of flats.
 
@@ -221,11 +223,11 @@ In 2008 somebody calling himself Satoshi Nakamoto wrote this down for money. It 
 
 In Germany, anyone buying a house goes to a notary. Buyer and seller may like each other a lot, but they don't do the deal on their own. The most important ingredient is missing: trust. So you put somebody in the middle whom both sides believe. For money it is the bank, for land the land registry, on the internet the platform. And whoever stands in the middle has power.
 
-What if that middle were no longer needed? Not because people have suddenly become better, but because everyone sees the same thing. If anyone can check, nobody has to believe. There is still control, but it is the same for everyone and belongs to no one in particular. Nobody stands above the community. Bitcoin has shown since 2009 that something like this can work: [a successful majority takeover](https://www.bitcoin.com/de/get-started/blockchain-tech/infrastructure/51-percent-attack/) has not happened there to this day.
+What if that middle were no longer needed? Not because people have suddenly become better, but because everyone sees the same thing. If anyone can check, nobody has to believe blindly. There is still control, but it is the same for everyone and belongs to no one in particular. No single person stands above the community, and the community does not stand above the law. Bitcoin has shown since 2009 that something like this can work: [a successful majority takeover](https://www.bitcoin.com/de/get-started/blockchain-tech/infrastructure/51-percent-attack/) has not happened there to this day.
 
 You can take the idea further:
 
-- **Land registry.** Who owns what, since when, and has anything been changed? Sweden has already [tried this with a shared house book](https://www.netzwoche.ch/news/2016-06-20/schweden-integriert-blockchain-beim-grundbuchamt).
+- **Land registry.** Who owns what, since when, and has anything been changed? Sweden has [tested this with a shared house book in a trial](https://www.netzwoche.ch/news/2016-06-20/schweden-integriert-blockchain-beim-grundbuchamt). In Germany only people with a legitimate interest may look inside the register, and I think that is right.
 - **World knowledge.** On Wikipedia, volunteers write down together what humanity knows. It belongs to no corporation and works anyway.
 - **Medicine.** What doctors have learned about an illness should help everyone. Who the patient was is nobody's business.
 
@@ -233,19 +235,19 @@ To me that leads to a simple rule: **knowledge should be free, people should be 
 
 ### From landlord to caretaker
 
-What does that have to do with an operating system? On most computers it behaves like a landlord today. It has the master key to the whole computer, changes the locks at night and calls that an update. It lets nobody look into its book.
+What does that have to do with an operating system? On most computers it behaves like a landlord today. It has the master key to the whole computer, changes the locks at night and calls that an update. Some of the new locks are badly needed. But it lets hardly anyone look into its book.
 
 My hope is that this dependence will end one day. Programs, rules and changes will then be written in a public house book. Everyone may look inside, everyone may help develop it, and no change slips through unnoticed. My computer no longer asks a corporation whether a program is genuine. It asks the community.
 
 The operating system will not disappear completely, because somebody has to look after the screen, the keyboard and the memory. But it shrinks from landlord to caretaker. And that is a job I know. `[;-)]`
 
-Part of this already exists. At Debian, one of the big free Linux systems, new software packages have had to be [reproducible byte for byte](https://itsfoss.com/news/debian-makes-reproducible-builds-mandatory/) since May 2026. That lets anyone check for themselves whether the finished program really contains only what is in the open blueprint.
+Part of this already exists. At Debian, one of the big free Linux systems, new software packages have only made it into the next release since May 2026 if they are [reproducible byte for byte](https://itsfoss.com/news/debian-makes-reproducible-builds-mandatory/). That lets anyone check for themselves whether the finished program really contains only what is in the open blueprint.
 
 ### What my computer has to do with it
 
-In future I would like to run AI at home. Not to show off. I have not written an AI and I never will. For me it is about time. In the office it already takes a lot off my hands: preparing invoices, sorting mail, writing reports, turning dictation into proper sentences. Every hour the paperwork doesn't get is mine again.
+In future I would like to run AI at home. Not to show off. I can't program, and I will never write an AI. For me it is about time. In the office it already takes a lot off my hands: preparing invoices, sorting mail, writing reports, turning dictation into proper sentences. Every hour the paperwork doesn't get is mine again.
 
-And as a small business I want to keep up. Labour is getting more expensive, and a lot is regulated from above. The German minimum wage rises [to 14.60 euros on 1 January 2027](https://www.dgb.de/schwerpunkt/mindestlohn/++co++916083ea-bd10-11e4-93f3-52540023ef1a). That protects people who would otherwise earn too little, and rightly so. But something is missing for me: good work should pay off again, instead of someone deciding beforehand what it has to be worth. In East Germany wages and prices were set from above. It did the country no good.
+And as a small business I want to keep up. Labour is getting more expensive, and a lot is regulated from above. The German minimum wage rises [to 14.60 euros on 1 January 2027](https://www.dgb.de/schwerpunkt/mindestlohn/++co++916083ea-bd10-11e4-93f3-52540023ef1a). That protects people who would otherwise earn too little, and rightly so. Still, a small business has to earn that money first. I would like good work to pay off more again. Perhaps I am sensitive about this because I grew up in East Germany, where the state largely dictated wages and prices. A lower limit for wages is something entirely different, and I am not lumping the two together.
 
 So my next step is a computer strong enough for the job, probably a Mac. Yes, America again. I can see the contradiction myself. But what runs on it and what happens with it will be up to me.
 
@@ -255,11 +257,17 @@ Now imagine that not one person does this, but thousands. Everyone shares a bit 
 
 I came up with a formula for that. At first there was an equals sign everywhere: work equals chip equals time equals money. That isn't right, because a chip is not free time yet. But one turns into the other. And what counts in the end is not the money but the time:
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/formel-zeit-en.svg"><img src="bilder/formel-zeit-en.svg" alt="Animated chain: chips and power become computing power, with it AI takes over work. Then comes the question of who owns the machine. In the middle stands the result, a big clock: time, the currency everyone has. It is spent on what I want and on what I have to do. A piece of it turns into money and buys the next chip, and the circle starts again." width="100%"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/formel-tuer-en.svg"><img src="bilder/formel-tuer-en.svg" alt="Animated picture story in seven scenes, above it a chain from the tool to time. The wheel: one person sits on the wagon, the others pull. The printing press: one owns the press, the others print. The steam engine: one owns the engine, the others shovel coal. The power loom: one owns the factory, the others weave. Today the chip: one lies in the sun on the roof of the data centre, the others sit at their desks and their time flies over to him. Then a door stands ajar, and behind it glows a black hole. It opens further, many people carry a chip of their own, and the first one walks through." width="100%"></picture>
+
+This is what I mean: first one person owned the wagon, and the others pulled. Then came the printing press, the steam engine and the power loom. Many did the work, but the one who owned the machine usually earned the most. He could afford time, the others had to sell theirs. Today the machine is a chip. If computing power belongs to only a few, history repeats itself.
+
+But this time something is different. Hardly anyone could put a steam engine in their living room. A computer that runs a small AI, on the other hand, fits easily. There is one on my desk. So the door stands ajar. I don't know what lies behind it. That is why a black hole glows in the gap, because nobody has ever looked inside one of those either. With a real one, by the way, I would advise against walking through. `[;-)]`
+
+The picture is simplified, and that needs saying. Whoever buys a machine also carries the risk. Over time a great many people benefited from books, cloth and steam power. And the shorter working day did not come by itself, people fought for it. The question of ownership is not new either, Karl Marx asked it long ago. His answer was common ownership. Mine is a different one: nothing should be taken away from anybody. There should simply be many more people with a machine of their own, and everyone does their bit.
 
 In plain words: I buy a computer. It takes work off my hands. That gives me time. And I spend it the way I want to or the way I have to: on my family, on an idea, on the next job. A piece of it turns into money, that buys the next computer, and the circle starts all over again.
 
-That is why I believe the currency of the future is time. You can print money, but not time. Everybody gets the same 24 hours in the morning, the head of a corporation just like the caretaker. The only difference is how many of them belong to yourself. And this is where computing power comes in. It doesn't make the day longer, but it gives me back hours that the paperwork would have taken. So if you have your own computing power, you end up with more time of your own. It is the only currency that everybody really owns. It's just that nobody knows their balance.
+That is why I believe the currency of the future is time. You can print money, but not time. Everybody gets the same 24 hours in the morning, the head of a corporation just like the caretaker. The only difference is how many of them belong to yourself. And this is where computing power comes in. It doesn't make the day longer, but it gives me back hours that the paperwork would have taken. So if you have your own computing power, you can end up with more time of your own, as long as you don't let it be taken away again. It is the only currency that everybody really owns. It's just that nobody knows their balance.
 
 I am not quite alone with this thought. Sam Altman, the head of OpenAI, said in 2024 that [computing power would be the currency of the future](https://lexfridman.com/sam-altman-2-transcript). I would go one step further. To me, computing power is only the banknote. What it is worth only shows in the time I get for it. And paying with time has been around for a while: in a [time bank](https://www.tips.at/nachrichten/gmunden/land-leute/710250-nachbarschaftshilfe-oeffnet-das-herz) (article in German) you help for an hour and later get an hour of help yourself. It doesn't matter what kind of work it was.
 
@@ -269,11 +277,23 @@ The chain has three weak links, and they are part of the story:
 - **Who fills the free hour?** If you finish faster, you are easily handed another pile. Then there is more work, not more time. A free hour also has to be defended.
 - **Time doesn't fit into a piggy bank.** Today's hour is gone tomorrow. So you can never swap time itself, only what somebody has done in it, a person or a machine. Whether that will be written down in hours, in computing time or in euros after all, only the good Lord knows.
 
+### Do the sums add up?
+
+An idea may dream, but it also has to work on paper. So here is my calculation:
+
+> **Time gained = hours saved − hours I have to work for the purchase, the electricity and the upkeep**
+
+An example with made-up round numbers: a computer costs 3,000 euros and lasts five years, which makes 600 euros a year. Add 200 euros for electricity and you get 800. If I keep 40 euros from an hour of work, I have to work 20 hours a year for it, a good twenty minutes a week. Setting it up and checking the results takes time as well. Only what the machine saves beyond that is really gained. If it saves less, I have merely bought an expensive hobby.
+
+This is not a perpetual motion machine, there is no such thing. Electricity goes in at the front, results and heat come out at the back, and the day keeps its 24 hours.
+
 ### Where the dream still gets stuck
 
-**Nothing is impossible to forge.** Bitcoin is only secure as long as [the majority of the computing power stays honest](https://www.strategy.com/media/articles/bitcoin-whitepaper). And that is exactly where [four pools now bundle more than 70 percent](https://cryptoslate.com/bitcoin-mining-pools-in-2026-hashrate-consolidation-is-creating-a-two-tier-market-and-smaller-miners-are-feeling-it/). The machines mostly belong to many separate operators, and those can switch pools. It is still an uncomfortable concentration. The code has had a nasty bug as well: in 2010 it created [184 billion bitcoins out of thin air](https://en.bitcoin.it/wiki/CVE-2010-5139). What saved the day was people who paid attention and fixed the bug within hours.
+**Nothing is impossible to forge.** Bitcoin is only secure as long as [the majority of the computing power stays honest](https://bitcoin.org/bitcoin.pdf). And that is exactly where [four pools bundled more than 70 percent in June 2026](https://cryptoslate.com/bitcoin-mining-pools-in-2026-hashrate-consolidation-is-creating-a-two-tier-market-and-smaller-miners-are-feeling-it/). The machines mostly belong to many separate operators, and those can switch pools. It is still an uncomfortable concentration. The code has had a nasty bug as well: in 2010 it created [184 billion bitcoins out of thin air](https://en.bitcoin.it/wiki/CVE-2010-5139). What saved the day was people who paid attention and fixed the bug within hours.
 
 **Verified does not mean true.** If a hundred neighbours copy the same wrong meter reading, it is wrong in the book a hundred times. The community can prove that nothing has been changed. Whether it was right in the first place still has to be checked by somebody who goes down to the basement.
+
+**A majority is not automatically right.** Ninety-nine neighbours can wrong the hundredth together. So every community needs limits that no vote can get past: human dignity, basic rights and the law.
 
 **Not everything belongs in the stairwell.** My customers' names, keys and addresses have no place in a public book. Even a digital fingerprint of them is no free pass, because legally it can still belong to a person. So the data stays with me, and at most a specially protected proof that nothing has been changed goes into the book.
 
@@ -283,7 +303,11 @@ Then there is the law: a right to have something deleted sits badly with a book 
 
 **Many small computers are not one big one yet.** There are already AI models that learned over the internet on scattered machines. But [a thousand times less computing work](https://epoch.ai/gradient-updates/how-far-can-decentralized-training-over-the-internet-scale) went into them than into the big ones. Using finished models at home, on the other hand, already works today.
 
-**It isn't free either.** By an [estimate from the University of Cambridge](https://www.jbs.cam.ac.uk/2025/cambridge-study-sustainable-energy-rising-in-bitcoin-mining/) from 2025, bitcoin alone used around half a percent of the world's electricity, and that is more likely to go up than down. Not every community needs that much effort. But if you want independence, you have to talk about its price as well.
+**The chip alone doesn't set you free.** You also need electricity, a good model and know-how. The most advanced chips come from just a few factories, and many of the free models come from big companies too. A computer of your own doesn't end the dependence, but it makes it smaller.
+
+**Not everyone can afford one.** If in the end only people with deep pockets have computing power of their own, nothing is won. Then we merely have new factory owners. So there would have to be shared machines as well, just as there are libraries for everyone who can't buy every book.
+
+**It isn't free either.** By an [estimate from the University of Cambridge](https://www.jbs.cam.ac.uk/2025/cambridge-study-sustainable-energy-rising-in-bitcoin-mining/) from 2025, bitcoin alone used around half a percent of the world's electricity. Not every community needs that much effort. AI at home isn't automatically more frugal either: with large models a data centre can need [considerably less electricity per answer](https://arxiv.org/abs/2604.18566), because it handles many requests at once. So if you want independence, you have to talk about its price as well.
 
 So is it a dream or nonsense? The individual building blocks exist. Whether they will ever become a whole house, I don't know. But in 1991 Linux was just a student's hobby too, and today it runs a large part of the internet. My programs are meant to be a small contribution to more people looking into the book for themselves again.
 
@@ -293,9 +317,11 @@ So is it a dream or nonsense? The individual building blocks exist. Whether they
 
 I didn't get to all of this on my own. I had been leaning in this direction for a long time, but I was stuck and couldn't think my way out. Then came good conversations with Philipp. He sees some things differently, and with a few of them I had to nod straight away, because they are simply logical. Thank you for that.
 
-Conversations like that are rare. I know many people who play around with AI and make pictures. But I hardly know anyone who seriously asks what it does to us and what we could do with it. That is a pity. Perhaps only a few will understand what I am getting at here. I would be all the happier about those few.
+Conversations like that are rare, and I would like more of them. Many people around me are trying out AI. But we talk far too little about what it does to us and what we could do with it.
 
 So this is an open question. Does something like this already exist? Are you perhaps even working on it? Or is it nonsense, and if so, why?
+
+**If you have understood the idea, you are warmly invited to join in.** You don't need to be able to program, I can't either. And nobody has to agree. If you find a mistake, please show me, because that is how I learn the most. A no is just as welcome if it comes with a reason or a better suggestion. It is just not about having the last word here. On this question, nobody has it yet.
 
 <p align="center"><a href="https://github.com/jensklugele/jensklugele/issues/1"><img src="https://img.shields.io/badge/Dream%20or%20nonsense%3F-Join%20the%20talk-7c3aed?style=for-the-badge&labelColor=0d0614" alt="Dream or nonsense? Join the talk"></a></p>
 

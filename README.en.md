@@ -41,7 +41,7 @@ So there are two areas here, and I keep them neatly apart:
 
 | Part 1: The workshop | Part 2: The thoughts |
 |---|---|
-| What I develop and use | What I think about it |
+| What I come up with and use | What I think about it |
 | [My programs](#my-programs) | [Can we trust AI?](THOUGHTS.md#2-can-we-trust-ai) |
 | [How we work here](#how-we-work-here) | [My vision](THOUGHTS.md#5-my-vision-digital-independence) |
 | [Join in](#join-in) | [Have your say](THOUGHTS.md#6-so-what-do-you-think) |
@@ -164,7 +164,7 @@ The programs should keep growing, beyond my own business too. If you can code an
 
 ## Part 2: The thoughts
 
-And this part is about what keeps me thinking. I use AI every day, but I don't believe everything it says.
+And this part is about what keeps me thinking. I am not a programmer and I can't write code. I just think about things, as one of many. I use AI every day, but I don't believe everything it says.
 Because there is more and more of it over time, the thoughts now have a page of their own, with six chapters:
 
 1. [What is it, actually?](THOUGHTS.md#1-what-is-it-actually) A crossword puzzle that cracks jokes.

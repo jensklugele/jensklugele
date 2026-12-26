@@ -4,6 +4,8 @@
 
 **Teil 2: Was ich darüber denke. Von Jens Kutzscher, Hausmeister aus Leipzig.**
 
+Ich bin kein Programmierer und kann keinen Code schreiben. Ich denke über Dinge nach und lasse meine Gedanken hier. Als einer von vielen.
+
 <a href="README.md#meine-programme"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/knopf-programme.svg"><img src="bilder/knopf-programme.svg" alt="Grüner Roboter winkt: Zurück in die Werkstatt, zu meinen Programmen" width="148"></picture></a>
 <a href="#2-können-wir-ki-vertrauen"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/knopf-gedanken.svg"><img src="bilder/knopf-gedanken.svg" alt="Lila Roboter winkt: Können wir KI vertrauen?" width="148"></picture></a>
 <a href="#5-meine-vision-digitale-unabhängigkeit"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/knopf-vision.svg"><img src="bilder/knopf-vision.svg" alt="Goldener Roboter winkt: Zu meiner Vision" width="148"></picture></a>
@@ -30,8 +32,8 @@
 
 Wir stehen am Anfang von etwas Großem. Vielleicht so groß wie der Buchdruck oder die Elektrizität:
 Zum ersten Mal kann jemand ohne Informatikstudium aus einer Idee ein funktionierendes Programm machen,
-einfach indem er erklärt, was er braucht. Ein Hausmeister schreibt plötzlich keine Zettel mehr,
-sondern Software. Das begeistert mich. Und genau deshalb schaue ich genauer hin.
+einfach indem er erklärt, was er braucht. Ein Hausmeister, der keine Zeile Code
+schreiben kann, hat plötzlich seine eigene Software. Das begeistert mich. Und genau deshalb schaue ich genauer hin.
 
 ---
 
@@ -39,8 +41,8 @@ sondern Software. Das begeistert mich. Und genau deshalb schaue ich genauer hin.
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/dos-ki-frage.svg"><img src="bilder/dos-ki-frage.svg" alt="Grüner DOS-Bildschirm: Ein Mensch fragt die KI, was sie ist und ob sie schmeichelt. Sie antwortet mit Komplimenten, dann lädt der Balken bis 70 Prozent. Auswahl: Abbrechen, Wiederholen oder Selber denken" width="100%"></picture>
 
-Technisch gesehen ist es ein Programm, das aus riesigen Mengen Text gelernt hat, welches Wort gut
-auf das nächste passt. Klingt nach einem besseren Kreuzworträtsel. Nur schreibt dieses Kreuzworträtsel
+Technisch gesehen ist es ein Programm, das aus riesigen Mengen Text gelernt hat, welches Wort als nächstes
+wahrscheinlich kommt. Klingt nach einem besseren Kreuzworträtsel. Nur schreibt dieses Kreuzworträtsel
 meine Programme, erklärt mir Paragrafen und macht nebenbei noch Witze.
 
 Das ist für mich das große Mysterium. Selbst die Leute, die sie entwickeln, können nur zum Teil
@@ -76,8 +78,8 @@ Bett. `[o_o]`
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/dos-ki-kiste.svg"><img src="bilder/dos-ki-kiste.svg" alt="Grüner DOS-Bildschirm: Das Archiv PANDORA.ZIP enthält Heilkunst, Liebe, Lügen und Intrigen, alles gelesen. Die Hoffnung liegt ganz unten. Zur Auswahl stehen Weltuntergang oder Sterne bereisen" width="100%"></picture>
 
-Jetzt wird es ungemütlich. Die KI hat wahrscheinlich fast alles verarbeitet, was digital greifbar ist,
-von den ältesten überlieferten Schriften bis zur Forschung von heute. Darin steckt alles Schöne,
+Jetzt wird es ungemütlich. Die KI hat einen riesigen Teil dessen verarbeitet, was Menschen digital hinterlassen haben,
+von alten Überlieferungen bis zur Forschung von heute. Darin steckt alles Schöne,
 was Menschen je aufgeschrieben haben. Und alles andere eben auch: jede Sorte Lüge, jede Intrige,
 jeder Hinterhalt, jeder Trick, mit dem einer den anderen übers Ohr gehauen hat. Wir haben ihr das
 komplette Handbuch gegeben, samt den Seiten, auf die wir nicht stolz sind.
@@ -140,10 +142,10 @@ Aufgehalten hat es keiner mehr. Knapp sieben Jahre später fiel die Bombe auf Hi
 das erste Kernkraftwerk Strom ins Netz lieferte.
 
 Und heute? Heute liegen rund 12.000 Atomsprengköpfe auf der Welt. Aus Moskau wird immer wieder damit
-gedroht. Erst Anfang Dezember 2026 sprach Dmitri Medwedew, Vizechef des russischen Sicherheitsrats,
-von einem Erstschlag gegen Großbritannien, Frankreich und Deutschland. Fachleute halten vieles davon für
-Säbelrasseln. Mag sein. Aber dass man überhaupt damit rasseln kann, ist das Erbe von ein paar sehr
-klugen Leuten, die nur wissen wollten, wie die Welt funktioniert.
+gedroht. Erst vor Kurzem drohte Dmitri
+Medwedew, Vizechef des russischen Sicherheitsrats, laut Medienberichten Großbritannien, Frankreich und Deutschland
+mit einem Erstschlag. Der Bericht in den Quellen unten ordnet das als Propaganda ein. Mag sein. Aber dass man überhaupt
+damit rasseln kann, geht auf eine Entdeckung zurück, bei der am Anfang niemand eine Bombe im Sinn hatte.
 
 ### Den Hauptschalter gibt es nicht
 
@@ -153,8 +155,8 @@ die Kernspaltung löschen. Was einmal in der Welt ist, bleibt da. Wir können da
 umgehen, aber die Rückgabefrist ist abgelaufen, und den Kassenzettel hat auch keiner mehr.
 
 Es war ja nicht alles schlecht. Ich will weder ohne Strom leben noch jeden Tunnel mit dem Löffel graben.
-Mir geht es um etwas anderes: Jedes Mal waren sich die meisten sehr sicher. Und jedes
-Mal wurde die Rückseite erst ernst genommen, als es kein Zurück mehr gab.
+Mir geht es um etwas anderes: Jedes Mal waren sich viele sehr sicher. Und jedes
+Mal wurde die Rückseite erst richtig ernst genommen, als es kein Zurück mehr gab.
 
 ### Diesmal bitte mit Not-Aus
 
@@ -300,7 +302,7 @@ Als Hausmeister trage ich Verantwortung für die Häuser meiner Kunden, für ihr
 Daten. Diese Verantwortung endet nicht an der Haustür. Meine Kunden sollen sich darauf verlassen
 können, dass ihre Daten sicher sind, und ich will jederzeit wissen, wo sie liegen.
 
-Deshalb entwickle ich meine eigenen Programme. Die Daten liegen auf meinem eigenen Rechner oder auf
+Deshalb habe ich heute meine eigenen Programme. Die Ideen sind von mir, den Code schreibt die KI. Die Daten liegen auf meinem eigenen Rechner oder auf
 Servern in Deutschland, und eines Tages soll gar keine fremde Cloud mehr dazwischenhängen. Mein Ziel: kein Abo, das mir den Zugang
 abdrehen kann, kein Anbieter, der über meine Arbeit bestimmt. Freiheit heißt für mich:
 **Ich besitze meine Werkzeuge, statt sie nur zu mieten.**
@@ -320,9 +322,10 @@ richtig warm geworden. Am liebsten wäre mir eins, das sich so bedient wie meine
 ruhig und auf das Wesentliche gebracht.
 
 Und dahinter steht ein Traum, der größer ist als mein Betrieb: **ein Betriebssystem und ein Netz,
-die niemandem gehören und darum allen.**
+die niemandem gehören und darum allen.** Es geht mir dabei um Unabhängigkeit und um Freiheit. Es ist eine Vision, kein Bauplan.
 
-Eins gleich vorweg: Das baue nicht ich. Dafür bin ich der Falsche. Es ist ein Gedanke und zugleich eine Frage. Wahrscheinlich
+Eins gleich vorweg: Ich kann so etwas nicht bauen. Ich bin kein Programmierer, ich kann nur darüber nachdenken. Es ist ein Gedanke und
+zugleich eine Frage, und ich bin nur einer von vielen, die sie stellen. Wahrscheinlich
 hatten ihn viele schon vor mir. Vielleicht arbeitet längst jemand daran, und ich kenne es nur noch nicht. Ich hoffe, dass die
 Gemeinschaft so etwas eines Tages entstehen lässt, genau so, so ähnlich oder ganz anders, und dass ich dabei zusehen darf.
 Ob das überhaupt Sinn ergibt? [Darüber würde ich gern reden.](#6-und-was-meinst-du)
@@ -353,13 +356,15 @@ allein. Es fehlt die wichtigste Zutat, nämlich Vertrauen. Also stellt man jeman
 beim Grundstück das Grundbuchamt, im Netz die Plattform. Und wer in der Mitte steht, hat Macht.
 
 Was wäre, wenn man diese Mitte gar nicht mehr brauchte? Nicht, weil die Menschen plötzlich besser geworden sind, sondern weil alle
-dasselbe sehen. Wenn jeder nachschauen kann, muss keiner mehr glauben. Kontrolle gibt es dann immer noch, aber sie gilt für jeden
-gleich, und sie gehört keinem allein. Über der Gemeinschaft steht niemand. Bitcoin zeigt seit 2009, dass so etwas funktionieren kann:
+dasselbe sehen. Wenn jeder nachschauen kann, muss keiner mehr blind glauben. Kontrolle gibt es dann immer noch, aber sie gilt für jeden
+gleich, und sie gehört keinem allein. Kein Einzelner steht über der Gemeinschaft, und die Gemeinschaft steht nicht über dem Gesetz. Bitcoin zeigt seit 2009, dass so etwas funktionieren kann:
 [Eine erfolgreiche Übernahme durch eine Mehrheit](https://www.bitcoin.com/de/get-started/blockchain-tech/infrastructure/51-percent-attack/) hat es dort bis heute nicht gegeben.
 
 Das lässt sich weiterdenken:
 
-- **Grundbuch.** Wem gehört was, seit wann, und wurde etwas geändert? Schweden hat das [mit so einem Hausbuch für alle schon erprobt](https://www.netzwoche.ch/news/2016-06-20/schweden-integriert-blockchain-beim-grundbuchamt).
+- **Grundbuch.** Wem gehört was, seit wann, und wurde etwas geändert? Schweden hat das [mit so einem Hausbuch schon in einem
+  Versuch getestet](https://www.netzwoche.ch/news/2016-06-20/schweden-integriert-blockchain-beim-grundbuchamt). In Deutschland darf nur hineinsehen,
+  wer ein berechtigtes Interesse hat (§ 12 der Grundbuchordnung), und das finde ich richtig so.
 - **Weltwissen.** Bei Wikipedia schreiben Freiwillige gemeinsam auf, was die Menschheit weiß. Das gehört keinem Konzern und funktioniert trotzdem.
 - **Medizin.** Was Ärzte über eine Krankheit gelernt haben, sollte allen helfen. Wer der Patient war, geht niemanden etwas an.
 
@@ -369,7 +374,7 @@ keine Gegner. Heute ist es oft genau andersherum: Das Wissen liegt hinter einer 
 ### Vom Hausherrn zum Hausmeister
 
 Was hat das mit einem Betriebssystem zu tun? Auf den meisten Rechnern benimmt es sich heute wie ein Hausherr. Es hat den Generalschlüssel für
-den ganzen Rechner, tauscht nachts die Schlösser aus und nennt das Update. In sein Buch lässt es niemanden schauen.
+den ganzen Rechner, tauscht nachts die Schlösser aus und nennt das Update. Manches neue Schloss ist auch bitter nötig. Aber in sein Buch lässt es kaum jemanden schauen.
 
 Meine Hoffnung ist, dass diese Abhängigkeit eines Tages endet. Programme, Regeln und Änderungen stehen dann in einem öffentlichen
 Hausbuch. Jeder darf hineinsehen, jeder darf mitentwickeln, und keine Änderung rutscht unbemerkt durch. Mein Rechner
@@ -378,20 +383,21 @@ fragt nicht mehr einen Konzern, ob ein Programm echt ist. Er fragt die Gemeinsch
 Ganz verschwinden wird das Betriebssystem dadurch nicht, denn irgendjemand muss Bildschirm, Tastatur und Speicher
 bedienen. Aber es schrumpft vom Hausherrn zum Hausmeister. Und damit kenne ich mich aus. `[;-)]`
 
-Ein Stück davon gibt es schon. Bei Debian, einem der großen freien Linux-Systeme, müssen sich neue Programmpakete seit Mai 2026
-[Byte für Byte nachbauen lassen](https://itsfoss.com/news/debian-makes-reproducible-builds-mandatory/). So kann jeder selbst prüfen, ob in dem fertigen Programm wirklich nur das steckt,
+Ein Stück davon gibt es schon. Bei Debian, einem der großen freien Linux-Systeme, kommen neue Programmpakete seit Mai 2026 nur noch in die nächste
+Ausgabe, wenn sie sich [Byte für Byte nachbauen lassen](https://itsfoss.com/news/debian-makes-reproducible-builds-mandatory/). So kann jeder selbst prüfen, ob in dem fertigen Programm wirklich nur das steckt,
 was im offenen Bauplan steht.
 
 ### Was mein Rechner damit zu tun hat
 
-Ich möchte KI in Zukunft bei mir zu Hause laufen lassen. Nicht, um damit anzugeben. Ich habe keine KI geschrieben und werde auch
-keine schreiben. Mir geht es um Zeit. Im Büro nimmt sie mir schon heute vieles ab: Rechnungen vorbereiten, Post sortieren,
+Ich möchte KI in Zukunft bei mir zu Hause laufen lassen. Nicht, um damit anzugeben. Ich kann nicht programmieren und werde auch nie eine KI
+schreiben. Mir geht es um Zeit. Im Büro nimmt sie mir schon heute vieles ab: Rechnungen vorbereiten, Post sortieren,
 Protokolle schreiben, Diktiertes in sauberes Deutsch bringen. Jede Stunde, die der Papierkram nicht bekommt, ist wieder meine.
 
 Und ich möchte als kleiner Betrieb mithalten können. Arbeit wird teurer, und vieles wird von oben geregelt. Der Mindestlohn steigt
-[am 1. Januar 2027 auf 14,60 Euro](https://www.dgb.de/schwerpunkt/mindestlohn/++co++916083ea-bd10-11e4-93f3-52540023ef1a). Das schützt Leute, die sonst zu wenig bekämen, und das ist richtig so. Aber mir fehlt dabei etwas:
-dass sich gute Leistung wieder lohnt, statt dass vorher feststeht, was sie wert zu sein hat. In der DDR wurden Löhne und Preise von oben
-festgelegt. Gutgetan hat ihr das nicht.
+[am 1. Januar 2027 auf 14,60 Euro](https://www.dgb.de/schwerpunkt/mindestlohn/++co++916083ea-bd10-11e4-93f3-52540023ef1a). Das schützt Leute, die sonst zu wenig bekämen, und das ist richtig so. Trotzdem muss ein kleiner
+Betrieb das Geld erst einmal verdienen. Ich wünsche mir, dass sich gute Leistung wieder mehr lohnt. Vielleicht bin ich da empfindlich,
+weil ich in der DDR aufgewachsen bin, wo der Staat Löhne und Preise weitgehend vorgab. Eine Untergrenze beim Lohn ist etwas ganz
+anderes, das werfe ich nicht in einen Topf.
 
 Mein nächster Schritt ist darum ein Rechner, der stark genug dafür ist, wahrscheinlich ein Mac. Ja, schon wieder Amerika. Den
 Widerspruch sehe ich selbst. Aber was darauf läuft und was damit passiert, bestimme dann ich.
@@ -406,7 +412,23 @@ Dafür habe ich mir eine Formel ausgedacht. Erst stand da überall ein Gleichhei
 Geld. Das stimmt so nicht, denn ein Chip ist noch keine Freizeit. Aber das eine wird zum anderen. Und was am Ende zählt, ist nicht das Geld,
 sondern die Zeit:
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/formel-zeit.svg"><img src="bilder/formel-zeit.svg" alt="Animierte Kette: Chip und Strom werden zu Rechenleistung, damit nimmt die KI Arbeit ab. Dann kommt die Frage, wem die Maschine gehört. In der Mitte steht als Ergebnis eine große Uhr: Zeit, die Währung, die jeder hat. Ausgegeben wird sie für das, was ich will, und für das, was ich muss. Ein Stück davon wird zu Geld und kauft den nächsten Chip, und der Kreis beginnt von vorn." width="100%"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/formel-tuer.svg"><img src="bilder/formel-tuer.svg" alt="Animierte Bildgeschichte in sieben Szenen, darüber eine Kette vom Werkzeug bis zur Zeit. Das Rad: Einer sitzt auf dem Wagen, die anderen ziehen. Der Buchdruck: Einem gehört die Presse, die anderen drucken. Die Dampfmaschine: Einem gehört die Maschine, die anderen schaufeln Kohle. Der mechanische Webstuhl: Einem gehört die Fabrik, die anderen weben. Heute der Chip: Einer liegt auf dem Dach des Rechenzentrums in der Sonne, die anderen sitzen am Schreibtisch, und ihre Zeit fliegt zu ihm. Dann steht eine Tür einen Spalt offen, dahinter leuchtet ein schwarzes Loch. Sie geht weiter auf, viele Menschen tragen ihren eigenen Chip, und der erste geht hindurch." width="100%"></picture>
+
+So meine ich das: Erst gehörte einem der Wagen, und die anderen zogen. Dann kamen die Druckpresse, die Dampfmaschine und der
+mechanische Webstuhl. Gearbeitet haben viele, aber am meisten verdient hat meistens der, dem die Maschine gehörte. Er konnte sich
+Zeit leisten, die anderen mussten ihre verkaufen. Heute ist die Maschine ein Chip. Wenn die Rechenleistung nur wenigen gehört, wiederholt
+sich die Geschichte.
+
+Diesmal ist aber etwas anders. Eine Dampfmaschine konnte sich kaum jemand in die Stube stellen. Einen Rechner, auf dem eine kleine
+KI läuft, schon. Bei mir steht so einer auf dem Schreibtisch. Die Tür ist also einen Spalt offen. Was dahinter liegt, weiß
+ich nicht. Darum leuchtet im Spalt ein schwarzes Loch, denn auch da hat noch keiner hineingesehen. Beim echten würde ich vom Durchgehen
+übrigens abraten. `[;-)]`
+
+Das Bild ist vereinfacht, und das gehört dazugesagt. Wer eine Maschine kauft, trägt auch das Risiko. Von Büchern, Stoffen und
+Dampfkraft hatten mit der Zeit sehr viele Menschen etwas. Und der kürzere Arbeitstag kam nicht von allein, den haben sich Leute
+erkämpft. Neu ist die Frage nach dem Besitz auch nicht, Karl Marx hat sie längst gestellt. Seine Antwort war Gemeineigentum, meine
+ist eine andere: Niemandem soll etwas weggenommen werden. Es sollen nur viel mehr Menschen eine eigene Maschine haben, und jeder leistet
+seinen Beitrag.
 
 Ganz einfach gesagt: Ich kaufe einen Rechner. Er nimmt mir Arbeit ab. Dadurch habe ich Zeit. Und die gebe ich aus, wie ich will oder wie
 ich muss: für die Familie, für eine Idee, für die nächste Baustelle. Ein Stück davon wird zu Geld, davon kaufe ich den nächsten Rechner,
@@ -415,7 +437,7 @@ und der Kreis geht von vorne los.
 Darum glaube ich, dass die Währung der Zukunft Zeit heißt. Geld kann man drucken, Zeit nicht. Jeder bekommt am Morgen dieselben 24 Stunden,
 der Konzernchef genauso wie der Hausmeister. Der Unterschied ist nur, wie viele davon einem selbst gehören. Und da kommt die Rechenleistung
 ins Spiel. Sie macht den Tag nicht länger, aber sie gibt mir Stunden zurück, die sonst der Papierkram bekommen hätte. Wer eigene
-Rechenleistung hat, hat am Ende also mehr eigene Zeit. Es ist die einzige Währung, die wirklich jeder besitzt. Nur den Kontostand kennt keiner.
+Rechenleistung hat, kann am Ende also mehr eigene Zeit haben, wenn er sie sich nicht gleich wieder wegnehmen lässt. Es ist die einzige Währung, die wirklich jeder besitzt. Nur den Kontostand kennt keiner.
 
 Ganz allein bin ich mit dem Gedanken nicht. Sam Altman, der Chef von OpenAI, sagte 2024, [Rechenleistung werde die Währung der Zukunft](https://lexfridman.com/sam-altman-2-transcript).
 Ich würde einen Schritt weitergehen. Für mich ist Rechenleistung nur der Geldschein. Was er wert ist, zeigt erst die Zeit, die ich dafür
@@ -432,10 +454,24 @@ Drei schwache Glieder hat die Kette, und die gehören dazu:
   was jemand in ihr geleistet hat, ein Mensch oder eine Maschine. Ob man das dann in Stunden aufschreibt, in Rechenzeit oder doch wieder in
   Euro, das weiß nur der liebe Gott.
 
+### Geht die Rechnung auf?
+
+Eine Idee darf träumen, aber sie muss auch auf dem Papier bestehen. Darum hier meine Rechnung:
+
+> **Gewonnene Zeit = gesparte Stunden − Stunden, die ich für Kauf, Strom und Pflege arbeiten muss**
+
+Ein Beispiel mit ausgedachten, runden Zahlen: Ein Rechner kostet 3.000 Euro und hält fünf Jahre, das sind 600 Euro im Jahr. Dazu kommen
+200 Euro für Strom, macht 800. Wenn mir von einer Arbeitsstunde 40 Euro bleiben, muss ich dafür 20 Stunden im Jahr arbeiten, also gut
+zwanzig Minuten in der Woche. Einrichten und Nachprüfen kosten auch noch Zeit. Erst was die Maschine darüber hinaus spart, ist wirklich
+gewonnen. Spart sie weniger, habe ich mir nur ein teures Hobby gekauft.
+
+Ein Perpetuum mobile ist das nicht, das gibt es nicht. Vorne geht Strom hinein, hinten kommen Ergebnisse und Wärme heraus, und der Tag
+behält seine 24 Stunden.
+
 ### Wo der Traum noch hakt
 
-**Unfälschbar ist nichts.** Bitcoin ist nur so lange sicher, wie [die Mehrheit der Rechenleistung ehrlich bleibt](https://www.strategy.com/media/articles/bitcoin-whitepaper).
-Und ausgerechnet dort bündeln inzwischen [vier Zusammenschlüsse über 70 Prozent](https://cryptoslate.com/bitcoin-mining-pools-in-2026-hashrate-consolidation-is-creating-a-two-tier-market-and-smaller-miners-are-feeling-it/).
+**Unfälschbar ist nichts.** Bitcoin ist nur so lange sicher, wie [die Mehrheit der Rechenleistung ehrlich bleibt](https://bitcoin.org/bitcoin.pdf).
+Und ausgerechnet dort bündelten im Juni 2026 [vier Zusammenschlüsse über 70 Prozent](https://cryptoslate.com/bitcoin-mining-pools-in-2026-hashrate-consolidation-is-creating-a-two-tier-market-and-smaller-miners-are-feeling-it/).
 Die Rechner gehören dabei meist vielen einzelnen Betreibern, und die können den Zusammenschluss wechseln. Bequem ist die Ballung trotzdem nicht. Auch der Code hatte schon einen
 bösen Fehler: 2010 entstanden durch ihn [184 Milliarden Bitcoin aus dem Nichts](https://en.bitcoin.it/wiki/CVE-2010-5139). Gerettet haben das Menschen, die
 hingesehen und den Fehler innerhalb weniger Stunden behoben haben.
@@ -443,6 +479,9 @@ hingesehen und den Fehler innerhalb weniger Stunden behoben haben.
 **Geprüft heißt nicht wahr.** Wenn hundert Nachbarn denselben falschen Zählerstand abschreiben, steht er hundertmal falsch
 im Buch. Die Gemeinschaft kann beweisen, dass nichts verändert wurde. Ob es von Anfang an stimmte, muss trotzdem einer
 nachsehen, der in den Keller geht.
+
+**Eine Mehrheit hat nicht automatisch recht.** Auch neunundneunzig Nachbarn können dem hundertsten gemeinsam Unrecht tun. Jede
+Gemeinschaft braucht deshalb Grenzen, an denen keine Abstimmung vorbeikommt: die Würde des Menschen, die Grundrechte und das Gesetz.
 
 **Nicht alles gehört ins Treppenhaus.** Namen, Schlüssel und Adressen meiner Kunden haben in einem öffentlichen Buch nichts verloren.
 Auch ein digitaler Fingerabdruck davon ist kein Freifahrtschein, denn er kann rechtlich immer noch zu einem Menschen gehören. Die Daten
@@ -457,9 +496,17 @@ Ahnung hat. Ein Buch macht das nicht. Ganz ohne solche Menschen wird es also nic
 **Viele kleine Rechner sind noch kein großer.** Es gibt schon KI-Modelle, die übers Internet auf verteilten Rechnern gelernt haben. Dahinter steckte
 aber [tausendmal weniger Rechenarbeit](https://epoch.ai/gradient-updates/how-far-can-decentralized-training-over-the-internet-scale) als hinter den großen. Fertige Modelle zu Hause benutzen, das geht dagegen heute schon.
 
+**Der Chip allein macht noch nicht frei.** Man braucht auch Strom, ein gutes Modell und Wissen. Die modernsten Chips kommen aus wenigen
+Fabriken, und auch viele freie Modelle stammen von großen Firmen. Ein eigener Rechner löst die Abhängigkeit nicht auf, aber er macht sie kleiner.
+
+**Nicht jeder kann sich einen leisten.** Wenn am Ende nur die mit dem dicken Geldbeutel eigene Rechenleistung haben, ist nichts gewonnen.
+Dann haben wir bloß neue Fabrikherren. Es müsste also auch gemeinsame Maschinen geben, so wie es Büchereien gibt für alle, die sich
+nicht jedes Buch kaufen können.
+
 **Umsonst ist es auch nicht.** Allein der Bitcoin verbrauchte nach einer [Schätzung der Universität Cambridge](https://www.jbs.cam.ac.uk/2025/cambridge-study-sustainable-energy-rising-in-bitcoin-mining/)
-von 2025 rund ein halbes Prozent des Stroms auf der Welt, und es wird eher mehr.
-So viel Aufwand braucht nicht jede Gemeinschaft. Aber wer Unabhängigkeit will, muss auch über ihren Preis reden.
+von 2025 rund ein halbes Prozent des Stroms auf der Welt. So viel Aufwand braucht nicht jede
+Gemeinschaft. Auch KI zu Hause ist nicht automatisch sparsamer: Bei großen Modellen kann ein Rechenzentrum [pro Antwort deutlich weniger
+Strom brauchen](https://arxiv.org/abs/2604.18566), weil es viele Anfragen auf einmal erledigt. Wer Unabhängigkeit will, muss also auch über ihren Preis reden.
 
 Ist das nun ein Traum oder Unsinn? Die einzelnen Bausteine gibt es. Ob daraus je ein ganzes Haus wird, weiß ich nicht. Aber
 Linux war 1991 auch nur das Hobby eines Studenten, und heute läuft ein großer Teil des Internets damit. Meine Programme sollen ein kleiner Beitrag
@@ -473,11 +520,14 @@ Auf manches davon bin ich nicht allein gekommen. Die Richtung hatte ich schon l�
 herausdenken. Dann kamen gute Gespräche mit Philipp. Er sieht manches anders als ich, und bei einigem musste ich sofort nicken, weil es
 einfach logisch ist. Danke dafür.
 
-Solche Gespräche sind selten. Ich kenne viele, die mit KI herumspielen und Bilder machen. Aber ich kenne kaum jemanden, der sich
-ernsthaft damit auseinandersetzt, was sie mit uns macht und was wir mit ihr machen könnten. Das ist schade. Vielleicht verstehen auch
-nur wenige, worauf ich hier hinauswill. Umso mehr würde ich mich über die wenigen freuen.
+Solche Gespräche sind selten, und ich hätte gern mehr davon. In meinem Umfeld probieren viele die KI aus. Darüber, was sie mit uns macht und was
+wir mit ihr machen könnten, reden wir viel zu wenig.
 
 Darum ist das hier eine offene Frage. Gibt es so etwas schon? Arbeitest du vielleicht sogar daran? Oder ist es Unsinn, und wenn ja, warum?
+
+**Wer den Gedanken verstanden hat, ist herzlich eingeladen mitzureden.** Man muss dafür nicht programmieren können, ich kann es ja
+selbst nicht. Und zustimmen muss auch keiner. Wer einen Fehler findet, soll ihn mir zeigen, denn davon lerne ich am meisten. Ein Nein ist genauso
+willkommen, wenn ein Grund oder ein besserer Vorschlag dabei ist. Nur ums letzte Wort geht es hier nicht. Das hat bei dieser Frage noch keiner.
 
 <p align="center"><a href="https://github.com/jensklugele/jensklugele/issues/1"><img src="https://img.shields.io/badge/Traum%20oder%20Unsinn%3F-Hier%20mitreden-7c3aed?style=for-the-badge&labelColor=0d0614" alt="Traum oder Unsinn? Hier mitreden"></a></p>
 

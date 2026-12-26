@@ -49,7 +49,7 @@ Darum gibt es hier zwei Bereiche, und die halte ich sauber getrennt:
 
 | Teil 1: Die Werkstatt | Teil 2: Die Gedanken |
 |---|---|
-| Was ich entwickle und benutze | Was ich darüber denke |
+| Was ich mir ausdenke und benutze | Was ich darüber denke |
 | [Meine Programme](#meine-programme) | [Können wir KI vertrauen?](GEDANKEN.md#2-können-wir-ki-vertrauen) |
 | [Wie hier gearbeitet wird](#wie-hier-gearbeitet-wird) | [Meine Vision](GEDANKEN.md#5-meine-vision-digitale-unabhängigkeit) |
 | [Mitmachen](#mitmachen) | [Mitreden](GEDANKEN.md#6-und-was-meinst-du) |
@@ -195,7 +195,8 @@ Verbesserungen als **Pull Request**. Ich bringe die Praxis mit, ihr vielleicht d
 
 ## Teil 2: Die Gedanken
 
-Und hier geht es um das, was mich dabei umtreibt. Ich nutze die KI jeden Tag, aber ich glaube ihr nicht alles.
+Und hier geht es um das, was mich dabei umtreibt. Ich bin kein Programmierer und kann keinen Code
+schreiben. Ich denke nur über Dinge nach, als einer von vielen. Ich nutze die KI jeden Tag, aber ich glaube ihr nicht alles.
 Weil daraus mit der Zeit immer mehr geworden ist, haben die Gedanken jetzt ihre eigene Seite, mit sechs Kapiteln:
 
 1. [Was ist das eigentlich?](GEDANKEN.md#1-was-ist-das-eigentlich) Ein Kreuzworträtsel, das Witze macht.
