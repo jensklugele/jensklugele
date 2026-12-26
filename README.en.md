@@ -167,7 +167,7 @@ This here is what happens after work. My day job is looking after buildings in a
 Ideas come to you alone. They get better when somebody takes a look and is honest.
 
 - **Germaine**, for my website and for all her help and advice. Above all with the invoicing program.
-- **[Ille](https://github.com/illeArts)**, my friend. We spend all day philosophising, talking and arguing about AI.
+- **[Ille](https://github.com/illeArts)**, my best friend. We spend all day philosophising, talking and arguing about AI.
 - **[Flori](https://github.com/flov)**, founder of Hitchlog, a social network for hitchhikers. Thank you for great conversations about AI, code and everything in between. They are a lot of fun, and when it comes to code, his word carries real weight with me.
 - **Philipp**, because it is simply good to philosophise and swap thoughts with him. What he says has depth, and I am grateful for that.
 
