@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/zeitreise-en.jpg"><img src="bilder/zeitreise-en.webp" alt="A journey through time in one banner: a caretaker is called on a black DOS screen. He opens a red valve, and with every turn the picture gets better: letters in 1981, four colours in 1982, sixteen in 1985, 256 in 1990, blocky 3D in 1996. Then a fuse blows. After that Leipzig glows at night and a black hole turns above the golden K. Jens Kutzscher, a caretaker with ideas. So what is in the basement?" width="100%"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/zeitreise-en.jpg"><img src="bilder/zeitreise-en.webp" alt="A lift through time: a green cursor blinks on a black DOS screen. Then the light goes on in the coal cellar, a clock counts from 1900, and a ragged caretaker sweeps with his broom. The lift slowly goes up. Every floor is a different age: boiler room, workshop with the first computer made of green letters, then pixels, then blocky 3D, then the top floor above Leipzig at night. The caretaker looks better on every floor, and the K becomes more and more three-dimensional. At the top, in the AI world of 2026, he is made of light first, then of chrome, and the robot has the broom. In the end a black hole swallows everything, a single point lights up, the picture goes off, and the cursor blinks again. Jens Kutzscher, a caretaker with ideas." width="100%"></picture>
 
 # Jens Kutzscher
 
