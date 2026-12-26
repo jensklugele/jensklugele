@@ -191,7 +191,7 @@ Ideen hat man allein. Besser werden sie, wenn jemand draufschaut und ehrlich ist
 - **Germaine**, für meine Webseite und dafür, dass sie mir mit Rat und Tat zur Seite steht. Gerade beim Rechnungsprogramm.
 - **Ille**, meinen Mitentwickler. Mit ihm philosophiere, rede und streite ich den ganzen Tag über KI.
 - **Flo**
-- **Philipp**
+- **Philipp**, mit dem es einfach schön ist, über die Dinge zu philosophieren und Gedanken auszutauschen. Was er sagt, hat Tiefgang, und dafür bin ich dankbar.
 
 ### Mein Weg: vom DOS-Prompt bis hierher
 
