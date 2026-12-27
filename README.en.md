@@ -21,7 +21,7 @@ I use AI every day and I love it. And that is exactly why I ask it uncomfortable
 
 ---
 
-## Six programs. I didn't write a single line of them.
+## Six programs of my own, and the AI wrote the code
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/film-wer-en.svg"><img src="bilder/film-wer-en.svg" alt="Animated pixel story in four scenes: the caretaker chases flying paper notes. At night he drives his van through the city, talking. An old computer turns out six programs. In the end he stands with a torch at a fork in the road between the stars and a precipice." width="100%"></picture>
 
@@ -57,7 +57,7 @@ C:\HOUSE>explain /with pictures
 
 ### Why would a caretaker do that?
 
-It started with the paperwork in the evening. Then something else came along that matters more to me today: I want to own my tools instead of just renting them. [Independence and freedom](THOUGHTS.md#5-my-vision-digital-independence), on the computer too.
+The trigger was the paperwork in the evening. Then something else came along that matters more to me today: I want to own my tools instead of just renting them. [Independence and freedom](THOUGHTS.md#5-my-vision-digital-independence), on the computer too.
 
 And here comes the catch. The tool that gives me this freedom worries me. It flatters me. It comes from America. And not even its inventors can fully explain what goes on inside it. I use it anyway, every day, and I know exactly how that sounds.
 

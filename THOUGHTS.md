@@ -25,7 +25,7 @@ I am not a programmer and I can't write code. I think about things and leave my 
 2. [Can we trust AI?](#2-can-we-trust-ai) The film from the child's room, and what is under the bed.
 3. [What could become of it?](#3-what-could-become-of-it) Light bulb, dynamite, atomic nucleus. And an emergency stop.
 4. [And me? Guilty as charged.](#4-and-me-guilty-as-charged-a-self-indictment) A self-indictment.
-5. [My vision: digital independence](#5-my-vision-digital-independence) A house book for everyone, time as a currency, and a dream with a catch.
+5. [My vision: digital independence](#5-my-vision-digital-independence) A house book for everyone, a waiter called API, time as a currency, and a dream with a catch.
 6. [So what do you think?](#6-so-what-do-you-think) This is where you join in.
 
 ---
@@ -195,7 +195,7 @@ That is why I have my own programs today. The ideas are mine, the AI writes the 
 
 Honestly, I am not there yet. My programs live on GitHub, and the AI assistant that helps me in the office still comes from America today as well. I use it because I haven't found anything equivalent for myself so far. That is a step along the way, not the goal. In the long run, only an AI that runs on my own computer should work with my customers' data. The journey there continues step by step:
 
-- [x] My own invoicing app, data local or on my own server
+- [x] My own invoicing app, data on my own computer or on servers in Germany
 - [x] Business mailboxes with a German provider
 - [x] My own mail app with local AI
 - [ ] An AI assistant that runs entirely on my own computer

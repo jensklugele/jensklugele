@@ -21,7 +21,7 @@ Ich nutze KI jeden Tag und bin begeistert. Und genau deshalb stelle ich ihr unbe
 
 ---
 
-## Sechs Programme. Keine einzige Zeile davon habe ich geschrieben.
+## Sechs eigene Programme, und den Code hat die KI geschrieben
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/film-wer.svg"><img src="bilder/film-wer.svg" alt="Animierte Pixel-Bildgeschichte in vier Szenen: Der Hausmeister jagt fliegenden Zetteln hinterher. Nachts fährt er mit dem Transporter durch die Stadt und redet. Ein alter Rechner spuckt sechs Programme aus. Am Ende steht er mit der Taschenlampe an einer Weggabelung zwischen Sternen und Abgrund." width="100%"></picture>
 
@@ -49,14 +49,14 @@ Gezeichnet habe ich davon nichts. Ich habe erzählt, was ich sehe, und die KI ha
 an dieser Technik drin:
 
 > **Wer nicht sehen kann,** kann heute ein Bild malen. Er erzählt es und lässt sich beschreiben, was daraus geworden ist.<br>
-> **Wer keine Hände hat,** braucht auch keine dafür. Die Stimme reicht.<br>
+> **Wer keine Hände hat,** kann trotzdem malen und schreiben. Die Stimme reicht.<br>
 > **Wer nie schreiben gelernt hat,** kann einen Brief schreiben. Er spricht ihn einfach.<br>
 > **Wer nicht lesen kann,** lässt sich den Brief vom Amt vorlesen und in einfachen Worten erklären. Die KI spricht die Schrift.<br>
 > **Und ein Hausmeister, der nicht programmieren kann,** hat auf einmal sechs Programme.
 
 Die Idee war bei allen längst da. Es fehlte nur der Weg nach draußen.
 
-Bei allem, was mich an der KI stört, und davon steht hier genug: Das ist ihr größter Vorteil, und der ist mir wichtig. Sie kann
+An der KI stört mich einiges, das steht hier auch. Aber das ist für mich ihr größter Vorteil: Sie kann
 Menschen mitnehmen, die sonst draußen stehen. Dafür muss sie aber auch für alle da sein und nicht nur für die, die sie sich
 leisten können.
 
@@ -68,7 +68,7 @@ C:\HAUS>erklaere /mit bildern
 
 ### Warum macht ein Hausmeister so etwas?
 
-Angefangen hat es mit dem Papierkram am Abend. Dann kam etwas dazu, das mir heute wichtiger ist: Ich möchte
+Der Anlass war der Papierkram am Abend. Dann kam etwas dazu, das mir heute wichtiger ist: Ich möchte
 meine Werkzeuge besitzen und nicht nur mieten. [Unabhängigkeit und Freiheit](GEDANKEN.md#5-meine-vision-digitale-unabhängigkeit), auch am Rechner.
 
 Und jetzt kommt der Haken. Das Werkzeug, das mir diese Freiheit gibt, macht mir Sorgen. Es schmeichelt mir.
@@ -107,8 +107,8 @@ Hier geht es um das, was läuft: die Programme, wie sie entstehen und womit.
 mit einem Klick versenden. E-Rechnung, GoBD, DATEV, läuft auch ohne Internet.
 Im eigenen Betrieb täglich im Einsatz, **über 70 echte Rechnungen** damit geschrieben.
 
-<img src="bilder/kontor-musik.jpg" alt="Kontor mit eingebautem Medienfenster: entspannte Musik von YouTube beim Rechnungen schreiben">
-<sub>Entspannte Musik von YouTube schauen und hören, direkt beim Rechnung schreiben.</sub>
+<img src="bilder/kontor-musik.jpg" alt="Kontor mit eingebautem Medienfenster: entspannte Musik von YouTube beim Schreiben von Rechnungen">
+<sub>Entspannte Musik von YouTube schauen und hören, direkt beim Schreiben der Rechnung.</sub>
 
 `Im Einsatz` · `Open Source` · `Windows · macOS · Linux`
 
@@ -119,7 +119,7 @@ Im eigenen Betrieb täglich im Einsatz, **über 70 echte Rechnungen** damit gesc
 
 #### [Postkontor](https://github.com/jensklugele/postkontor)
 **Mailprogramm im Kontor-Stil, Version 1.0: der erste große Meilenstein.** Täglich im eigenen Betrieb: IONOS und Gmail,
-Schreiben mit Formatierung und Anhängen, Labels und Adressbuch, Geschäftlich und Privat streng getrennt.
+Schreiben mit Formatierung und Anhängen, Labels und Adressbuch, Geschäftliches und Privates streng getrennt.
 Mistral NeMo arbeitet lokal auf dem eigenen Rechner: liest mit, schreibt Vorschläge, räumt im Hintergrund auf und
 gibt Aufträge mit allen Kundendaten direkt an Kontor weiter. Oben im Banner dreht eine kleine Googol-Maschine.
 
@@ -180,7 +180,7 @@ Auch das Übergabekontor hat ein neues Protokollblatt bekommen. Ein [Muster als 
 2. **Im Gespräch entwickelt.** Idee beschreiben, Ergebnis ansehen, nachschärfen. Schritt für Schritt.
 3. **Am echten Alltag geprüft.** Jede Neuerung muss sich an echten Rechnungen, Mails und Übergaben bewähren.
 4. **Die Daten bleiben beim Nutzer.** Lokal oder auf dem eigenen Server, keine Abo-Falle.
-5. **Offen für alle.** Der Code ist frei (Apache-2.0). Wer ihn nutzt und verbessert, ist willkommen.
+5. **Offen für alle.** Was hier veröffentlicht ist, ist frei (Apache-2.0). Wer es nutzt und verbessert, ist willkommen.
 
 ### Entwickelt mit
 
@@ -216,12 +216,12 @@ aussieht, steht auf meiner Webseite. Die hat Germaine gemacht.
 
 ### Danke
 
-Ideen hat man allein. Besser werden sie, wenn jemand draufschaut und ehrlich ist.
+Ideen hat man allein. Besser werden sie, wenn jemand draufschaut und ehrlich ist. Darum ein Dankeschön an:
 
-- **Germaine**, für meine Webseite und dafür, dass sie mir mit Rat und Tat zur Seite steht. Gerade beim Rechnungsprogramm.
+- **Germaine**. Sie hat meine Webseite gemacht und steht mir mit Rat und Tat zur Seite, gerade beim Rechnungsprogramm.
 - **[Ille](https://github.com/illeArts)**, meinen besten Freund. Mit ihm philosophiere, rede und streite ich den ganzen Tag über KI.
-- **[Flori](https://github.com/flov)**, Gründer von Hitchlog, einem Netzwerk für Leute, die per Anhalter reisen. Danke für super Gespräche über KI, Code und alles Mögliche. Das macht richtig Spaß, und wenn es um Code geht, ist er für mich eine Instanz.
-- **Philipp**, mit dem es einfach schön ist, über die Dinge zu philosophieren und Gedanken auszutauschen. Was er sagt, hat Tiefgang, und dafür bin ich dankbar.
+- **[Flori](https://github.com/flov)**, den Gründer von Hitchlog, einem Netzwerk für Leute, die per Anhalter reisen. Wir führen super Gespräche über KI, Code und alles Mögliche. Das macht richtig Spaß, und wenn es um Code geht, ist er für mich eine Instanz.
+- **Philipp**. Mit ihm ist es einfach schön, über die Dinge zu philosophieren und Gedanken auszutauschen. Was er sagt, hat Tiefgang, und dafür bin ich dankbar.
 
 ### Mein Weg: vom DOS-Prompt bis hierher
 
@@ -253,7 +253,7 @@ Verbesserungen als **Pull Request**. Ich bringe die Praxis mit, ihr vielleicht d
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/banner-ki.svg"><img src="bilder/banner-ki.svg" alt="Jens Kutzscher. Hausmeister mit Ideen. Den Code schreibt die KI. Die Zweifel habe ich selbst. JK Soft, Programme, Visionen und kritische Fragen, Leipzig. Daneben grinst eine kleine KI, zwinkert und schmeichelt: Was für eine kluge Frage! Du hast immer recht! Vertrau mir!" width="100%"></picture>
 
-Und hier geht es um das, was mich dabei umtreibt. Ich bin kein Programmierer und kann keinen Code
+Hier geht es um das, was mich dabei umtreibt. Ich bin kein Programmierer und kann keinen Code
 schreiben. Ich denke nur über Dinge nach, als einer von vielen. Ich nutze die KI jeden Tag, aber ich glaube ihr nicht alles.
 Weil daraus mit der Zeit immer mehr geworden ist, haben die Gedanken jetzt ihre eigene Seite, mit sechs Kapiteln:
 

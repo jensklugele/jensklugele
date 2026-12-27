@@ -25,7 +25,7 @@ Ich bin kein Programmierer und kann keinen Code schreiben. Ich denke über Dinge
 2. [Können wir KI vertrauen?](#2-können-wir-ki-vertrauen) Der Film vom Kinderzimmer, und was unterm Bett liegt.
 3. [Was kann daraus werden?](#3-was-kann-daraus-werden) Glühbirne, Dynamit, Atomkern. Und ein Not-Aus.
 4. [Und ich? Auch ertappt.](#4-und-ich-auch-ertappt-eine-selbstanzeige) Eine Selbstanzeige.
-5. [Meine Vision: digitale Unabhängigkeit](#5-meine-vision-digitale-unabhängigkeit) Ein Hausbuch für alle, Zeit als Währung und ein Traum mit Haken.
+5. [Meine Vision: digitale Unabhängigkeit](#5-meine-vision-digitale-unabhängigkeit) Ein Hausbuch für alle, ein Kellner namens API, Zeit als Währung und ein Traum mit Haken.
 6. [Und was meinst du?](#6-und-was-meinst-du) Hier wird mitgeredet.
 
 ---
@@ -61,7 +61,7 @@ Man sagt einer KI etwas, man zeigt ihr Beispiele, und am Ende lobt man sie für 
 So stelle ich mir das Training vor. Aber was hat man ihr damit beigebracht? Aufräumen? Oder
 nur, dass es aufgeräumt aussehen muss?
 
-Darum geht es mir hier um Vertrauen. Die Eltern vertrauen dem, was sie sehen, und das Kind lächelt
+Genau da beginnt für mich das Thema Vertrauen. Die Eltern vertrauen dem, was sie sehen, und das Kind lächelt
 sie dabei an. Es hat geschwindelt. Ob eine KI so etwas mit Absicht macht, weiß ich nicht. Vielleicht
 hat sie einfach nur gelernt, wofür es Lob gibt. Für mein Vertrauen macht das aber keinen großen
 Unterschied, denn die Sachen liegen so oder so unterm Bett.
@@ -195,7 +195,7 @@ ist das nicht: In Versuchen haben einzelne KI-Modelle ihren eigenen Abschaltbefe
 ihre Aufgabe fertig zu machen. Warum genau, darüber streiten die Fachleute. Mir reicht schon, dass
 sie streiten müssen.
 
-In jedem Heizungskeller hängt ein Notschalter. Den hat dort niemand angebracht, weil er Heizungen hasst.
+In jedem Heizungskeller hängt ein Notschalter. Der hängt dort nicht, weil jemand Heizungen hasst.
 `[ NOT-AUS ]`
 
 ### Ein Gruß an die Sonnenseite
@@ -312,7 +312,7 @@ heute noch aus Amerika. Ich nutze ihn, weil ich für mich bisher nichts Gleichwe
 das Ziel. Auf Dauer soll nur noch eine KI mit den Daten meiner Kunden arbeiten, die bei mir auf dem eigenen Rechner läuft.
 Der Weg dorthin geht Schritt für Schritt weiter:
 
-- [x] Eigenes Rechnungsprogramm, Daten lokal oder auf eigenem Server
+- [x] Eigenes Rechnungsprogramm, Daten auf dem eigenen Rechner oder auf Servern in Deutschland
 - [x] Geschäftspostfächer bei einem deutschen Anbieter
 - [x] Eigenes Mailprogramm mit lokaler KI
 - [ ] Ein KI-Assistent, der ganz auf dem eigenen Rechner läuft
@@ -408,8 +408,8 @@ Entscheidend ist, wem die Küche gehört. Und da trennen sich für mich zwei Lin
 | **Der Schlüssel** | kann gesperrt werden | hängt an meinem Schlüsselbund |
 
 Damit mich keiner falsch versteht: Essen, ohne zu bezahlen, geht nicht. Der Koch will auch leben, und wer gute Arbeit macht, darf Geld
-dafür nehmen. Mich stört nicht die Rechnung. Mich stört, wenn es nur noch ein Restaurant in der Stadt gibt. Dann kann der König
-verlangen, was er will, und wer nicht zahlt, bleibt hungrig. Das ist dann nicht nur eine Frage des Geldes, sondern der Freiheit.
+dafür nehmen. Mich stört nicht die Rechnung. Mich stört, wenn es nur noch ein Restaurant in der Stadt gibt. Dann benimmt sich der Wirt wie ein König, verlangt,
+was er will, und wer nicht zahlt, bleibt hungrig. Das ist dann nicht nur eine Frage des Geldes, sondern der Freiheit.
 
 Der Vergleich hinkt an ein paar Stellen, und die nenne ich lieber selbst:
 
@@ -556,8 +556,8 @@ dazu sein, dass wieder mehr Leute selbst ins Buch schauen.
 
 ## 6. Und was meinst du?
 
-Auf manches davon bin ich nicht allein gekommen. Die Richtung hatte ich schon länger im Kopf, aber ich steckte fest und konnte mich nicht
-herausdenken. Dann kamen gute Gespräche mit Philipp. Er sieht manches anders als ich, und bei einigem musste ich sofort nicken, weil es
+Auf manches davon bin ich nicht selbst gekommen. Die Richtung hatte ich schon länger im Kopf, aber ich steckte fest und kam allein nicht
+weiter. Dann kamen gute Gespräche mit Philipp. Er sieht manches anders als ich, und bei einigem musste ich sofort nicken, weil es
 einfach logisch ist. Danke dafür.
 
 Solche Gespräche sind selten, und ich hätte gern mehr davon. In meinem Umfeld probieren viele die KI aus. Darüber, was sie mit uns macht und was
