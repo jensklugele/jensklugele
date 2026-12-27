@@ -17,7 +17,7 @@ I use AI every day and I love it. And that is exactly why I ask it uncomfortable
 
 <p align="center"><a href="README.md">Deutsch</a> · <b>English</b></p>
 
-<p align="center"><b>Home</b> · <a href="THOUGHTS.md">Thoughts</a> · <a href="https://github.com/jensklugele/kontor-frei/blob/main/README.en.md">Kontor</a> · <a href="https://github.com/jensklugele/postkontor/blob/main/README.en.md">Postkontor</a> · <a href="https://github.com/jensklugele/uebergabe-app/blob/main/README.en.md">Übergabekontor</a> · <a href="https://github.com/jensklugele/hausmeister-hero/blob/main/README.en.md">Hausmeister Hero</a></p>
+<p align="center"><b>Home</b> · <a href="THOUGHTS.md">Thoughts</a> · <a href="MISTAKES.md">The AI's mistakes</a> · <a href="https://github.com/jensklugele/kontor-frei/blob/main/README.en.md">Kontor</a> · <a href="https://github.com/jensklugele/postkontor/blob/main/README.en.md">Postkontor</a> · <a href="https://github.com/jensklugele/uebergabe-app/blob/main/README.en.md">Übergabekontor</a> · <a href="https://github.com/jensklugele/hausmeister-hero/blob/main/README.en.md">Hausmeister Hero</a></p>
 
 ---
 
@@ -157,6 +157,15 @@ The Übergabekontor has a new report layout as well. Have a look at a [sample PD
 3. **Tested in real life.** Every new feature has to prove itself with real invoices, mails and handovers.
 4. **The data stays with the user.** Local or on your own server, no subscription trap.
 5. **Open to all.** The code is free (Apache-2.0). Anyone who uses and improves it is welcome.
+
+### Checked and approved. And then it wasn't.
+
+<a href="MISTAKES.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/film-brief-en.svg"><img src="bilder/film-brief-en.svg" alt="Animated pixel story in three scenes: In the evening a purple robot labelled AI reads a letter next to a pile of intentions and says: Looks fine! In the morning the same robot reads the same letter at an empty desk, two spots get a red frame, and it says: There! And there! At the end both stand side by side, each labelled: Same AI. Between them Jens, with his purple cap, scratches his head and asks: Paradox?" width="100%"></picture></a>
+
+The AI checks its own code and says: everything is great. Then my friend Ille lets the same AI go over it again, with a review assignment it had written itself. Result: 25 bugs.
+How can that be? I find it paradoxical, so I asked it to explain, without glossing anything over.
+
+**[Claude on its own mistakes →](MISTAKES.md)**
 
 ### Developed with
 

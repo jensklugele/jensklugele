@@ -15,7 +15,7 @@ I am not a programmer and I can't write code. I think about things and leave my 
 
 <p align="center"><a href="GEDANKEN.md">Deutsch</a> · <b>English</b></p>
 
-<p align="center"><a href="README.en.md">← Back to the home page and the programs</a></p>
+<p align="center"><a href="README.en.md">← Back to the home page and the programs</a> · <a href="MISTAKES.md">The AI's mistakes</a></p>
 
 ---
 

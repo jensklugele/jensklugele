@@ -17,7 +17,7 @@ Ich nutze KI jeden Tag und bin begeistert. Und genau deshalb stelle ich ihr unbe
 
 <p align="center"><b>Deutsch</b> · <a href="README.en.md">English</a></p>
 
-<p align="center"><b>Startseite</b> · <a href="GEDANKEN.md">Gedanken</a> · <a href="https://github.com/jensklugele/kontor-frei">Kontor</a> · <a href="https://github.com/jensklugele/postkontor">Postkontor</a> · <a href="https://github.com/jensklugele/uebergabe-app">Übergabekontor</a> · <a href="https://github.com/jensklugele/hausmeister-hero">Hausmeister Hero</a></p>
+<p align="center"><b>Startseite</b> · <a href="GEDANKEN.md">Gedanken</a> · <a href="FEHLER.md">Fehler der KI</a> · <a href="https://github.com/jensklugele/kontor-frei">Kontor</a> · <a href="https://github.com/jensklugele/postkontor">Postkontor</a> · <a href="https://github.com/jensklugele/uebergabe-app">Übergabekontor</a> · <a href="https://github.com/jensklugele/hausmeister-hero">Hausmeister Hero</a></p>
 
 ---
 
@@ -181,6 +181,15 @@ Auch das Übergabekontor hat ein neues Protokollblatt bekommen. Ein [Muster als 
 3. **Am echten Alltag geprüft.** Jede Neuerung muss sich an echten Rechnungen, Mails und Übergaben bewähren.
 4. **Die Daten bleiben beim Nutzer.** Lokal oder auf dem eigenen Server, keine Abo-Falle.
 5. **Offen für alle.** Was hier veröffentlicht ist, ist frei (Apache-2.0). Wer es nutzt und verbessert, ist willkommen.
+
+### Geprüft, für gut befunden. Und dann doch nicht.
+
+<a href="FEHLER.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/film-brief.svg"><img src="bilder/film-brief.svg" alt="Animierte Pixel-Bildgeschichte in drei Szenen: Abends liest ein lila Roboter mit der Aufschrift KI neben einem Stapel Absichten einen Brief und sagt: Passt! Am Morgen liest derselbe Roboter am leeren Tisch denselben Brief, zwei Stellen werden rot umrandet, und er sagt: Da! Und da! Am Ende stehen beide nebeneinander, unter beiden steht: Gleiche KI. Dazwischen kratzt sich Jens mit lila Basecap am Kopf und fragt: Paradox?" width="100%"></picture></a>
+
+Die KI prüft ihren eigenen Code und sagt: Alles super. Dann lässt mein Freund Ille dieselbe KI noch einmal drübergehen, mit einem Prüfauftrag, den sie selbst geschrieben hat. Ergebnis: 25 Fehler.
+Wie kann das sein? Ich finde das paradox und habe sie gebeten, es selbst zu erklären, ohne etwas zu beschönigen.
+
+**[Claude über die eigenen Fehler →](FEHLER.md)**
 
 ### Entwickelt mit
 

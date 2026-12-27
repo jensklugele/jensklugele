@@ -15,7 +15,7 @@ Ich bin kein Programmierer und kann keinen Code schreiben. Ich denke über Dinge
 
 <p align="center"><b>Deutsch</b> · <a href="THOUGHTS.md">English</a></p>
 
-<p align="center"><a href="README.md">← Zurück zur Startseite und zu den Programmen</a></p>
+<p align="center"><a href="README.md">← Zurück zur Startseite und zu den Programmen</a> · <a href="FEHLER.md">Fehler der KI</a></p>
 
 ---
 
