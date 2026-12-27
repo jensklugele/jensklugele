@@ -197,6 +197,14 @@ Wie kann das sein? Ich finde das paradox und habe sie gebeten, es selbst zu erkl
 
 **[Kontor vor Gericht, mit dem Prüfauftrag zum Mitnehmen →](GERICHT.md)**
 
+### Unser Serveraufbau, heute und als Vision
+
+Heute liegen die Daten auf Servern in Deutschland und als Kopie auf dem eigenen Rechner. Irgendwann sollen sie ganz zu Hause wohnen, auf einem Heimserver in Leipzig.
+
+<a href="SERVERAUFBAU.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/serveraufbau.svg"><img src="bilder/serveraufbau.svg" alt="Haus in Leipzig mit eigenem Server, verschlüsseltem Zugang und zweiter Sicherung, am Himmel ein fliegender Teppich und zwei Quallen" width="70%"></picture></a>
+
+**[Der Plan, und was dagegen spricht →](SERVERAUFBAU.md)**
+
 ### Entwickelt mit
 
 Nichts davon wäre ohne die Menschen und Firmen möglich, die diese Werkzeuge entwickeln und teilen.

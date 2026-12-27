@@ -173,6 +173,14 @@ How can that be? I find it paradoxical, so I asked it to explain, without glossi
 
 **[Kontor on trial, with the assignment to take away →](TRIBUNAL.md)**
 
+### Our server setup, today and as a vision
+
+Today the data is kept on servers in Germany, with a copy on our own computer. One day it should live entirely at home, on a home server in Leipzig.
+
+<a href="SERVER-SETUP.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/serveraufbau-en.svg"><img src="bilder/serveraufbau-en.svg" alt="House in Leipzig with its own server, encrypted access and a second backup, a flying carpet and two jellyfish in the sky" width="70%"></picture></a>
+
+**[The plan, and what speaks against it →](SERVER-SETUP.md)**
+
 ### Developed with
 
 None of this would be possible without the people and companies who develop and share these tools.
