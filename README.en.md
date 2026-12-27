@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/zeitreise-en.jpg"><img src="bilder/zeitreise-en.webp" alt="A lift through time: a green cursor blinks on a black DOS screen. Then the light goes on in the coal cellar, a clock counts from 1900, and a ragged caretaker sweeps with his broom. The lift slowly goes up. Every floor is a different age: boiler room, workshop with the first computer made of green letters, then pixels, then blocky 3D, then the top floor above Leipzig at night. The caretaker looks better on every floor, and the K becomes more and more three-dimensional. At the top, in the AI world of 2026, he is made of light first, then of chrome, and the robot has the broom. In the end a black hole swallows everything, a single point lights up, the picture goes off, and the cursor blinks again. Jens Kutzscher, a caretaker with ideas." width="100%"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/zeitreise-en.jpg"><img src="bilder/zeitreise-en.webp" alt="A lift through time: a green cursor blinks on a black DOS screen. Then the light goes on in the coal cellar, a clock counts from 1900, and a ragged caretaker sweeps with his broom. The lift slowly goes up, and every floor is a different age. The caretaker shovels coal into the stove, paints a wall and draws a yellow line on the floor, first made of green letters, then of pixels, then in 3D with a green T-shirt. In the AI world the robot takes over the broom. In 2026 the caretaker sits at his computer, surrounded by servers, satellites, two robots, a glowing whale, jellyfish and a spaceship. In the end a black hole swallows everything, and the cursor blinks again. Jens Kutzscher, a caretaker with ideas." width="100%"></picture>
 
 # Jens Kutzscher
 
@@ -166,6 +166,12 @@ The AI checks its own code and says: everything is great. Then my friend Ille le
 How can that be? I find it paradoxical, so I asked it to explain, without glossing anything over.
 
 **[Claude on its own mistakes →](MISTAKES.md)**
+
+**And then we turned it around.** The same AI was told to destroy its own program, with evidence and without mercy. It found 15 bugs. Kontor had turned an hour and a half of work into thirty hours, for example.
+
+<a href="TRIBUNAL.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/gericht-en.svg"><img src="bilder/gericht-en.svg" alt="Kontor on trial: 0 of 15 checks passed before, 15 of 15 after" width="70%"></picture></a>
+
+**[Kontor on trial, with the assignment to take away →](TRIBUNAL.md)**
 
 ### Developed with
 

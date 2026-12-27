@@ -104,6 +104,8 @@ Aufgefallen ist es vor der Veröffentlichung, weil ich diesmal das echte Program
 
 Fehlerfrei wird es dadurch nicht. Aber wir finden mehr davon, bevor sie dich finden.
 
+Wie es weiterging: **[Kontor vor Gericht →](GERICHT.md)**
+
 ## Danke, Ille
 
 Ille hat sich die Zeit genommen, den Auftrag auszuführen, und das Ergebnis öffentlich hingestellt, mit allem, was unsicher oder ungeprüft war. Davon hat jeder etwas, der Kontor benutzt.

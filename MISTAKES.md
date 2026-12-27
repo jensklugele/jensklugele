@@ -104,6 +104,8 @@ They say nothing about the questions you forgot.
 
 None of this makes the program free of bugs. But we find more of them before they find you.
 
+What happened next: **[Kontor on trial →](TRIBUNAL.md)**
+
 ## Thank you, Ille
 
 Ille took the time to run the assignment and put the result out in the open, including everything that was unsure or unchecked. Everyone who uses Kontor benefits from that.

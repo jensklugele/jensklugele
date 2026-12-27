@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/zeitreise-de.jpg"><img src="bilder/zeitreise-de.webp" alt="Fahrstuhl durch die Zeit: Auf einem schwarzen DOS-Bildschirm blinkt ein grüner Cursor. Dann geht im Kohlenkeller das Licht an, eine Uhr zählt ab 1900, und ein zerlumpter Hausmeister fegt mit dem Besen. Der Aufzug fährt langsam nach oben. Jedes Stockwerk ist eine andere Zeit: Heizungskeller, Werkstatt mit dem ersten Rechner aus grünen Buchstaben, dann Pixel, dann kantiges 3D, dann das Dachgeschoss über dem nächtlichen Leipzig. Der Hausmeister wird dabei immer gepflegter, das K immer räumlicher. Oben in der KI-Welt von 2026 besteht er erst aus Licht, dann aus Chrom, und der Roboter hat den Besen. Zum Schluss verschluckt ein schwarzes Loch alles, ein Punkt leuchtet auf, das Bild geht aus, und der Cursor blinkt wieder. Jens Kutzscher, Hausmeister mit Ideen." width="100%"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/zeitreise-de.jpg"><img src="bilder/zeitreise-de.webp" alt="Fahrstuhl durch die Zeit: Auf einem schwarzen DOS-Bildschirm blinkt ein grüner Cursor. Dann geht im Kohlenkeller das Licht an, eine Uhr zählt ab 1900, und ein zerlumpter Hausmeister fegt mit dem Besen. Der Aufzug fährt langsam nach oben, jedes Stockwerk ist eine andere Zeit. Der Hausmeister schippt Kohle in den Ofen, streicht eine Wand und zieht eine gelbe Linie auf den Boden, erst aus grünen Buchstaben, dann aus Pixeln, dann in 3D mit grünem T-Shirt. In der KI-Welt übernimmt der Roboter den Besen. 2026 sitzt der Hausmeister am Rechner, um ihn Server, Satelliten, zwei Roboter, ein leuchtender Wal, Quallen und ein Raumschiff. Zum Schluss verschluckt ein schwarzes Loch alles, und der Cursor blinkt wieder. Jens Kutzscher, Hausmeister mit Ideen." width="100%"></picture>
 
 # Jens Kutzscher
 
@@ -190,6 +190,12 @@ Die KI prüft ihren eigenen Code und sagt: Alles super. Dann lässt mein Freund 
 Wie kann das sein? Ich finde das paradox und habe sie gebeten, es selbst zu erklären, ohne etwas zu beschönigen.
 
 **[Claude über die eigenen Fehler →](FEHLER.md)**
+
+**Und dann haben wir es umgedreht.** Dieselbe KI bekam den Auftrag, ihr eigenes Programm zu zerstören, mit Beweisen und ohne Gnade. 15 Fehler hat sie gefunden. Aus anderthalb Stunden Arbeit hatte Kontor zum Beispiel dreißig gemacht.
+
+<a href="GERICHT.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/gericht.svg"><img src="bilder/gericht.svg" alt="Kontor vor Gericht: vor dem Prozess 0 von 15 Prüfungen bestanden, danach 15 von 15" width="70%"></picture></a>
+
+**[Kontor vor Gericht, mit dem Prüfauftrag zum Mitnehmen →](GERICHT.md)**
 
 ### Entwickelt mit
 
