@@ -163,8 +163,8 @@ C:\PAPER> SORT *.*
 Please insert paper into drive BROTHER . . .
 ```
 
-**As of late December 2026:** the very beginning. The scanner already answers without the manufacturer's software, and the first
-sorting rules pass their tests with made-up letters. There is no finished program yet.
+**As of late December 2026:** version 0.2 can be installed, on macOS and Windows. It scans, reads, splits stacks, files
+and finds again. So far it has been tested with made-up letters and a simulated scanner. Next up: the real binders.
 We also learned something: our scanner only reads front sides. So the stack is turned over once, and the program puts the
 pages back in the right order.
 

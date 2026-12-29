@@ -194,8 +194,8 @@ C:\PAPIER> SORTIERE *.*
 Bitte Papier in Laufwerk BROTHER einlegen . . .
 ```
 
-**Stand Ende Dezember 2026:** Ganz am Anfang. Der Scanner antwortet schon ohne die Software des Herstellers, und die ersten
-Regeln fürs Sortieren bestehen ihre Tests mit erfundenen Briefen. Ein fertiges Programm gibt es noch nicht.
+**Stand Ende Dezember 2026:** Fassung 0.2 lässt sich installieren, für Mac und Windows. Sie scannt, liest, trennt Stapel, legt ab
+und findet wieder. Geprüft ist sie mit erfundenen Briefen und einem nachgebauten Scanner. Jetzt muss sie an die echten Ordner.
 Gelernt haben wir auch etwas: Unser Scanner liest nur Vorderseiten. Also wird der Stapel einmal umgedreht, und das Programm
 setzt die Seiten wieder richtig zusammen.
 
