@@ -150,6 +150,24 @@ Two siblings only work in my own business: **Winterkontor** keeps the log for gr
 
 The Übergabekontor has a new report layout as well. Have a look at a [sample PDF](https://github.com/jensklugele/uebergabe-app/blob/main/muster/Musterprotokoll-Wohnungsabnahme.pdf) (in German, all data made up).
 
+### New on the workbench: Papierkontor
+
+There are binders at home. Many binders. My goal is to make the paper disappear and still find everything:
+stack into the scanner, one button, done. Papierkontor is meant to read every letter, recognise sender, date and numbers,
+and put it into a perfectly normal folder. On your own computer, not in some cloud.
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/papierkontor.png"><img src="bilder/papierkontor.gif" alt="A sheet of paper glides through an edge of light, dissolves into points of light and lands in a folder (German label: insurance)" width="100%"></picture>
+
+```text
+C:\PAPER> SORT *.*
+Please insert paper into drive BROTHER . . .
+```
+
+**As of late December 2026:** the very beginning. The scanner already answers without the manufacturer's software, and the first
+sorting rules pass their tests with made-up letters. There is no finished program yet.
+We also learned something: our scanner only reads front sides. So the stack is turned over once, and the program puts the
+pages back in the right order.
+
 ### How we work here
 
 1. **First the problem, then the program.** What does not help the business does not get in.

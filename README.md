@@ -174,6 +174,31 @@ Zwei Geschwister arbeiten nur im eigenen Betrieb mit: Das **Winterkontor** führ
 
 Auch das Übergabekontor hat ein neues Protokollblatt bekommen. Ein [Muster als PDF](https://github.com/jensklugele/uebergabe-app/blob/main/muster/Musterprotokoll-Wohnungsabnahme.pdf) liegt bereit, alle Angaben darin sind erfunden.
 
+### Neu auf der Werkbank: Papierkontor
+
+Zu Hause stehen Ordner. Viele Ordner. Mein Ziel ist, dass das Papier verschwindet und ich trotzdem alles finde:
+Stapel in den Scanner, ein Knopf, fertig. Das Papierkontor soll jeden Brief lesen, Absender, Datum und Nummern erkennen
+und ihn in einen ganz normalen Ordner legen. Auf dem eigenen Rechner, nicht in irgendeiner Wolke.
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/papierkontor.png"><img src="bilder/papierkontor.gif" alt="Ein Blatt Papier gleitet durch eine Lichtkante, zerfällt in Lichtpunkte und landet im Ordner Versicherung" width="100%"></picture>
+
+```text
+C:\PAPIER> DIR
+ Volume in Laufwerk C heisst CHAOS
+ Verzeichnis von C:\PAPIER
+
+STAPEL   KG    viel
+ORDNER   <DIR> voll
+
+C:\PAPIER> SORTIERE *.*
+Bitte Papier in Laufwerk BROTHER einlegen . . .
+```
+
+**Stand Ende Dezember 2026:** Ganz am Anfang. Der Scanner antwortet schon ohne die Software des Herstellers, und die ersten
+Regeln fürs Sortieren bestehen ihre Tests mit erfundenen Briefen. Ein fertiges Programm gibt es noch nicht.
+Gelernt haben wir auch etwas: Unser Scanner liest nur Vorderseiten. Also wird der Stapel einmal umgedreht, und das Programm
+setzt die Seiten wieder richtig zusammen.
+
 ### Wie hier gearbeitet wird
 
 1. **Erst das Problem, dann das Programm.** Was im Betrieb nicht hilft, kommt nicht rein.
