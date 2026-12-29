@@ -115,15 +115,15 @@ Im eigenen Betrieb täglich im Einsatz, **über 70 echte Rechnungen** damit gesc
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/jensklugele/postkontor"><img src="bilder/postkontor-aktuell.png" alt="Postkontor 1.0: drei Postfächer in Kontofarben, geöffnete Mail, Googol-Maschine im Banner"></a>
+<a href="https://github.com/jensklugele/postkontor"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/postkontor-postflug.jpg"><img src="bilder/postkontor-postflug.webp" alt="Postkontor beim Senden: Ein Papierkranich wird zur Rakete und verschwindet in einem schwarzen Loch"></picture></a>
 
 #### [Postkontor](https://github.com/jensklugele/postkontor)
-**Mailprogramm im Kontor-Stil, Version 1.0: der erste große Meilenstein.** Täglich im eigenen Betrieb: IONOS und Gmail,
-Schreiben mit Formatierung und Anhängen, Labels und Adressbuch, Geschäftliches und Privates streng getrennt.
-Mistral NeMo arbeitet lokal auf dem eigenen Rechner: liest mit, schreibt Vorschläge, räumt im Hintergrund auf und
-gibt Aufträge mit allen Kundendaten direkt an Kontor weiter. Oben im Banner dreht eine kleine Googol-Maschine.
+**Das Mailprogramm, in dem Schreiben Spaß macht.** Beim Senden steigt ein Papierkranich auf, wird zur Rakete
+und verschwindet in einem schwarzen Loch, aber erst, wenn die Mail wirklich raus ist. Dahinter steckt ein richtiges Mailprogramm:
+IONOS und Gmail in einer Ansicht, Entwürfe, Anhänge, Suche im ganzen Text, Geschäftliches und Privates streng getrennt, vier Farbwelten in Glas und Gold.
+Mistral arbeitet lokal auf dem eigenen Rechner, schreibt Vorschläge und gibt Aufträge direkt an Kontor weiter.
 
-`Version 1.0` · `Setup folgt` · `Mit Kontor verbunden` · `Mistral lokal` · `Datenschutz zuerst`
+`Version 1.9` · `Im Einsatz` · `Open Source` · `Mit Kontor verbunden` · `Mistral lokal` · `Datenschutz zuerst`
 
 [Was Postkontor im Alltag macht →](https://github.com/jensklugele/postkontor#was-postkontor-im-alltag-macht)
 

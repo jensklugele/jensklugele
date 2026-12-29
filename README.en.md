@@ -99,12 +99,12 @@ This part is about what is up and running: the programs, how they come about and
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/jensklugele/postkontor/blob/main/README.en.md"><img src="bilder/postkontor-aktuell.png" alt="Postkontor 1.0: three mailboxes in their colours, an open mail, the googol machine in the banner"></a>
+<a href="https://github.com/jensklugele/postkontor/blob/main/README.en.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/postkontor-postflug.jpg"><img src="bilder/postkontor-postflug.webp" alt="Postkontor sending a mail: a paper crane becomes a rocket and vanishes into a black hole"></picture></a>
 
 #### [Postkontor](https://github.com/jensklugele/postkontor/blob/main/README.en.md)
-**A mail app in Kontor style, version 1.0: the first big milestone.** In daily use in my own business: IONOS and Gmail, writing with formatting and attachments, labels and address book, business and private strictly separated. Mistral NeMo works locally on my own computer: it reads along, suggests replies, tidies up in the background and passes jobs with all customer details straight to Kontor. A little googol machine turns in the banner.
+**The mail app that makes writing fun.** When you press send, a paper crane rises, becomes a rocket and vanishes into a black hole, but only once the mail has really gone out. Behind it is a proper mail program: IONOS and Gmail in one view, drafts, attachments, full-text search, business and private strictly separated, four colour worlds in glass and gold. Mistral works locally on my own computer, suggests replies and passes jobs straight to Kontor.
 
-`Version 1.0` · `Installer to follow` · `Connected to Kontor` · `Mistral local` · `Privacy first`
+`Version 1.9` · `In daily use` · `Open source` · `Connected to Kontor` · `Mistral local` · `Privacy first`
 
 [What Postkontor does all day →](https://github.com/jensklugele/postkontor/blob/main/README.en.md#what-postkontor-does-all-day)
 
