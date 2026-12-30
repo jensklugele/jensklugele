@@ -156,17 +156,20 @@ There are binders at home. Many binders. My goal is to make the paper disappear 
 stack into the scanner, one button, done. Papierkontor is meant to read every letter, recognise sender, date and numbers,
 and put it into a perfectly normal folder. On your own computer, not in some cloud.
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/papierkontor.png"><img src="bilder/papierkontor.gif" alt="A sheet of paper glides through an edge of light, dissolves into points of light and lands in a folder (German label: insurance)" width="100%"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/papierkontor-start-en.jpg"><img src="bilder/papierkontor-film-en.webp" alt="A tour of Papierkontor: one click on Scan, sheets dissolve into points of light and land in folders, then the list of filed letters, the folder tree split into business and private, receipts by month, and search" width="100%"></picture>
+<sub>A tour in just under forty seconds (<a href="bilder/papierkontor-film-en.mp4">as a full-quality video</a>). All letters are made up, but the real recognition sorted them. Scanning is re-enacted and shortened, and the folder tree was drawn for the film.</sub>
 
 ```text
 C:\PAPER> SORT *.*
 Please insert paper into drive BROTHER . . .
 ```
 
-**As of late December 2026:** version 0.2 can be installed, on macOS and Windows. It scans, reads, splits stacks, files
-and finds again. So far it has been tested with made-up letters and a simulated scanner. Next up: the real binders.
-We also learned something: our scanner only reads front sides. So the stack is turned over once, and the program puts the
-pages back in the right order.
+**As of 30 December 2026:** version 0.2.1 is here, and it has handled its first real stack. It found the scanner by itself and read the pages.
+The first folder, however, was called "EEE . Se", because the program mistook a few smudges for a company. That is fixed.
+Now it separates private from business, creates a folder for everyone in the family and collects tax papers by year.
+Nothing has to be set up by hand. When it is unsure, it says so and puts the page aside.
+The source code will get its own place here on GitHub next.
+
 
 ### How we work here
 

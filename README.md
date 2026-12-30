@@ -180,7 +180,8 @@ Zu Hause stehen Ordner. Viele Ordner. Mein Ziel ist, dass das Papier verschwinde
 Stapel in den Scanner, ein Knopf, fertig. Das Papierkontor soll jeden Brief lesen, Absender, Datum und Nummern erkennen
 und ihn in einen ganz normalen Ordner legen. Auf dem eigenen Rechner, nicht in irgendeiner Wolke.
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/ruhig/papierkontor.png"><img src="bilder/papierkontor.gif" alt="Ein Blatt Papier gleitet durch eine Lichtkante, zerfällt in Lichtpunkte und landet im Ordner Versicherung" width="100%"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/papierkontor-start-de.jpg"><img src="bilder/papierkontor-film-de.webp" alt="Rundgang durch Papierkontor: Ein Klick auf Scannen, Blätter zerfallen in Lichtpunkte und landen in Ordnern, danach die Liste der abgelegten Briefe, der Ordnerbaum mit Geschäftlich und Privat, die Belege nach Monat und die Suche" width="100%"></picture>
+<sub>Ein Rundgang in knapp vierzig Sekunden (<a href="bilder/papierkontor-film-de.mp4">als Video in voller Schärfe</a>). Alle Briefe sind erfunden, einsortiert hat sie die echte Erkennung. Das Scannen ist nachgestellt und verkürzt, der Ordnerbaum für den Film gezeichnet.</sub>
 
 ```text
 C:\PAPIER> DIR
@@ -194,10 +195,12 @@ C:\PAPIER> SORTIERE *.*
 Bitte Papier in Laufwerk BROTHER einlegen . . .
 ```
 
-**Stand Ende Dezember 2026:** Fassung 0.2 lässt sich installieren, für Mac und Windows. Sie scannt, liest, trennt Stapel, legt ab
-und findet wieder. Geprüft ist sie mit erfundenen Briefen und einem nachgebauten Scanner. Jetzt muss sie an die echten Ordner.
-Gelernt haben wir auch etwas: Unser Scanner liest nur Vorderseiten. Also wird der Stapel einmal umgedreht, und das Programm
-setzt die Seiten wieder richtig zusammen.
+**Stand 30. Dezember 2026:** Fassung 0.2.1 ist da, und sie hat ihren ersten echten Stapel hinter sich. Der Scanner wurde von selbst
+gefunden, die Seiten wurden gelesen. Der erste Ordner hieß allerdings „EEE . Se“, weil das Programm ein paar Flecken für eine Firma hielt.
+Das ist behoben. Jetzt trennt es privat und geschäftlich, legt für jeden in der Familie einen Ordner an und sammelt Steuerunterlagen nach Jahren.
+Von Hand anlegen muss man nichts. Weiß es nicht weiter, sagt es das und legt das Blatt unter „Zu klären“.
+Der Quelltext bekommt als Nächstes seinen eigenen Platz hier auf GitHub.
+
 
 ### Wie hier gearbeitet wird
 
