@@ -200,6 +200,11 @@ gefunden, die Seiten wurden gelesen. Der erste Ordner hieß allerdings „EEE . 
 Das ist behoben. Jetzt trennt es privat und geschäftlich, legt für jeden in der Familie einen Ordner an und sammelt Steuerunterlagen nach Jahren.
 Von Hand anlegen muss man nichts. Weiß es nicht weiter, sagt es das und legt das Blatt unter „Zu klären“.
 
+**Nachtrag, zweiter Test:** Kraut und Rüben aus verschiedenen Jahren, leere Blätter, Papier in erbärmlichem Zustand. Der Scanner hat gestöhnt, das Papierkontor hat sortiert.
+In Schränken und Kellern könnte es demnächst verdächtig leer werden.
+
+<a href="papierkontor/README.md#zweiter-test-kraut-und-rüben"><img src="bilder/dos-keller.svg" alt="Animierter DOS-Bildschirm als Witz: Unter den Ordnern im Keller wird ein Fußboden entdeckt" width="100%"></a>
+
 **[Zu Papierkontor: Beschreibung und Quelltext →](papierkontor/README.md)**
 
 

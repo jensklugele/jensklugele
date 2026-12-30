@@ -71,6 +71,32 @@ Ablage
 
 Wie die Entscheidungen fallen, steht ausführlich unter [Wie Papierkontor Ordnung macht](docs/ORDNUNG.md).
 
+## Zweiter Test: Kraut und Rüben
+
+<p align="center"><img src="../bilder/dos-keller.svg" alt="Animierter DOS-Bildschirm als Witz: Im Keller liegen Kraut und Rüben, Papierkontor liest alles, darunter kommt ein Fußboden zum Vorschein, und der letzte Befehl baut eine Tischtennisplatte auf" width="100%"></p>
+
+Für den zweiten Test gab es keinen schönen Stapel, sondern einen ehrlichen. Alles aus verschiedenen Jahren durcheinander, dazwischen leere Blätter. Manche Seiten waren kaum noch zu lesen, manche sahen aus, als hätte der Keller sie schon halb verdaut. Kraut und Rüben, nur auf Papier.
+
+Der Brother hatte manchmal schwer zu schlucken. Papierkontor nicht. Es hat sich durchgelesen wie ein Geheimdienst durch verschlüsselte Funksprüche und danach alles erkannt, angelegt, abgelegt und angeordnet. Ich stand daneben und hatte nichts zu tun. Das bin ich als Hausmeister nicht gewohnt.
+
+So habe ich es erlebt. Nachgezählt, Blatt für Blatt, haben wir noch nicht.
+
+**Mögliche Nebenwirkungen:** In Schränken und Kellern kann plötzlich Platz entstehen. Regale stehen leer herum und fragen nach dem Sinn. Wer unter den Ordnern einen Fußboden findet, darf ihn behalten. Bitte trotzdem nichts sofort wegwerfen, auch wenn die Tischtennisplatte schon bestellt ist.
+
+## Wie die Entzifferung funktioniert
+
+Es sieht nach Geheimschrift knacken aus, ist aber Mustererkennung in fünf Schritten:
+
+1. **Hinsehen.** Der Scanner liefert jede Seite als Bild. Steht sie auf dem Kopf, wird sie gedreht.
+2. **Entziffern.** Tesseract, ein kleines neuronales Netz, erkennt aus hellen und dunklen Punkten Buchstaben und Wörter. Das ist die KI, die jedes Blatt sieht. Sie läuft auf dem eigenen Rechner.
+3. **Muster erkennen.** Feste Regeln suchen, was einen Brief ausmacht: Briefkopf, Anschriftenfeld, Datum, Steuerjahr, Aktenzeichen. Ein verlesener Buchstabe im Familiennamen bringt sie nicht aus der Ruhe.
+4. **Nachfragen.** Ist etwas unklar, darf Mistral mitraten, ein Sprachmodell, das ebenfalls nur auf dem eigenen Rechner läuft. Wer es nicht installiert hat, bekommt ein paar Blätter mehr unter „Zu klären“.
+5. **Merken.** Wird ein Absender einmal berichtigt, erkennt Papierkontor ihn beim nächsten Brief wieder. So lernt es mit jeder Korrektur dazu. Gelernt wird der Absender, das neuronale Netz selbst bleibt, wie es ist.
+
+Ein Stück echte Kryptografie steckt trotzdem drin: Jede Datei bekommt einen Fingerabdruck (SHA-256). Daran merkt das Programm, ob richtig gespeichert wurde und ob dieselbe Datei schon da ist.
+
+Claude hat das Programm geschrieben, sitzt aber nicht darin. Beim Sortieren wird kein Blatt an Claude oder einen anderen Dienst geschickt.
+
 ## Die Papiere bleiben zu Hause
 
 Scannen, Lesen und Sortieren laufen auf dem eigenen Rechner. Papierkontor lädt nichts in eine Cloud. Liegt der gewählte Ordner in OneDrive, Dropbox oder iCloud, warnt es und bietet den Umzug auf den eigenen Rechner an.

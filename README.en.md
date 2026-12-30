@@ -169,6 +169,11 @@ The first folder, however, was called "EEE . Se", because the program mistook a 
 Now it separates private from business, creates a folder for everyone in the family and collects tax papers by year.
 Nothing has to be set up by hand. When it is unsure, it says so and puts the page aside.
 
+**Update, second test:** a proper mess from different years, blank sheets, paper in a sorry state. The scanner groaned, Papierkontor sorted.
+Cupboards and basements may soon look suspiciously empty.
+
+<a href="papierkontor/README.en.md#second-test-a-proper-mess"><img src="bilder/dos-keller-en.svg" alt="Animated DOS screen as a joke: a floor is discovered under the binders in the basement" width="100%"></a>
+
 **[To Papierkontor: description and source code →](papierkontor/README.en.md)**
 
 

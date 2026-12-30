@@ -46,6 +46,32 @@ C:\PAPER> _
 
 The sorting rules are made for German letters.
 
+## Second test: a proper mess
+
+<p align="center"><img src="../bilder/dos-keller-en.svg" alt="Animated DOS screen as a joke: a basement full of chaos, Papierkontor reads it all, a floor appears underneath, and the last command sets up a ping-pong table" width="100%"></p>
+
+The second test was not a neat stack but an honest one. Different years all mixed up, blank sheets in between. Some pages were barely legible, others looked as if the basement had already half digested them.
+
+The Brother had trouble swallowing now and then. Papierkontor did not. It read its way through like a secret service through coded radio messages, then recognised, filed and arranged everything. I stood next to it with nothing to do. As a caretaker, I am not used to that.
+
+That is how I experienced it. We have not yet counted it sheet by sheet.
+
+**Possible side effects:** space may suddenly appear in cupboards and basements. If you find a floor under the binders, you may keep it. Please do not throw anything away just yet, even if the ping-pong table is already on order.
+
+## How the deciphering works
+
+It looks like code breaking, but it is pattern recognition in five steps:
+
+1. **Look.** The scanner delivers every page as an image. Upside-down pages are turned.
+2. **Decipher.** Tesseract, a small neural network, turns light and dark dots into letters and words. This is the AI that sees every page, and it runs on your own computer.
+3. **Recognise patterns.** Fixed rules look for what makes a letter: letterhead, address block, date, tax year, reference numbers.
+4. **Ask.** When something is unclear, Mistral may help, a language model that also runs only on your own computer. It is optional.
+5. **Remember.** Correct a sender once and Papierkontor recognises it next time. It learns the sender. The neural network itself stays as it is.
+
+There is some real cryptography in it, too: every file gets a fingerprint (SHA-256). It shows whether a file was saved correctly and whether the same file is already there.
+
+Claude wrote the program but does not sit inside it. No page is sent to Claude or any other service for sorting.
+
 ## Your papers stay at home
 
 Scanning, reading and sorting run on your own computer. Papierkontor uploads nothing to a cloud, and it warns you if the folder you chose is inside one. The result is plain folders with plain PDFs. Delete Papierkontor and you keep everything. The folders are not encrypted, so please use FileVault or BitLocker.
