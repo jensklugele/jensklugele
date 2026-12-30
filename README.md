@@ -199,7 +199,8 @@ Bitte Papier in Laufwerk BROTHER einlegen . . .
 gefunden, die Seiten wurden gelesen. Der erste Ordner hieß allerdings „EEE . Se“, weil das Programm ein paar Flecken für eine Firma hielt.
 Das ist behoben. Jetzt trennt es privat und geschäftlich, legt für jeden in der Familie einen Ordner an und sammelt Steuerunterlagen nach Jahren.
 Von Hand anlegen muss man nichts. Weiß es nicht weiter, sagt es das und legt das Blatt unter „Zu klären“.
-Der Quelltext bekommt als Nächstes seinen eigenen Platz hier auf GitHub.
+
+**[Zu Papierkontor: Beschreibung und Quelltext →](papierkontor/README.md)**
 
 
 ### Wie hier gearbeitet wird

@@ -1,0 +1,9 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Papierkontor</title><link rel="stylesheet" href="stil.css"></head>
+<body><header>
+<button type="button" id="haus" class="marke" title="Zur Startseite"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a874f0"/><stop offset="1" stop-color="#3d1a69"/></linearGradient></defs><rect x="2" y="2" width="44" height="44" rx="11" fill="url(#g1)"/><path d="M14 8h15l7 7v11H14z" fill="#fffaf2"/><path d="M29 8v7h7z" fill="#d9c8ee"/><path d="M18 15h7M18 19.5h13" stroke="#7b3fc4" stroke-width="2" stroke-linecap="round"/><path d="M9 26h30" stroke="#f0dcff" stroke-width="1.6"/><g fill="#e9d2ff"><path d="M14 29h3v3h-3zM20 30h3v3h-3zM27 28.5h3v3h-3zM33 30h3v3h-3zM17 35h2.4v2.4H17zM24 36h2.4v2.4H24zM31 35h2.4v2.4H31zM21 40.5h1.8v1.8H21zM28 40.5h1.8v1.8H28z"/></g></svg><span><b>Papierkontor</b><small>Papier rein, Ordnung raus</small></span></button>
+<nav aria-label="Bereiche"><button type="button" data-b="start">Start</button><button type="button" data-b="klaeren">Zu klären <b id="z-klaeren" hidden></b></button><button type="button" data-b="belege">Belege</button><button type="button" data-b="einst">Einstellungen</button></nav>
+<input id="q" type="search" placeholder="Suchen in allen Papieren …" aria-label="Suchen in allen Papieren" autocomplete="off"></header>
+<main id="m"></main>
+<div id="arbeit" hidden role="status" aria-live="polite"><canvas id="buehne" aria-hidden="true"></canvas><p id="a-text"></p></div>
+<dialog id="akte" aria-label="Schriftstück"></dialog><div id="meldung" role="status" aria-live="polite" hidden></div><div id="hier" hidden><p>Hier fallen lassen</p></div>
+<script type="module" src="app.js"></script></body></html>

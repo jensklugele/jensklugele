@@ -168,7 +168,8 @@ Please insert paper into drive BROTHER . . .
 The first folder, however, was called "EEE . Se", because the program mistook a few smudges for a company. That is fixed.
 Now it separates private from business, creates a folder for everyone in the family and collects tax papers by year.
 Nothing has to be set up by hand. When it is unsure, it says so and puts the page aside.
-The source code will get its own place here on GitHub next.
+
+**[To Papierkontor: description and source code →](papierkontor/README.en.md)**
 
 
 ### How we work here
