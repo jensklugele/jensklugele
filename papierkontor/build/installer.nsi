@@ -50,6 +50,11 @@ Function ${un}WarteBisZu
       nsExec::Exec 'taskkill /IM "${EXE}"'
       Pop $0
     ${EndIf}
+    ; Hängt es ohne Fenster im Speicher, kann niemand es schließen. Dann, und nur dann, wird es beendet. Gespeichert wird immer erst fertig und dann umbenannt.
+    ${If} $R8 = 4
+      nsExec::Exec `powershell -NoProfile -NonInteractive -Command "$$p = Get-Process Papierkontor -ErrorAction SilentlyContinue; if ($$p -and -not ($$p | Where-Object { $$_.MainWindowHandle -ne 0 })) { $$p | Stop-Process -Force }"`
+      Pop $0
+    ${EndIf}
     IntOp $R8 $R8 + 1
     ${If} $R8 < 8
       Sleep 1500

@@ -8,13 +8,13 @@ test('Beträge: nur was aufgeht, gilt als geprüft', () => {
   assert.equal(betraege('Gesamtbetrag netto 100,00\nUmsatzsteuer 19 % 19,00\nGesamtbetrag brutto 119,00').geprueft, true);
 });
 test('Ablegen, doppelt erkennen, nichts überschreiben, zurücknehmen', () => {
-  const a = neu(), r = a.ablegen({ inhalt: B('eins'), text: TANK }); assert.equal(r.akte.pfad, 'Privat/Rechnungen/Tankstelle Muster GmbH/2026/2026-12-03 Tankstelle Muster GmbH Quittung.pdf'); assert.ok(a.ablegen({ inhalt: B('eins'), text: 'x' }).doppelt);
-  assert.match(a.ablegen({ inhalt: B('zwei'), text: TANK }).akte.pfad, / \(2\)\.pdf$/); assert.equal(fs.readFileSync(a.pfad(r.akte.id), 'utf8'), 'eins');
+  const a = neu(), r = a.ablegen({ inhalt: B('eins'), text: TANK }); assert.equal(r.akte.pfad, '5 Privat/Familie/Rechnungen/2026/2026-12-03 Tankstelle Muster GmbH Quittung.pdf'); assert.ok(a.ablegen({ inhalt: B('eins'), text: 'x' }).doppelt);
+  assert.match(a.ablegen({ inhalt: B('zwei'), text: TANK + '\nSäule 4' }).akte.pfad, / \(2\)\.pdf$/); assert.equal(fs.readFileSync(a.pfad(r.akte.id), 'utf8'), 'eins');
   const p = a.zuruecknehmen(r.akte.id); assert.equal(fs.readFileSync(p, 'utf8'), 'eins'); assert.equal(archiv(a.wurzel).zahlen().gesamt, 1);
 });
 test('Korrektur wird gelernt und gilt beim nächsten Brief', () => {
   const a = neu(), T = d => `Kundenservice\n${d}\nIhr Tarif ändert sich, alle Einzelheiten finden Sie auf www.strom-muster.example im Bereich Verträge`;
-  const r = a.ablegen({ inhalt: B('1'), text: T('01.02.2026') }); assert.match(r.akte.pfad, /^Zu klären\//); const k = a.aendern(r.akte.id, { absender: 'Stromwerk', art: 'Schreiben' }); assert.ok(k.gelernt); assert.equal(k.akte.pfad, 'Privat/Briefe/Stromwerk/2026/2026-02-01 Stromwerk Schreiben.pdf'); assert.ok(!fs.existsSync(path.join(a.ablageort, 'Zu klären')));
+  const r = a.ablegen({ inhalt: B('1'), text: T('01.02.2026') }); assert.match(r.akte.pfad, /^6 Zu klären\//); const k = a.aendern(r.akte.id, { absender: 'Stromwerk', art: 'Schreiben' }); assert.ok(k.gelernt); assert.equal(k.akte.pfad, '5 Privat/Familie/Schreiben/2026-02-01 Stromwerk Schreiben.pdf'); assert.ok(!fs.existsSync(path.join(a.ablageort, '6 Zu klären')));
   assert.equal(a.ablegen({ inhalt: B('2'), text: T('01.03.2026') }).akte.absender, 'Stromwerk'); assert.throws(() => a.aendern(r.akte.id, { absender: ' ' }), /Absender/); assert.throws(() => a.aendern(r.akte.id, { datum: 'x' }), /Datum/); assert.throws(() => a.aendern(r.akte.id, { brutto: 'abc' }), /Zahl/);
 });
 test('Kein Name führt aus der Ablage hinaus', () => { const a = neu(), r = a.ablegen({ inhalt: B('1'), text: TANK }); const k = a.aendern(r.akte.id, { absender: '../../../weg' }); assert.ok(a.pfad(k.akte.id).startsWith(a.ablageort + path.sep)); });
@@ -23,7 +23,7 @@ test('Suche und Monatspaket', () => {
   assert.equal(a.suchen('diesel tankstelle').length, 1); assert.equal(a.suchen('03.12.2026').length, 1); assert.equal(a.suchen('gibtsnicht').length, 0); assert.deepEqual(a.monate().map(m => [m.monat, m.anzahl, m.brutto]), [['2026-12', 1, 60], ['2026-11', 1, 20]]);
   const z = a.monatspaket('2026-12', a.wurzel), c = fs.readFileSync(path.join(z.ordner, 'Ausgaben 2026-12.csv'), 'utf8'); assert.match(c, /"60,00";"Summe geht auf"/); assert.equal(fs.readdirSync(z.ordner).length, 2); assert.match(a.monatspaket('2026-12', a.wurzel).ordner, /\(2\)$/);
 });
-test('Beschädigtes Verzeichnis: der vorige Stand hilft', () => { const a = neu(); a.ablegen({ inhalt: B('1'), text: TANK }); a.ablegen({ inhalt: B('2'), text: TANK }); fs.writeFileSync(path.join(a.wurzel, '.papierkontor', 'verzeichnis.json'), '{kaputt'); assert.equal(archiv(a.wurzel).zahlen().gesamt, 1); });
+test('Beschädigtes Verzeichnis: der vorige Stand hilft', () => { const a = neu(); a.ablegen({ inhalt: B('1'), text: TANK }); a.ablegen({ inhalt: B('2'), text: TANK }); fs.writeFileSync(path.join(a.wurzel, '.papierkontor', 'verzeichnis.json'), '{kaputt'); assert.equal(archiv(a.wurzel).zahlen().gesamt, 2); });
 test('Stapel trennen', () => {
   const brief = (f, d) => `${f} GmbH\nMusterweg 1\n04109 Leipzig\n${d}\nRechnung\nSehr geehrte Damen und Herren`;
   assert.deepEqual(trennen([brief('Alpha', '01.02.2026'), 'weiterer Text ohne Kopf', brief('Beta', '05.02.2026')]), [[0, 1], [2]]); assert.deepEqual(trennen(['Seite 1 von 2 Text', 'Seite 2 von 2 ' + brief('Alpha', '01.02.2026'), 'Seite 1 von 1 neu']), [[0, 1], [2]]);
@@ -47,9 +47,26 @@ test('Mistral wird nur gefragt, wenn die Regeln nicht reichen, und darf ausfalle
 test('Bessere Regeln: alte Einträge ziehen um, von Hand geänderte nicht', () => {
   const a = neu(), T = 'EEE . Se\nUrkundenrolle 5/1994\n05. September 1994\nUrkunde des Notars Karl Beispiel in Musterstadt\n(Teilungserklärung)\nGemarkung Seedorf'; const x = a.ablegen({ inhalt: B('1'), text: T }).akte, y = a.ablegen({ inhalt: B('2'), text: TANK }).akte; a.aendern(y.id, { absender: 'Meine Tanke' });
   const d = path.join(a.wurzel, '.papierkontor', 'verzeichnis.json'), j = JSON.parse(fs.readFileSync(d)); const falsch = path.join(a.ablageort, 'EEE . Se', '1993', 'x.pdf'); fs.mkdirSync(path.dirname(falsch), { recursive: true }); fs.renameSync(a.pfad(x.id), falsch); for (const k of j.akten) { delete k.regeln; if (k.id === x.id) Object.assign(k, { pfad: 'EEE . Se/1993/x.pdf', absender: 'EEE . Se', bereich: undefined }); } fs.writeFileSync(d, JSON.stringify(j));
-  const b = archiv(a.wurzel); assert.equal(b.neuErkennen(), 1); assert.equal(b.akte(x.id).pfad, 'Privat/Grundbuch und Notar/Seedorf/1994-09-05 Notar Karl Beispiel Teilungserklärung.pdf'); assert.ok(!fs.existsSync(path.join(a.ablageort, 'EEE . Se'))); assert.equal(b.akte(y.id).absender, 'Meine Tanke'); assert.equal(b.neuErkennen(), 0);
+  const b = archiv(a.wurzel); assert.equal(b.neuErkennen(), 1); assert.equal(b.akte(x.id).pfad, '4 Eigene Wohnungen/Seedorf/Kauf und Grundbuch/1994-09-05 Notar Karl Beispiel Teilungserklärung.pdf'); assert.ok(!fs.existsSync(path.join(a.ablageort, 'EEE . Se'))); assert.equal(b.akte(y.id).absender, 'Meine Tanke'); assert.equal(b.neuErkennen(), 0);
 });
 test('Umzug aus der Cloud: alles da, alter Ordner weg', () => {
   const { umziehen, wolke } = req('../src/main/archiv.js'), a = neu(); const x = a.ablegen({ inhalt: B('1'), text: TANK }).akte; const z = a.wurzel + '-neu', r = umziehen(a.wurzel, z); assert.equal(r.rest, false); assert.ok(!fs.existsSync(a.wurzel)); assert.equal(fs.readFileSync(archiv(z).pfad(x.id), 'utf8'), '1'); assert.throws(() => umziehen(z, path.join(z, 'innen')), /nicht im alten/); assert.throws(() => umziehen(z, os.tmpdir()), /alten|leer/);
   assert.equal(wolke('/Users/x/OneDrive/Dokumente/P', {}), 'OneDrive'); assert.equal(wolke('/Users/x/Library/Mobile Documents/P', {}), 'iCloud'); assert.equal(wolke('/data/Papiere', {}), null); assert.equal(wolke('/wolke/Dokumente/P', { OneDrive: '/wolke' }), 'OneDrive');
+});
+
+test('Löschen: Papierkorb, dieselbe Datei kommt nicht wieder, Zurückholen hebt das auf', () => {
+  const a = neu(), r = a.ablegen({ inhalt: B('1'), text: TANK }), id = r.akte.id, pfad = a.pfad(id); assert.equal(a.loeschen([id]), 1); assert.ok(!fs.existsSync(pfad)); assert.ok(a.ablegen({ inhalt: B('1'), text: 'x' }).ignoriert); assert.ok(a.ablegen({ inhalt: B('andere Datei'), text: TANK }).ignoriert);
+  const b = archiv(a.wurzel); assert.equal(b.zahlen().gesamt, 0); assert.equal(b.papierkorb().length, 1); assert.equal(b.zurueckholen([id]), 1); assert.equal(fs.readFileSync(b.pfad(id), 'utf8'), '1'); assert.ok(b.ablegen({ inhalt: B('1'), text: 'x' }).doppelt); assert.equal(archiv(a.wurzel).zahlen().gesamt, 1);
+  b.loeschen(b.idsIn('5 Privat')); assert.equal(b.papierkorbLeeren(), 1); assert.ok(b.ablegen({ inhalt: B('1'), text: 'x' }).ignoriert); assert.throws(() => b.idsIn(''));
+});
+test('Dubletten: gleicher Text in anderer Datei wird gemeldet, nicht verschluckt; ähnliche Rechnungen bleiben zwei', () => {
+  const a = neu(), T = n => `Baustoff Muster GmbH\n10.11.2026\nRechnung\nRechnungsnummer: R-${n}\nRechnungsbetrag ${n},00\nLieferung von Farbe, Rollen, Pinsel, Abdeckfolie, Klebeband, Spachtel, Schleifpapier und Eimer an die Baustelle im Lindenweg`; a.ablegen({ inhalt: B('1'), text: T(4711), sicher: 90 });
+  assert.deepEqual(a.ablegen({ inhalt: B('2'), text: T(4711) + '.', sicher: 90 }).akte.doppelt, true); assert.deepEqual(a.ablegen({ inhalt: B('3'), text: T(4711).replace('Klebeband', 'Klebebanb'), sicher: 88 }).akte.doppelt, true); assert.deepEqual(a.ablegen({ inhalt: B('4'), text: T(5822), sicher: 90 }).akte.zweifel, []); assert.equal(a.zahlen().gesamt, 4);
+});
+/* Kunden aus Kontor und eigene Verträge, alles erfunden */
+test('Abgleich: Verträge finden ihr Haus in den Kundendaten, das Kundenblatt liegt daneben, Fehlendes wird genannt', () => {
+  const o = fs.mkdtempSync(path.join(os.tmpdir(), 'pkk-')), A = archiv(o); A.ich(['Max Mustermann']); A.leute({ firma: ['Hausservice Max Mustermann'] });
+  assert.equal(A.kundenEinlesen({ erstellt: '2026-12-30T00:00:00Z', kunden: [{ kdnr: '7', name: 'WEG Testfurther Straße 6', objekte: ['Testfurther Straße 6'], adresse: ['WEG', 'Leipzig'], verwaltung: 'Muster Verwaltung' }, { kdnr: '8', name: 'WEG Lindenallee 12', objekte: ['Lindenallee 12'] }], rechnungsobjekte: [] }), 2); assert.throws(() => A.kundenEinlesen({}));
+  const r = A.ablegen({ inhalt: Buffer.from('%PDF-1'), quelle: 'Vertrag.pdf', text: 'Vertrag über Hausdienstleistungen\nzwischen\nBeispiel GbR\nPostweg 8\n10115 Berlin\nund Hausservice Max Mustermann\nAhornweg 1\n04109 Leipzig\nDienstleistungen im Objekt:\nTestfurther Str. 6 in 04109 Leipzig' }); assert.match(r.akte.pfad, /^1 Hausservice\/Verträge\/Testfurther Straße 6\//); A.kundenblaetter(); const b = path.join(o, 'Ablage/1 Hausservice/Verträge/Testfurther Straße 6/Kundendaten.txt'); assert.match(fs.readFileSync(b, 'utf8'), /Kundennummer: 7/);
+  const h = Object.fromEntries(A.abgleich().haeuser.map(x => [x.haus, [x.betreut, x.vertraege]])); assert.deepEqual(h, { 'Lindenallee 12': [true, 0], 'Testfurther Straße 6': [true, 1] }); A.loeschen([r.akte.id]); assert.equal(fs.existsSync(path.dirname(b)), false);
 });

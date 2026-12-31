@@ -205,6 +205,10 @@ In Schränken und Kellern könnte es demnächst verdächtig leer werden.
 
 <a href="papierkontor/README.md#zweiter-test-kraut-und-rüben"><img src="bilder/dos-keller.svg" alt="Animierter DOS-Bildschirm als Witz: Unter den Ordnern im Keller wird ein Fußboden entdeckt" width="100%"></a>
 
+**Stand 31. Dezember 2026, Fassung 0.6.2:** Das Programm hat jetzt Personal. Ein lila Papiermonster frisst ganze Ordner und liest dabei sichtbar in seinem Buch. Für die schweren Fälle gibt es Professor Wirrwarr: Er liest erst alles, fasst nichts an und legt einen Plan vor. Mistral hilft auf dem eigenen Rechner mit und muss zeigen, an welcher Stelle im Brief es etwas erkannt hat.
+
+<a href="papierkontor/README.md#neu-in-06-zwei-die-sich-kümmern"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/papierkontor-professor-de.jpg"><img src="bilder/papierkontor-professor-de.webp" alt="Professor Wirrwarr, ein grüner Wuschel mit Monokel und roter Fliege, schlägt ein Buch mit der Aufschrift Große Ordnung auf und liest Zeile für Zeile" width="100%"></picture></a>
+
 **[Zu Papierkontor: Beschreibung und Quelltext →](papierkontor/README.md)**
 
 

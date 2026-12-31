@@ -174,6 +174,10 @@ Cupboards and basements may soon look suspiciously empty.
 
 <a href="papierkontor/README.en.md#second-test-a-proper-mess"><img src="bilder/dos-keller-en.svg" alt="Animated DOS screen as a joke: a floor is discovered under the binders in the basement" width="100%"></a>
 
+**As of 31 December 2026, version 0.6.2:** the program now has staff. A purple paper monster eats whole folders and visibly reads its book while working. For the hard cases there is Professor Wirrwarr: he reads everything first, touches nothing and presents a plan. Mistral helps on your own computer and has to show which words in the letter led to its answer.
+
+<a href="papierkontor/README.en.md#new-in-06-two-characters-who-take-care-of-it"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/papierkontor-professor-en.jpg"><img src="bilder/papierkontor-professor-en.webp" alt="Professor Wirrwarr, a green furry creature with a monocle and a red bow tie, opens a book and reads it line by line" width="100%"></picture></a>
+
 **[To Papierkontor: description and source code →](papierkontor/README.en.md)**
 
 

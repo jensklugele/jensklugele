@@ -4,18 +4,34 @@ Niemand legt Ordner an. Papierkontor liest das Blatt, entscheidet und legt den O
 
 ```
 Ablage
-├─ Geschäftlich
-│  ├─ Rechnungen / Lieferant / Jahr
-│  ├─ Finanzamt / Steuerjahr 2025
-│  ├─ Jahresabschluss / Jahresabschluss 2025
-│  ├─ Personal, Versicherungen, Kfz, Bank, Verträge, Behörden, Kammer und Berufsgenossenschaft …
-├─ Privat
-│  ├─ Steuererklärung / Steuererklärung 2025 / Bescheide und Unterlagen   (gemeinsam veranlagt)
-│  ├─ Grundbuch und Notar / Ort
-│  ├─ Max Muster / Krankenkasse, Medizin, Versicherungen, Kfz, Rente, Arbeit, Bank …
-│  └─ Lena Muster / …
-└─ Zu klären
+├─ 1 Hausservice (heißt wie der Betrieb)      alles zu betreuten Häusern
+│  ├─ Verträge, Kündigungen, Angebote, Aufträge, Winterdienst
+│  ├─ Schlüsselprotokolle, Wohnungsübergaben, Schäden, Schreiben
+│  └─ … darin je Haus ein Ordner
+├─ 2 Firma                                    der Betrieb selbst
+│  ├─ Buchhaltung 2026 / 03 März / Ausgaben, Einnahmen
+│  ├─ Finanzamt Musterstadt 1, Stadt Musterstadt Gewerbesteuer, Deutsche Rentenversicherung …
+│  │  └─ Bescheide
+│  └─ Personal, Fahrzeuge, Versicherungen, Kündigungen, Andere Verträge …
+├─ 3 Jahresabschluss / 2025                   was die Steuerberatung einmal im Jahr braucht
+├─ 4 Eigene Wohnungen / je Wohnung            Kauf und Grundbuch, Hausverwaltung, Mieter …
+├─ 5 Privat / je Mensch                       Gesundheit, Schule und Arbeit, Versicherungen, Auto …
+└─ 6 Zu klären / alter Ordnername
+
+Fotos / Urlaub und Reisen, Landschaft und Natur, Tiere, Familie … / Jahr
 ```
+
+Eine Kündigung ist kein Vertrag, eine Rechnung ist eine Rechnung, und jedes Amt hat seinen eigenen Ordner. Welche Wörter wohin führen, steht in `src/sortieren/themen.js` und `src/sortieren/ordnung.js`.
+
+## Rechner aufräumen
+
+Papierkontor geht selbst durch die angekreuzten Laufwerke und Ordner. Es sucht PDF, Word-, Excel- und LibreOffice-Dateien, Bilder mit eindeutigem Namen (Scan, Beleg, Rechnung …) und auf Wunsch Fotos. Programme, Windows-Ordner, Sicherungen und Softwareprojekte lässt es liegen.
+
+- **Originale werden nur gelesen.** Einsortiert werden Kopien. Ein ganzer Durchgang lässt sich mit einem Klick zurücknehmen, dabei verschwindet eine Kopie nur, wenn das Original noch unverändert da ist.
+- **Beim Durchsuchen des ganzen Rechners** kommt nur mit, was eindeutig an euch gerichtet oder von euch ist. Der Rest steht mit Grund in einer Liste und lässt sich einzeln dazunehmen.
+- **Bei selbst gewählten Ordnern** kommt alles mit. Was unklar ist, bleibt unter dem alten Ordnernamen zusammen.
+- **Dubletten:** Dieselbe Datei wird nur einmal abgelegt. Gleicher Text in einer anderen Datei wird nur gemeldet, denn eine der beiden kann unterschrieben sein.
+- **Gelöschtes** liegt im Papierkorb und wird übergangen, wenn es noch einmal auftaucht.
 
 ## Die Fragen, in dieser Reihenfolge
 
@@ -27,4 +43,11 @@ Ablage
 
 Reicht das Lesbare nicht, geht das Blatt nach „Zu klären“. Geraten wird nicht. Private Rechnungen landen nicht im Monatspaket für die Buchhaltung.
 
-Mistral wird nur bei Zweifeln gefragt, läuft nur auf dem eigenen Rechner, und was sie nennt, muss im Text stehen. Ihr Auftrag steht in `src/main/mistral.js`.
+## Wie Mistral gefragt wird
+
+Mistral läuft über Ollama nur auf dem eigenen Rechner. Gefragt wird in zwei kurzen Schritten, weil kleine Modelle einen langen Auftrag schlecht behalten.
+
+1. **Lesen.** Worum geht es, wer schreibt, was für ein Blatt ist es, zu welchem Bereich gehört es?
+2. **Wählen.** Nur noch Themen aus diesem Bereich. Dazu muss Mistral die Stelle abschreiben, die es beweist. Steht sie nicht im Text, zählt die Antwort nur als Vorschlag.
+
+Passt der Bereich nicht, darf es einmal aus allen Themen wählen. Was von Hand berichtigt wurde, bekommt es als Vorbild mit. Eigene Regeln, einen Satz je Zeile, stehen in den Einstellungen im Lernheft. Der ganze Auftrag steht in `src/sortieren/verstehen.js`.

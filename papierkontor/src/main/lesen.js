@@ -3,19 +3,21 @@
 const path = require('node:path');
 const entpackt = (p) => p.replace(/app\.asar(?=[\\/])/, 'app.asar.unpacked');
 const paket = (n) => entpackt(path.dirname(require.resolve(n + '/package.json')));
-let arbeiter = null, ruhe = null;
-async function leser() {
+const A = {}; let ruhe = null;
+async function leser(sprache = 'deu') {
   clearTimeout(ruhe);
-  if (!arbeiter) arbeiter = require('tesseract.js').createWorker('deu', 1, {
+  if (!A[sprache]) A[sprache] = require('tesseract.js').createWorker(sprache, 1, {
     workerPath: path.join(paket('tesseract.js'), 'src', 'worker-script', 'node', 'index.js'),
-    langPath: path.join(paket('@tesseract.js-data/deu'), '4.0.0_best_int'), gzip: true, cacheMethod: 'none', logger: () => {}, errorHandler: () => {}
-  }).catch((e) => { arbeiter = null; throw e; });
-  return arbeiter;
+    langPath: path.join(paket('@tesseract.js-data/' + sprache), '4.0.0_best_int'), gzip: true, cacheMethod: 'none', logger: () => {}, errorHandler: () => {}
+  }).catch((e) => { delete A[sprache]; throw e; });
+  return A[sprache];
 }
-async function schluss() { clearTimeout(ruhe); const a = arbeiter; arbeiter = null; if (a) try { await (await a).terminate(); } catch { /* schon weg */ } }
+async function schluss() { clearTimeout(ruhe); for (const k of Object.keys(A)) { const a = A[k]; delete A[k]; try { await (await a).terminate(); } catch { /* schon weg */ } } }
 const spaeter = () => { clearTimeout(ruhe); ruhe = setTimeout(schluss, 60000); if (ruhe.unref) ruhe.unref(); };      // Speicher nach einer Minute Ruhe freigeben
 
 const worte = (d) => (d.blocks || []).flatMap(b => b.paragraphs.flatMap(p => p.lines.flatMap(l => l.words.map(w => ({ t: w.text, c: w.confidence, x0: w.bbox.x0, y0: w.bbox.y0, x1: w.bbox.x1, y1: w.bbox.y1 })))));
+/* Klingt es spanisch, liest der spanische Leser noch einmal. Der kennt ñ, Akzente und die Wörter. */
+const SPANISCH = /(?<!\p{L})(de la|de los|del|el|los|las|para|por|fecha|factura|importe|recibo|comunidad|propietarios|ayuntamiento|calle|euros|usted|señor|impuesto|vivienda|contrato|agua|luz)(?!\p{L})/giu, spanisch = (t) => { const w = String(t).match(/\p{L}+/gu) || [], m = String(t).match(SPANISCH) || []; return w.length > 8 && m.length >= 5 && m.length / w.length > .06; };
 async function bildLesen(bild) {
   const w = await leser();
   try {
@@ -25,6 +27,7 @@ async function bildLesen(bild) {
       const zwei = (await w.recognize(bild, { rotateRadians: Math.PI }, { text: true, blocks: true })).data;
       if (zwei.confidence > eins.confidence + 10) { d = zwei; kopf = true; }
     }
+    if (spanisch(d.text)) { const es = (await (await leser('spa')).recognize(bild, kopf ? { rotateRadians: Math.PI } : {}, { text: true, blocks: true })).data; if (es.confidence >= d.confidence - 3) d = es; }
     /* Papierkörnung und Flecken ergeben Buchstabensalat: Zeilen, in denen kein Wort halbwegs sicher ist, zählen nicht */
     const W = worte(d).filter(x => x.c >= 25), klar = W.filter(x => x.c >= 60).reduce((n, x) => n + x.t.replace(/[^\p{L}\d]/gu, '').length, 0);
     return { text: klar < 6 ? '' : d.text || '', klar, sicher: Math.round(d.confidence || 0), worte: klar < 6 ? [] : W, kopf };
