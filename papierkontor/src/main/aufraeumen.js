@@ -96,4 +96,4 @@ function aufraeumer(innenordner, { nimm, markiere = async () => false, entmarkie
   }
   return { marken: () => [...marken].sort((a, b) => b.am.localeCompare(a.am)), nachmalen: async () => { for (const m of marken) if (fs.existsSync(m.pfad)) m.sichtbar = await markiere(m.pfad, { voll: m.voll }); }, markenWeg: async () => { for (const m of marken) await entmarkiere(m.pfad); const n = marken.length; marken = []; schreib(MARKEN, marken); return n; }, verwerfen, mitFotos: () => !!(plan && plan.mitFotos), suche, los, bild, halt() { haltAn = true; sucheHalt = true; }, gelassen: () => [...gesehen.values()].filter(x => x.grund).map(x => ({ p: x.p, grund: x.grund })), dazu: (p, id) => { const x = gesehen.get(p); if (x) merke({ p, s: x.s, m: x.m, id }); }, warGelassen: (p) => !!(gesehen.get(p) || {}).grund, laeuft: () => an || suchtAn };
 }
-module.exports = { orte, suchen, gruppen, aufraeumer, TABU };
+module.exports = { TABU, orte, suchen, gruppen, aufraeumer, TABU };

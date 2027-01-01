@@ -57,10 +57,12 @@ async function pdfBauen(seiten, { titel = '' } = {}) {
     const m = bildmass(s.bild); if (!m) throw new Error('Dieses Bildformat kann Papierkontor nicht lesen.');
     const bild = m.art === 'png' ? await doc.embedPng(s.bild) : await doc.embedJpg(s.bild);
     const f = 72 / (s.dpi || Math.max(72, Math.round(Math.max(m.b, m.h) / 11.69))), B = m.b * f, H = m.h * f, blatt = doc.addPage([B, H]);
-    blatt.drawImage(bild, { x: 0, y: 0, width: B, height: H }); if (s.kopf) blatt.setRotation(degrees(180));
+    blatt.drawImage(bild, { x: 0, y: 0, width: B, height: H }); if (s.kopf) blatt.setRotation(degrees(180)); if (s.dreh) blatt.setRotation(degrees(s.dreh));
     blatt.pushOperators(pushGraphicsState(), setTextRenderingMode(TextRenderingMode.Invisible));
     for (const w of s.worte || []) {
       const t = [...w.t.normalize('NFC')].filter(geht).join(''), breit = t.trim() ? schrift.widthOfTextAtSize(t, 1) : 0; if (!breit) continue;
+      /* Bei quer eingescannten Blättern läuft die Zeile senkrecht. Die Stellen stammen vom aufgerichteten Bild. */
+      if (s.dreh) { const g = Math.max(1, Math.min(200, (w.x1 - w.x0) * f / breit)); blatt.drawText(t, s.dreh === 90 ? { x: w.y1 * f, y: w.x0 * f, size: g, font: schrift, rotate: degrees(90) } : { x: (m.b - w.y1) * f, y: H - w.x0 * f, size: g, font: schrift, rotate: degrees(-90) }); continue; }
       const g = Math.max(1, Math.min(200, (w.x1 - w.x0) * f / breit));
       if (s.kopf) blatt.drawText(t, { x: B - w.x0 * f, y: w.y1 * f, size: g, font: schrift, rotate: degrees(180) });
       else blatt.drawText(t, { x: w.x0 * f, y: H - w.y1 * f, size: g, font: schrift });

@@ -6,7 +6,7 @@
 
 **Papier rein, Ordnung raus.**
 
-Stapel in den Scanner, ein Knopf, fertig. Den Rest macht das Programm, auf dem eigenen Rechner.<br><sub>Fassung 0.6.2 · frisch von der Werkbank · Open Source (Apache-2.0) · für Mac und Windows</sub>
+Stapel in den Scanner, ein Knopf, fertig. Den Rest macht das Programm, auf dem eigenen Rechner.<br><sub>Fassung 0.8.0 · frisch von der Werkbank · Open Source (Apache-2.0) · für Mac und Windows</sub>
 
 </div>
 
@@ -51,16 +51,17 @@ C:\PAPIER> _
 
 ```text
 Ablage
-├─ 1 Hausservice
-│  ├─ Verträge / Lindenstraße 5
-│  └─ Kündigungen, Winterdienst, Schlüsselprotokolle …
-├─ 2 Firma
-│  ├─ Buchhaltung 2026 / 03 März
-│  └─ Finanzamt Musterstadt / Bescheide
-├─ 3 Jahresabschluss / 2025
-├─ 4 Eigene Wohnungen / Rosenweg 5
-├─ 5 Privat / Lena Muster / Gesundheit
-└─ 6 Zu klären
+├─ 1 Firma
+│  ├─ Hausservice / Objekte / Lindenstraße 5 / Verträge
+│  ├─ Rechnungen / Eingang / 2026 / 03 März
+│  └─ Bank, Fahrzeuge, Versicherungen, Steuerberater und Finanzamt
+├─ 2 Jahresabschluss / 2025
+├─ 3 Privat
+│  ├─ Familie / Lena Muster / Gesundheit
+│  ├─ Immobilien / Rosenweg 5
+│  └─ Rente / Lena Muster
+├─ 4 Bilder / Privat, Hausmeister
+└─ 5 Zu klären
 ```
 
 **Es gibt zu, wenn es etwas nicht weiß.** Unsichere Blätter landen unter „Zu klären“, mit dem Grund daneben. Einmal den Absender eintragen, dann kennt ihn das Programm.
@@ -71,7 +72,67 @@ Ablage
 
 Wie die Entscheidungen fallen, steht ausführlich unter [Wie Papierkontor Ordnung macht](docs/ORDNUNG.md).
 
-## Neu in 0.6: Zwei, die sich kümmern
+## Neu in 0.8: Vier Köpfe, eine Ablage
+
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../bilder/papierkontor-demokratie-de.jpg"><img src="../bilder/papierkontor-demokratie-de.webp" alt="Film: Das Papiermonster frisst einen Stapel, feste Regeln lesen den Brief, drei KIs stimmen ab, Richterin Gemma entscheidet den Streit, ein Mensch sagt Ja, dann wachsen die Ordner und die Suche findet das Blatt" width="100%"></picture></p>
+<p align="center"><sub>Gut eine Minute, die zeigt, wie Ordnung entsteht (<a href="../bilder/papierkontor-demokratie-de.mp4">als Video in voller Schärfe</a>). Der Film ist gezeichnet, Briefe und Namen sind erfunden, die Stimmen sind ein Beispiel. Echt sind die Zahlen am Schluss.</sub></p>
+
+### Eine kleine Geschichte vom Papier
+
+Am Anfang war der Keller. Darin standen Ordner, und in den Ordnern stand, was man sofort findet, solange man es nicht braucht.
+
+In Fassung 0.2 kam der erste Stapel dran. Der erste Ordner hieß „EEE . Se“. Das war keine Firma, das war ein Fleck. In 0.3 wurde die Festplatte aufgeräumt, in 0.6 zog das Papiermonster ein, und weil es nicht gern allein ist, brachte es den Professor mit.
+
+Dann wurde es in der Werkstatt laut. Monsieur Mistral war sich sicher. Meister Qwen war sich auch sicher, nur anders. Sheriff Granite schob den Hut zurück und sagte etwas Drittes. Da haben wir ein Gericht gebaut. Seitdem gibt es Richterin Gemma, und im Papierkontor herrscht Demokratie.
+
+Jeder hat inzwischen sein eigenes Haus am unteren Bildschirmrand. Wer arbeitet, kommt aus der Tür und hüpft. Das Papier kommt nicht mehr heraus. Es wurde gefressen, und so soll es bleiben.
+
+```text
+C:\>ABSTIMMUNG.EXE
+ MISTRAL : Rente
+ QWEN    : Bank
+ GRANITE : Steuer
+
+ RUHE IM SAAL!
+ Das Gericht zieht sich zur Beratung zurück _
+```
+
+### Wer entscheidet was?
+
+| Wer | Was er tut | Was er nicht darf |
+| --- | --- | --- |
+| **Die festen Regeln** | Lesen zuerst: von wem, für wen, wann, worum geht es. Was eindeutig ist, bekommt sofort seinen Platz. | Raten. Unklares geht nach „Zu klären“. |
+| **Monsieur Mistral, Meister Qwen, Sheriff Granite** | Gehen nachts die Ablage durch. Jeder liest für sich und hat eine Stimme. Sagen zwei dasselbe, wird daraus ein Vorschlag. | Etwas umräumen. |
+| **Richterin Gemma** | Wird gerufen, wenn jeder etwas anderes sagt. Sie liest das Blatt selbst und wählt unter den vorgeschlagenen Plätzen. | Eine vierte Meinung erfinden. |
+| **Der Mensch** | Sieht morgens die Vorschläge und sagt „So machen“ oder „So lassen“. | Nichts. Er hat das letzte Wort. |
+
+Ist nur eine KI anderer Meinung, reicht das nicht. Dann muss sie sich sicher sein und die Stelle im Brief zeigen. Gegen eine feste Regel braucht es mindestens zwei. Und was ein Mensch einmal entschieden hat, rührt keiner mehr an.
+
+Alle vier laufen auf dem eigenen Rechner. Kein Papier geht dafür ins Internet.
+
+### Wie daraus Ordnung wird
+
+Es gibt jetzt einen festen Plan mit fünf Bereichen, und ein Ordner entsteht erst, wenn das erste Blatt dafür da ist. Gleiches liegt immer am gleichen Platz. Eine Rente liegt bei den Renten, darunter steht der Name.
+
+Wer etwas sucht, fragt „Wo finde ich“, zum Beispiel Zeugnisse oder die Rente von Lena. Dazu gibt es ein Inhaltsverzeichnis von A bis Z. Was Wort für Wort doppelt ist, zeigt eine eigene Seite. Und wer ganz neu sortieren will, setzt alles auf Null. Das geht nur mit der PIN vom Tresor, und kein Papier geht dabei verloren.
+
+### Was hat es bisher gebracht?
+
+Ein Programm verbraucht Strom und Rechenzeit. Lohnt sich das? Ein Zeitkonto läuft still mit. Hier der erste Zwischenstand von meinem eigenen Rechner, nach drei Tagen, mit 1.975 Papieren und 7.663 Seiten:
+
+| | Von Hand (geschätzt) | Maschine |
+| --- | --- | --- |
+| **Zeit** | 99 Stunden | 16 Stunden (gemessen, mit allen Wiederholungen) |
+| **Energie** | rund 10 Kilowattstunden | rund 2,9 Kilowattstunden (geschätzt) |
+| **Kosten** | rund 3.160 Euro Arbeitszeit | rund 1,10 Euro Strom |
+
+99 Stunden sind gut zwölf Arbeitstage. So viel Zeit hätte ich mit Blättern verbracht, oder ehrlicher: Ich hätte es nie gemacht, und das Papier stünde noch da. Der Maschine ist es egal, ob es Nacht ist. Sie arbeitet, während ich schlafe.
+
+Mein Gedanke dazu: Arbeitskraft ist Zeit mal Energie, beim Menschen wie beim Chip. Der Chip nimmt mir nicht die Arbeit weg, er tauscht Strom gegen Stunden. Ob daraus wirklich Freizeit wird, entscheidet aber nicht der Chip. Wer die Stunden gleich wieder mit Arbeit füllt, hat nur schneller gearbeitet.
+
+**So ist gerechnet:** von Hand 3 Minuten je Papier und 32 Euro je Stunde, für den Körper ein Faustwert von 100 Watt. Der Rechner zählt mit 150 Watt beim Lesen und 300 Watt, wenn eine KI arbeitet, dazu 37 Cent je Kilowattstunde. Gemessen ist nur die Maschinenzeit, der Rest sind Annahmen. **Nicht mitgerechnet** sind mein Nachsehen und Berichtigen, die Entwicklung und der Rechner selbst. Wie viel freie Zeit am Ende übrig bleibt, weiß ich deshalb noch nicht genau. Selbst wenn die Hälfte fürs Nachsehen draufgeht, wären es rund 49 Stunden.
+
+## Seit 0.6: Zwei, die sich kümmern
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../bilder/papierkontor-professor-de.jpg"><img src="../bilder/papierkontor-professor-de.webp" alt="Professor Wirrwarr, ein grüner Wuschel mit Monokel und roter Fliege, schlägt ein Buch mit der Aufschrift Große Ordnung auf und liest Zeile für Zeile" width="100%"></picture></p>
 
@@ -99,7 +160,7 @@ C:\PAPIER> _
 **Die Ablage ist neu geordnet.** Eine Kündigung ist kein Vertrag, eine Rechnung ist eine Rechnung, und jedes Amt bekommt seinen eigenen Ordner. Fotos sortieren sich nach Themen wie Urlaub, Landschaft oder Tiere. Post aus Spanien wird auf Wunsch ins Deutsche übersetzt, ebenfalls auf dem eigenen Rechner.
 
 <p align="center"><img src="../bilder/papierkontor-ablage.jpg" alt="Die Ablage in Papierkontor mit fünf farbigen Ordnern: Hausservice, Firma, Eigene Wohnungen, Privat und Zu klären" width="100%"></p>
-<p align="center"><sub>Die Ablage mit erfundenen Papieren.</sub></p>
+<p align="center"><sub>Die Ablage in Fassung 0.6 mit erfundenen Papieren. Seit 0.8 sind die Bereiche neu geordnet.</sub></p>
 
 **Und nach Feierabend?** Rührt sich länger nichts, klettern die beiden als Bildschirmschoner heraus und treiben Unfug. Eine Bewegung mit der Maus, und alle tun so, als wäre nichts gewesen.
 
@@ -153,7 +214,7 @@ Es sieht nach Geheimschrift knacken aus, ist aber Mustererkennung in fünf Schri
 1. **Hinsehen.** Der Scanner liefert jede Seite als Bild. Steht sie auf dem Kopf, wird sie gedreht.
 2. **Entziffern.** Tesseract, ein kleines neuronales Netz, erkennt aus hellen und dunklen Punkten Buchstaben und Wörter. Das ist die KI, die jedes Blatt sieht. Sie läuft auf dem eigenen Rechner.
 3. **Muster erkennen.** Feste Regeln suchen, was einen Brief ausmacht: Briefkopf, Anschriftenfeld, Datum, Steuerjahr, Aktenzeichen. Ein verlesener Buchstabe im Familiennamen bringt sie nicht aus der Ruhe.
-4. **Nachfragen.** Ist etwas unklar, darf Mistral mitraten, ein Sprachmodell, das ebenfalls nur auf dem eigenen Rechner läuft. Wer es nicht installiert hat, bekommt ein paar Blätter mehr unter „Zu klären“.
+4. **Nachfragen.** Ist etwas unklar, darf Mistral mitraten, ein Sprachmodell, das ebenfalls nur auf dem eigenen Rechner läuft. Seit 0.8 stimmen auf Wunsch auch Qwen und Granite mit ab. Wer es nicht installiert hat, bekommt ein paar Blätter mehr unter „Zu klären“.
 5. **Merken.** Wird ein Absender einmal berichtigt, erkennt Papierkontor ihn beim nächsten Brief wieder. Auch ähnliche Papiere richten sich danach. Gelernt wird aus den Berichtigungen, die neuronalen Netze selbst bleiben, wie sie sind.
 
 Ein Stück echte Kryptografie steckt trotzdem drin: Jede Datei bekommt einen Fingerabdruck (SHA-256). Daran merkt das Programm, ob richtig gespeichert wurde und ob dieselbe Datei schon da ist.
@@ -177,7 +238,7 @@ Die Ordner sind nicht verschlüsselt. Dagegen hilft die Laufwerkverschlüsselung
 
 ## Ehrlich gesagt
 
-Das ist eine frühe Fassung. Inzwischen hat sie bei mir knapp 1.900 eigene Papiere sortiert. Dabei lag zuerst vieles falsch, und ich habe es ihr einzeln unter die Nase gehalten. In der neuen Ordnung sind bei der Probe an einer Kopie noch rund 200 Papiere offen. Wie gut Mistral mit dem neuen Auftrag bei mir trifft, haben wir noch nicht gemessen. Das Durchsuchen des ganzen Rechners ist bisher nur an erfundenen Ordnern geprüft. Scannen und Ablegen klappen an unserem Brother im Betrieb. Ausgerechnet der erste Stapel bekam den Ordnernamen „EEE . Se“, weil das Programm Flecken für eine Firma hielt. Das ist behoben, aber der nächste Fleck kommt bestimmt.
+Das ist eine frühe Fassung. Inzwischen hat sie bei mir knapp 2.000 eigene Papiere sortiert. Dabei lag zuerst vieles falsch, und ich habe es ihr einzeln unter die Nase gehalten. Ein erster kleiner Vergleich mit sechs Blättern zeigt, warum wir abstimmen lassen: Mistral lag viermal von sechs richtig, Qwen und IBM je zweimal von fünf. Bei IBM haben wir danach einen Fehler behoben. Sechs Blätter sind allerdings viel zu wenig für ein Urteil. Richterin Gemma hat an echten Papieren noch gar nicht gearbeitet. Das Durchsuchen des ganzen Rechners ist bisher nur an erfundenen Ordnern geprüft. Scannen und Ablegen klappen an unserem Brother im Betrieb. Ausgerechnet der erste Stapel bekam den Ordnernamen „EEE . Se“, weil das Programm Flecken für eine Firma hielt. Das ist behoben, aber der nächste Fleck kommt bestimmt.
 
 Darum gilt: Das Papier noch nicht wegwerfen und ab und zu nachsehen. Urkunden und unterschriebene Verträge gehören sowieso im Original aufgehoben. Auf dem Mac ist die Fassung gebaut, aber noch nicht im Alltag erprobt.
 
@@ -193,7 +254,7 @@ npm test
 npm start
 ```
 
-Wer Fotos nach Themen sortieren lassen will, holt einmal das Bildmodell dazu (rund 95 MB): `node tools/modell-holen.cjs`. Für Mistral braucht es [Ollama](https://ollama.com) auf demselben Rechner. Beides ist freiwillig.
+Wer Fotos nach Themen sortieren lassen will, holt einmal das Bildmodell dazu (rund 95 MB): `node tools/modell-holen.cjs`. Für die vier KIs braucht es [Ollama](https://ollama.com) auf demselben Rechner. Jede lässt sich einzeln dazunehmen oder weglassen. Beides ist freiwillig.
 
 ## Dank
 

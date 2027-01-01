@@ -1,6 +1,6 @@
 {
   "name": "papierkontor",
-  "version": "0.6.2",
+  "version": "0.8.0",
   "description": "Papierkontor – Papier rein, Ordnung raus. Alles auf dem eigenen Rechner.",
   "main": "src/main/main.js",
   "license": "Apache-2.0",

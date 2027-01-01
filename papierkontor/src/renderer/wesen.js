@@ -6,7 +6,9 @@ export const B = 460, H = 400, MX = 230, MY = 262;      // Zeichenfläche und Ma
 const hex = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16)), misch = (a, b, w) => { const x = hex(a), y = hex(b); return `rgb(${x.map((v, i) => Math.round(v + (y[i] - v) * w)).join()})`; };
 export const ARTEN = {
   monster: { h: 268, dh: 12, s: 48, l: 9, lang: 1, haut: '#1b0c30', lid: '#4a2580', braue: '#2a1249', horn: ['#6d5320', '#d9b765', '#fff0c4', '#a37d33'], iris: ['#fff3b8', '#f2b92e', '#a35a08', '#3a1c02'], kralle: ['#f3dda0', '#8e6c2a'], glut: '210,150,255' },
-  professor: { h: 118, dh: 26, s: 42, l: 7, lang: 1.75, haut: '#0c2110', lid: '#2c5e2a', braue: '#e8eadb', horn: ['#1d1b16', '#4a4538', '#8f8874', '#26231c'], iris: ['#fff0c0', '#e9a03a', '#9c3a10', '#2c0a02'], kralle: ['#d8d2bd', '#5d5747'], glut: '255,170,70', professor: true }
+  professor: { h: 118, dh: 26, s: 42, l: 7, lang: 1.75, haut: '#0c2110', lid: '#2c5e2a', braue: '#e8eadb', horn: ['#1d1b16', '#4a4538', '#8f8874', '#26231c'], iris: ['#fff0c0', '#e9a03a', '#9c3a10', '#2c0a02'], kralle: ['#d8d2bd', '#5d5747'], glut: '255,170,70', professor: true },
+  /* Richterin Gemma: warmes, langes Fell wie bei einem Hütehund */
+  richterin: { h: 20, dh: 16, s: 44, l: 13, lang: 1.3, haut: '#2a1407', lid: '#8a5a34', braue: '#4a2710', horn: ['#6d5320', '#d9b765', '#fff0c4', '#a37d33'], iris: ['#e8fff2', '#63c79a', '#1f6b4c', '#062418'], kralle: ['#f3dda0', '#8e6c2a'], glut: '255,200,140' }
 };
 const rand = w => { const r = 1 + .035 * Math.sin(w * 3) + .02 * Math.sin(w * 7 + 1); return [MX + Math.cos(w) * 168 * r, 214 + Math.sin(w) * (Math.sin(w) > 0 ? 158 : 150) * r]; };
 function fellBild(F, d) {

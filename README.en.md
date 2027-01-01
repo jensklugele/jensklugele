@@ -176,7 +176,13 @@ Cupboards and basements may soon look suspiciously empty.
 
 **As of 31 December 2026, version 0.6.2:** the program now has staff. A purple paper monster eats whole folders and visibly reads its book while working. For the hard cases there is Professor Wirrwarr: he reads everything first, touches nothing and presents a plan. Mistral helps on your own computer and has to show which words in the letter led to its answer.
 
-<a href="papierkontor/README.en.md#new-in-06-two-characters-who-take-care-of-it"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/papierkontor-professor-en.jpg"><img src="bilder/papierkontor-professor-en.webp" alt="Professor Wirrwarr, a green furry creature with a monocle and a red bow tie, opens a book and reads it line by line" width="100%"></picture></a>
+<a href="papierkontor/README.en.md#since-06-two-characters-who-take-care-of-it"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/papierkontor-professor-en.jpg"><img src="bilder/papierkontor-professor-en.webp" alt="Professor Wirrwarr, a green furry creature with a monocle and a red bow tie, opens a book and reads it line by line" width="100%"></picture></a>
+
+**As of 1 January 2027, version 0.8.0:** Papierkontor is now a democracy. At night three AIs read the same sheet and vote: Monsieur Mistral, Master Qwen and Sheriff Granite. If each says something different, Judge Gemma decides. Still, nothing moves until a human says yes. Everything runs on your own computer. The paper has been eaten and should stay that way.
+
+<a href="papierkontor/README.en.md#new-in-08-four-heads-one-filing-system"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/papierkontor-demokratie-en.jpg"><img src="bilder/papierkontor-demokratie-en.webp" alt="Film: the paper monster eats a stack, three AIs vote, Judge Gemma decides, a human says yes, and the folders grow" width="100%"></picture></a>
+
+**[The whole story, and what it costs in time and electricity →](papierkontor/README.en.md#new-in-08-four-heads-one-filing-system)**
 
 **[To Papierkontor: description and source code →](papierkontor/README.en.md)**
 

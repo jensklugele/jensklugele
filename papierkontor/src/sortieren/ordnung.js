@@ -1,8 +1,9 @@
 'use strict';
+const { istVorgang } = require('./sauber');
 /* Papierkontor – die Ordnung. Sechs Hauptordner, höchstens vier Ordner tief, danach kommt das Papier.
    erkennen.js liest, wer, was und wann. Hier wird entschieden, worum es geht: Ein Kaufvertrag für ein Auto liegt beim Auto, einer für eine Wohnung bei der Wohnung. */
-const OBJ = require('./objekte');
-const HAUPT = { arbeit: '1 ', firma: '2 Firma', jahr: '3 Jahresabschluss', wohnung: '4 Eigene Wohnungen', privat: '5 Privat', klaeren: '6 Zu klären' };
+const OBJ = require('./objekte'), AN = require('./anbieter');
+const HAUPT = { arbeit: '1 ', firma: '2 Firma', jahr: '3 Jahresabschluss', wohnung: '4 Eigene Wohnungen', privat: '5 Privat', klaeren: '6 Zu klären', bilder: '7 Bilder' };
 /* Welt, Ordner, woran erkannt, Wort im Dateinamen, wie lange aufheben. Die erste Regel, die passt, gewinnt. */
 const REGELN = [
   ["f","Fahrzeuge","^(?=[^]*(kaufvertrag|versicherung|gutachten|bußgeld|schaden))(?=[^]*(pkw|kfz|kraftfahrzeug|fahrzeug|fahrgestell|transporter|motorrad|wohnwagen|kennzeichen))","Fahrzeug","6 Jahre nach Abgabe"],
@@ -15,6 +16,7 @@ const REGELN = [
   ["p","Ämter","familienkasse|kindergeld|elterngeld|jobcenter|bürgeramt|bafög","Amt","bis 4 Jahre nach Ende der Leistung"],
   ["h","Schlüsselprotokolle","schlüssel[- ]?(protokoll|übergabe|quittung|rückgabe|liste)|empfang von .*schlüssel","Schlüssel","bis 3 Jahre nach Ende der Betreuung"],
   ["h","Wohnungsübergaben","(wohnungs|zimmer|laden)?übergabe-?\\s?protokoll|abnahme-?\\s?protokoll|wohnungsabnahme|wohnungsübergabe","Übergabe","bis 3 Jahre nach Ende der Betreuung"],
+  ["h","Protokolle","zustell(ungs)?-?\\s?protokoll|(begehungs|besichtigungs|ortstermin)\\p{L}*-?\\s?protokoll|protokoll über","Protokoll","bis 3 Jahre nach Ende der Betreuung, Zustellnachweise bis der Fall erledigt ist"],
   ["h","Winterdienst","winterdienst|streuplan|räum- und streu","Winterdienst","Vertrag 6 Jahre; Nachweise 6 Jahre, bei Unfall bis alles erledigt ist"],
   ["h","Zähler","zählerstand|ablesung|zählerwechsel|zählerfoto|wärmemengenzähler","Zähler","6 Jahre"],
   ["h","Schäden","wasserschaden|schimmel|einbruch|sturmschaden|schadensmeldung|trocknung|havarie|mängelanzeige|mängelliste|gutachten","Schaden","bis 3 Jahre nach Abschluss des Falls"],
@@ -22,7 +24,7 @@ const REGELN = [
   ["h","Angebote","angebot|kostenvoranschlag","Angebot","6 Jahre"],
   ["h","Verträge","hausmeistervertrag|vertrag|nachtrag|leistungsverzeichnis|preisanpassung|kündigung|verwalterwechsel|vollmacht","Vertrag","6 Jahre nach Vertragsende"],
   ["h","Aufträge","auftrag|arbeitsnachweis|stundenzettel|reinigungsplan|kontrollgang|gartenpflege|sperrmüll|kaputt|holen|reparieren|erledigen","Auftrag","6 Jahre"],
-  ["h","Schreiben","aushang|hausordnung|beschwerde|zustellprotokoll|betreff|sehr geehrte|hallo","Schreiben","6 Jahre"],
+  ["h","Schreiben","aushang|hausordnung|beschwerde|betreff|sehr geehrte|hallo","Schreiben","6 Jahre"],
   ["w","Kauf und Grundbuch","kaufvertrag|grundbuch|notar|teilungserklärung|escritura|nota simple","Kaufvertrag","dauerhaft"],
   ["w","Mieter","kündigung[^\\n]{0,20}wohnung|kündige ich|mietvertrag|kaution|mieterhöhung|mietrückstand|untermiet|übergabe","Mietvertrag","3 Jahre nach Auszug und Abrechnung"],
   ["w","Strom, Wasser und Zähler","zählerstand|stromvertrag|stromliefer|contrato de (luz|agua|suministro)|wasservertrag|gasvertrag","Zähler","3 Jahre nach Vertragsende"],
@@ -58,7 +60,7 @@ function regelFuer(welt, text, altname = '') { const alt = String(altname || '')
 
 /* ---- Vorgangsnummern: Post zum selben Vorgang gehört zusammen ---- */
 const NR = /(?:aktenzeichen|geschäftszeichen|vorgangs-?\s?(?:nummer|nr\.?)|kassenzeichen|schaden-?\s?(?:nummer|nr\.?)|mein zeichen|unser zeichen|(?<!\p{L})az\.?)\s*[:.]?\s*([A-Z0-9][A-Z0-9\-/. ]{2,26}[A-Z0-9])/iu;
-const vorgangVon = (t) => { const sn = schadenVon(t); if (sn) return sn; const m = NR.exec(String(t || '').slice(0, 5000)); if (!m) return null; const x = m[1].split(/\s{2,}|\n|,/)[0].replace(/\s+(vom|bitte|datum|tel|ihr|seite)\b.*$/i, '').trim().toUpperCase(); return (x.match(/\d/g) || []).length >= 3 && x.length <= 26 ? x : null; };
+const vorgangVon = (t) => { const sn = schadenVon(t); if (sn) return sn; const m = NR.exec(String(t || '').slice(0, 5000)); if (!m) return null; const x = m[1].split(/\s{2,}|\n|,/)[0].replace(/\s+(vom|bitte|datum|tel|ihr|seite)\b.*$/i, '').trim().toUpperCase(); return (x.match(/\d/g) || []).length >= 3 && x.length <= 26 && istVorgang(x) ? x : null; };
 
 /* ---- Versicherungen: je Gesellschaft ein Ordner, darin je Schadenfall einer ---- */
 const GESELLSCHAFT = /(?<!\p{L})(allianz|huk[- ]?coburg|ergo|axa|r\s?\+\s?v|generali|gothaer|signal iduna|debeka|devk|lvm|provinzial|zurich|württembergische|barmenia|vhv|hdi|nürnberger|continentale|concordia|helvetia|cosmos(?:direkt)?|roland|arag|advocard|mapfre)(?!\p{L})/iu;
@@ -71,9 +73,9 @@ const tagPlus = (d, n) => { const x = new Date(d + 'T12:00:00Z'); x.setUTCDate(x
 /* Ein Monat ab Briefdatum. Der Brief kam später an, die echte Frist endet also nicht früher. */
 const monatPlus = (d, n = 1) => { const [j, m, t] = d.split('-').map(Number), e = new Date(Date.UTC(j, m - 1 + n + 1, 0)).getUTCDate(); return new Date(Date.UTC(j, m - 1 + n, Math.min(t, e))).toISOString().slice(0, 10); };
 function fristenVon(t, datum, daten) {
-  const s = String(t || '').split('\f').slice(0, 3).join('\n').slice(0, 9000), F = [], zu = (bis, was, art) => { if (bis && (!datum || bis >= datum) && !F.some(x => x.bis === bis)) F.push({ bis, was, art }); };
+  const s = String(t || '').split('\f').slice(0, 3).join('\n').slice(0, 9000)/* „51. Januar“ gibt es nicht, da hat der Scanner eine 3 verlesen */.replace(/(?<!\d)5(?=[01]\.\s*(?:januar|februar|märz|april|mai|juni|juli|august|september|oktober|november|dezember))/gi, '3'), F = [], zu = (bis, was, art) => { if (bis && (!datum || bis >= datum) && !F.some(x => x.bis === bis)) F.push({ bis, was, art }); };
   if (datum) { const m = /(widerspruch|einspruch|klage)[^]{0,120}?(?:innerhalb|binnen)\s+(?:von\s+)?(eines monats|einem monat|zwei wochen|14 tagen|zwei monaten)/i.exec(s) || /(?:innerhalb|binnen)\s+(?:von\s+)?(eines monats|einem monat|zwei wochen|14 tagen|zwei monaten)[^]{0,160}?(widerspruch|einspruch|klage)/i.exec(s); if (m) { const w = /spruch|klage/i.test(m[1]) ? m[1] : m[2], z = /spruch|klage/i.test(m[1]) ? m[2] : m[1]; zu(/woche|14/i.test(z) ? tagPlus(datum, 14) : monatPlus(datum, /zwei mon/i.test(z) ? 2 : 1), w[0].toUpperCase() + w.slice(1).toLowerCase() + ' möglich', 'berechnet'); } }
-  for (const x of daten(s)) { const vor = s.slice(Math.max(0, x.i - 90), x.i).replace(/\s+/g, ' '); if (!/\b(bis|spätestens|zum|fällig(?:keit)?(?: am)?)\W*(?:zum|am|den)?\W*$/i.test(vor)) continue; const m = /(zahl|überweis|begleich|fällig)/i.test(vor) ? 'Zahlen' : /(einreich|vorleg|zusend|übersend|nachreich|rückmeld|antwort|mitteil|äußer|stellung)/i.test(vor + s.slice(x.i, x.i + 70)) ? 'Antworten' : /(kündig)/i.test(vor) ? 'Kündigen' : null; if (m) zu(x.d, m, 'gelesen'); }
+  for (const x of daten(s)) { const vor = s.slice(Math.max(0, x.i - 90), x.i).replace(/\s+/g, ' '); if (!/\b(bis|spätestens|zum|fällig(?:keit)?(?: am)?)\W*(?:zum|am|den)?\W*$/i.test(vor)) continue; const m = /(zahl|überweis|begleich|fällig)/i.test(vor) || /(betrag|€)/i.test(vor) && /\bzu (be)?zahlen(?!\p{L})|zu überweisen(?!\p{L})/iu.test(s.slice(x.i, x.i + 170)) ? 'Zahlen' : /(einreich|vorleg|zusend|übersend|nachreich|rückmeld|antwort|mitteil|äußer|stellung)/i.test(vor + s.slice(x.i, x.i + 70)) ? 'Antworten' : /(kündig)/i.test(vor) ? 'Kündigen' : null; if (m) zu(x.d, m, 'gelesen'); }
   return F.sort((a, b) => a.bis.localeCompare(b.bis)).slice(0, 3);
 }
 
@@ -86,11 +88,13 @@ const SPANIEN = /\b(torrevieja|alicante|orihuela|comunidad de propietarios|comun
 const verwaltetVon = (w, t, absender) => { const V = w.verwaltung; if (!V) return false; const s = (String(absender || '') + '\n' + String(t || '').slice(0, 5000)).toLowerCase(); return [V.name, ...(V.woran || [])].filter(x => x && x.length > 3).some(x => s.includes(x.toLowerCase())); };
 const BELEGT = /wohnungseigent|eigentümergemeinschaft|eigentümerversammlung|(?<!\p{L})weg(?!\p{L})|hausgeld|sondereigentum|grundbuch|kaufvertrag|teilungserkl|grundsteuer|mietvertrag|kaltmiete|miteigentum/iu;
 function wohnungFinden(e, t, wohnungen = {}, eigen = []) {
-  const W = Object.entries(wohnungen); if (!W.length) return null; const s = String(t || '').split('\f').slice(0, 3).join('\n').slice(0, 9000), A = new Set(OBJ.adressen(s + '\n' + (e.altname || '') + '\n' + String(e.vonOrdner || '').replace(/\//g, '\n')).map(a => a.k)), nr = new Set([...s.matchAll(EINHEIT)].map(m => m[1].toUpperCase().replace(/\s/g, '')));
+  const W = Object.entries(wohnungen); if (!W.length) return null; const s = String(t || '').split('\f').slice(0, 3).join('\n').slice(0, 9000), A = new Set(OBJ.adressen(s + '\n' + (e.altname || '') + '\n' + String(e.vonOrdner || '').replace(/\//g, '\n')).map(a => a.k)), nr = new Set([...s.matchAll(EINHEIT), ...s.matchAll(/nummer\s*:?\s*0*(\d{1,3})\.\d\d(?!\d)/giu)].map(m => m[1].toUpperCase().replace(/\s/g, '')));
   /* Die eigene Postanschrift steht auf jedem Brief. Um die Wohnung selbst geht es erst, wenn der Brief davon redet oder von der Hausverwaltung kommt. */
   const hier = W.filter(([, w]) => w.k && [...A].some(k => OBJ.istEigen(k, [w.k])) && ((!w.bei && !OBJ.istEigen(w.k, eigen)) || BELEGT.test(s) || (w.bei && (e.person === w.bei || String(t).includes(w.bei)) && /eigenbedarf|mietkaution|mieter|betriebskosten|bk-abrechnung|eigentümerin/i.test(s)) || verwaltetVon(w, '', e.absender)));
   /* Erst die Wohnungsnummer, dann ein eigenes Kennwort wie der Name des Verkäufers, dann das Haus im Ganzen */
   const g = hier.filter(([, w]) => w.einheit && nr.has(String(w.einheit).toUpperCase())); if (g.length === 1 || (g.length > 1 && g.every(([, w]) => w.name === g[0][1].name && !/hausgeld|versammlung/i.test(s)))) return g[0][0];
+  /* Ort ohne „Straße“ im Namen: Dann trennt die Wohnungsnummer auf der Abrechnung */
+  { const wo0 = (s + ' ' + (e.altname || '')).toLowerCase(), O = W.filter(([, w]) => !w.k && w.land !== 'ES' && w.einheit && nr.has(String(w.einheit)) && (w.woran || []).some(x => x.length > 5 && wo0.includes(x.toLowerCase().replace(/ \d+$/, '')))); if (O.length === 1 && BELEGT.test(s + ' weg ')) return O[0][0]; }
   const wo = (s + '\n' + (e.altname || '') + '\n' + (e.vonOrdner || '')).replace(/_/g, ' ').toLowerCase(), wort = W.filter(([, w]) => (w.woran || []).some(x => x.length > 5 && wo.includes(x.toLowerCase()))), genau = wort.filter(([, w]) => w.woran.some(x => /\d$/.test(x) && wo.includes(x.toLowerCase()))), w1 = genau.length === 1 ? genau : wort.length > 1 ? wort.filter(([, w]) => w.einheit) : wort; if (w1.length === 1 && (!w1[0][1].bei || String(t).includes(w1[0][1].bei.split(' ')[0])) && (w1[0][1].bei || w1[0][1].land === 'ES' || BELEGT.test(s) || /abfall|gebührenbescheid|grundsteuer|mieter/i.test(s))) return w1[0][0];
   if (hier.length) return (hier.find(([, w]) => !w.einheit) || (hier.length === 1 ? hier[0] : null) || [null])[0];
   const es = W.filter(([, w]) => w.land === 'ES'), sp = (s.match(new RegExp(SPANIEN.source, 'gi')) || []).length; if (es.length && (sp >= 2 || /spanien|alicante|costa blanca|torrevieja|málaga|mallorca/i.test((e.vonOrdner || '') + ' ' + (e.altname || '')) || es.some(([, w]) => verwaltetVon(w, t, e.absender)))) return es[0][0];
@@ -142,6 +146,9 @@ const SPANISCH = [
   ['Telefon und Internet', /movistar|vodafone|orange|m[oó]vil|fibra|internet|telef[oó]nica/i], ['Versicherung', /seguros?\b|p[oó]liza|mapfre|siniestro/i], ['Kauf und Grundbuch', /escritura|nota simple|registro de la propiedad|compraventa|notar[ií]a|kaufvertrag|\bnotar/i],
   ['Hausverwaltung', /comunidad|\bjunta\b|\bacta\b|derrama|administrador|eigentümerversammlung/i], ['Bank', /\bbanco\b|caixa|sabadell|santander|bbva|transferencia|extracto/i], ['Handwerker und Rechnungen', /factura|recibo|presupuesto|rechnung|angebot|quittung/i]];
 function spanien(w, e, t, s) {
+  if (/^[^]{0,160}(«|\b)\s*escritura de\s/i.test(String(t).trim()) || /^[^]{0,160}nota simple informativa/i.test(String(t).trim())) { const x = (w.stellen || []).find(y => y.art === 'Kauf und Grundbuch'); return x ? sauber(x.ordner || x.name, 60) : 'Kauf und Grundbuch'; }
+  /* Die Erklärung selbst gehört zu den Steuern, auch wenn die Kanzlei sie eingereicht hat. Nur ihre Rechnung gehört zur Kanzlei. */
+  if (/modelo\s*(210|600|650|651)|impuesto sobre (la renta de no|sucesiones|transmisiones)/i.test(String(t).slice(0, 2500)) && !/factura|honorarios|minuta/i.test(String(t).slice(0, 1500))) { const x = (w.stellen || []).find(y => y.art === 'Steuern und Ämter'); return x ? sauber(x.ordner || x.name, 60) : 'Steuern und Ämter'; }
   const hv = 'Hausverwaltung' + (w.verwaltung ? ' ' + sauber(w.verwaltung.name, 45) : ''), hat = (L, x) => L.some(y => y && y.length > 3 && x.includes(y.toLowerCase())), oben = s.toLowerCase(), st = (w.stellen || []).find(x => hat([x.name, ...(x.woran || [])], oben)) || (w.stellen || []).find(x => hat(x.woran || [], String(t).slice(0, 2500).toLowerCase()));
   if (st) return sauber(st.ordner || st.name, 60); const nenn = (o) => { if (o === 'Hausverwaltung') return hv; const x = (w.stellen || []).find(y => y.art === o); return x ? sauber(x.ordner || x.name, 60) : o; };
   const r = SPANISCH.find(([o, re]) => o !== 'Handwerker und Rechnungen' && o !== 'Bank' && re.test(s)); if (r && !(r[0] !== 'Hausverwaltung' && verwaltetVon(w, '', e.absender))) return nenn(r[0]); if (verwaltetVon(w, t, e.absender)) return hv; const q = SPANISCH.find(([, re]) => re.test(s)); return q ? nenn(q[0]) : e.thema && /^Spanien: /.test(e.thema) ? nenn(e.thema.slice(9)) : 'Schreiben';
@@ -149,30 +156,39 @@ function spanien(w, e, t, s) {
 /* Jedes Amt hat seinen eigenen Ordner, die Bescheide darin noch einmal für sich. Bekannte Ämter mit Telefon oder Steuernummer stehen in der eigenen Liste. */
 const AEMTER = [
   [/gewerbesteuer/i, (t) => { const m = /(?<!\p{L})([Ss]tadt|[Gg]emeinde)\s+([A-ZÄÖÜ]\p{L}+)/u.exec(t); return m ? `Stadt ${m[2]} Gewerbesteuer` : 'Gewerbesteuer'; }],
-  [/finanzamt|fin\.?-?amt/i, (t) => { const m = /finanzamt\s+([A-ZÄÖÜ]\p{L}{2,})(?:\s+(IV|III|II|I|[1-4l|])(?![\p{L}\d]))?/iu.exec(t), z = { I: '1', II: '2', III: '3', IV: '4', l: '1', '|': '1' }; return m && !/^(leipziger|zur|und|mitteilung|herr|frau|bei|die|der|das|für|vor)$/i.test(m[1]) ? `Finanzamt ${m[1][0].toUpperCase() + m[1].slice(1).toLowerCase()}${m[2] ? ' ' + (z[m[2]] || m[2]) : ''}` : 'Finanzamt'; }],
+  [/finanzamt|fin\.?-?amt/i, (t) => { const m = /finanzamt[ \t]+([A-ZÄÖÜ]\p{L}{2,})(?:\s+(IV|III|II|I|[1-4l|])(?![\p{L}\d]))?/iu.exec(t), z = { I: '1', II: '2', III: '3', IV: '4', l: '1', '|': '1' }; return m && !/^(leipziger|zur|und|mitteilung|herr|frau|bei|die|der|das|für|vor)$/i.test(m[1]) ? `Finanzamt ${m[1][0].toUpperCase() + m[1].slice(1).toLowerCase()}${m[2] ? ' ' + (z[m[2]] || m[2]) : ''}` : 'Finanzamt'; }],
   [/rentenversicherung|betriebsprüfung nach § ?28p/i, () => 'Deutsche Rentenversicherung'], [/berufsgenossenschaft|\bbg bau\b|verwaltungs-bg/i, () => 'Berufsgenossenschaft'], [/handwerkskammer/i, () => 'Handwerkskammer'], [/industrie- und handelskammer|\bihk\b/i, () => 'IHK'],
   [/agentur für arbeit|jobcenter/i, () => 'Agentur für Arbeit'], [/minijob-?zentrale|knappschaft/i, () => 'Minijob-Zentrale'], [/ordnungsamt|bußgeld|ordnungswidrigkeit|verwarnungsgeld/i, () => 'Ordnungsamt und Bußgeld'], [/gewerbe-?\s?(an|um|ab)meldung|gewerbeamt/i, () => 'Gewerbeamt'], [/zollamt|hauptzollamt/i, () => 'Zoll']];
 function amtOrdner(e, t, aemter = []) {
   const kopf = [betreffVon(t), kopfVon(t), String(t).slice(0, 700), e.betreff, e.absender].join('\n'), klein = String(t).slice(0, 4000).toLowerCase().replace(/[\s\/-]+/g, ' '), art = e.art === 'Bescheid' ? ['Bescheide'] : [];
   if (/sparkasse|\bbank\b|volksbank|leasing|tilgungsplan/i.test((e.absender || '') + ' ' + (e.betreff || ''))) return null; const f = AEMTER.find(([re]) => re.test(kopf)), roh = f ? f[1](kopf) : null; for (const a of aemter) if (a.name && (roh ? roh.split(' ')[0] === a.name.split(' ')[0] && !/Gewerbesteuer/.test(roh) : AMT.test(e.absender || '')) && (a.woran || []).some(w => (roh || /\d{3}/.test(w)) && klein.includes(String(w).toLowerCase().replace(/[\s\/-]+/g, ' ')))) return [sauber(a.name, 60), ...art];
+  /* Nur „Finanzamt“ ohne Ort: Kennt die eigene Liste genau eins, ist es das */
+  if (roh === 'Finanzamt') { const F = aemter.filter(a => /^finanzamt/i.test(a.name || '')); if (F.length === 1) return [sauber(F[0].name, 60), ...art]; }
   return roh ? [sauber(roh, 60), ...art] : null;
 }
 /* Hat das Sprachmodell oder ein Mensch das Thema bestimmt, steht der Ordner damit fest */
 function festerPlatz(e, { wohnungen = {}, aemter = [], text = '' } = {}) {
   const i = e.themaFest.indexOf(': '), w = e.themaFest.slice(0, i), o = e.themaFest.slice(i + 2), W = e.wohnungK && wohnungen[e.wohnungK], jahr = e.datum && e.datum.slice(0, 4);
-  if (w === 'Betrieb') return [HAUPT.arbeit + sauber(e.betrieb || 'Aufträge'), o, e.objekt ? sauber(e.objekt) : 'Ohne Haus']; if (w === 'Firma') return o === 'Rechnung oder Beleg' ? null : [HAUPT.firma, ...(['Finanzamt', 'Gewerbesteuer', 'Rentenversicherung', 'Ämter und Kammern'].includes(o) ? amtOrdner(e, text, aemter) || [o === 'Rentenversicherung' ? 'Deutsche Rentenversicherung' : o] : [o])];
+  if (o === 'Garagen') return [...(w === 'Firma' ? [HAUPT.firma] : [HAUPT.privat, sauber(e.person || 'Familie')]), o, ...(e.lage ? [sauber(e.lage, 70)] : [])];
+  if (w === 'Betrieb') return [HAUPT.arbeit + sauber(e.betrieb || 'Aufträge'), o, e.objekt ? sauber(e.objekt) : 'Ohne Haus']; if (w === 'Firma' && o === 'Kontoauszüge') return e.datum ? [HAUPT.firma, 'Buchhaltung ' + jahr, MONAT[Number(e.datum.slice(5, 7)) - 1], 'Kontoauszüge'] : [HAUPT.firma, 'Kontoauszüge']; if (w === 'Firma') return o === 'Rechnung oder Beleg' ? null : [HAUPT.firma, ...(['Finanzamt', 'Gewerbesteuer', 'Rentenversicherung', 'Ämter und Kammern'].includes(o) ? amtOrdner(e, text, aemter) || [o === 'Rentenversicherung' ? 'Deutsche Rentenversicherung' : o] : [o])];
   if (w === 'Eigene Wohnung' && W) return [HAUPT.wohnung, wohnungName(W), o === 'Hausverwaltung' && W.verwaltung ? 'Hausverwaltung ' + sauber(W.verwaltung.name, 45) : o];
   if (w === 'Spanien' && W) { const st = (W.stellen || []).find(x => x.art === o); return [HAUPT.wohnung, wohnungName(W), st ? sauber(st.ordner || st.name, 60) : o === 'Hausverwaltung' && W.verwaltung ? 'Hausverwaltung ' + sauber(W.verwaltung.name, 45) : o]; }
-  if (w === 'Privat') { if (o === 'Einkauf und Reisen') return null; const p = [HAUPT.privat, sauber(e.person || 'Familie')]; if (o === 'Bank' && jahr && e.art === 'Kontoauszug') return [...p, 'Bank', 'Kontoauszüge ' + jahr]; if (o === 'Steuern' && e.steuerjahr) return [HAUPT.jahr, String(e.steuerjahr), 'Privat', 'Finanzamt']; return [...p, o]; } return null;
+  if (w === 'Privat') { if (o === 'Einkauf und Reisen') return null; const p = [HAUPT.privat, sauber(e.person || 'Familie')]; if (o === 'Kontoauszüge' || (o === 'Bank' && jahr && e.art === 'Kontoauszug')) return [...p, 'Bank', jahr ? 'Kontoauszüge ' + jahr : 'Kontoauszüge']; if (o === 'Steuern' && e.steuerjahr) return [HAUPT.jahr, String(e.steuerjahr), 'Privat', 'Finanzamt']; return [...p, o]; } return null;
 }
 /* → { ordner: [...], wort } ; ctx: { wohnungen: {k: {...}}, kunden } */
-function platz(e, t, { wohnungen = {}, kunden = {}, aemter = [] } = {}) {
+/* Ein Anbieter, ein Ordner, darin die Jahre. Was in die Steuererklärung gehört, bleibt beim Steuerjahr. */
+function anbieterPlatz(e, t, anbieter) {
+  const a = !(e.welt === 'Privat' && e.abschluss && e.steuerjahr) && e.welt && AN.anbieterVon(e, t, anbieter); if (!a) return null; const j = e.datum ? [e.datum.slice(0, 4)] : [], o = String(a.ordner || a.name).split('/').map(x => sauber(x, 60)).filter(Boolean);
+  return e.welt === 'Privat' ? [HAUPT.privat, sauber(a.person || e.person || 'Familie'), ...o, ...j] : [HAUPT.firma, ...o, ...j];
+}
+function platz(e, t, { wohnungen = {}, kunden = {}, aemter = [], anbieter = [] } = {}) {
   const alt = e.altname || '', privat = e.welt !== 'Geschäftlich', wer = sauber(e.person || 'Familie'), jahr = e.datum ? e.datum.slice(0, 4) : null, auto = /\b(pkw|kfz|kraftfahrzeug|fahrzeug|fahrgestell\w*|transporter|motorrad|hauptuntersuchung|fahrzeugschein|zulassungsbescheinigung)/i.test([betreffVon(t), kopfVon(t), alt].join('\n')) || /\b(dacia|caddy|mercedes|volkswagen|vw|opel|ford|renault|skoda|audi|bmw|toyota)\b/i.test(alt + ' ' + String(e.vonOrdner || '').split('/').pop());
   /* Spanien hat seinen eigenen Bereich: Hausverwaltung, Strom, Steuern und Rechnungen liegen dort zusammen */
   const mein = privat && e.wohnungK && wohnungen[e.wohnungK];
   /* Die Wohnung eines erwachsenen Kindes liegt beim Kind und nicht bei den eigenen */
   if (mein && mein.bei) { const r = regelFuer('w', t, alt); return [HAUPT.privat, sauber(mein.bei), 'Eigentumswohnung ' + sauber(mein.name.split(',')[0], 40), verwaltetVon(mein, t, e.absender) || (r && r.o === 'Hausgeld und Versammlung') ? 'Hausverwaltung' : r ? r.o : 'Schreiben']; }
   if (e.themaFest) return festerPlatz(e, { wohnungen, aemter, text: t }) || [HAUPT.klaeren];
+  { const p = anbieterPlatz(e, t, anbieter); if (p) return p; }
   if (mein && mein.land === 'ES') return [HAUPT.wohnung, wohnungName(mein), spanien(mein, e, t, [betreffVon(t), kopfVon(t), alt, e.absender].join('\n'))];
   /* Abmahnung und Kündigung sind kein Vertrag, auch wenn der Ordner vorher so hieß */
   if (e.bereich === 'Objekte' && !e.bereichFest && e.art !== 'Vertrag' && !/aushang/i.test(alt + t.slice(0, 200)) && /(^|\n)\s*(betreff|betrifft|betr\.?)?\s*:?\s*[^\n]{0,30}(abmahnung|kündigung)/i.test(t.slice(0, 900)) && /sehr geehrte|hiermit|hallo/i.test(t.slice(0, 2500)) && !['Rechnung', 'Quittung'].includes(e.art)) { e.fachFest = 'Kündigungen'; e.dienst = null; }
@@ -218,4 +234,4 @@ function archiviert(a, heute, gekuendigt) {
   if (/\/(Verträge|Andere Verträge|Kauf und Grundbuch|Mieter|Versicherungen|Versicherung|Ausweise und Urkunden|Vorsorge und Erbe|Rente|Fahrzeuge|Auto|Personal|Bank und Kredite|Schlüsselprotokolle|Schule und Arbeit|Erinnerungen|Geräte und Werkstatt)(\/|$)/.test(p) && !/\/Lohn \d{4}/.test(p)) return !!(a.objektK && gekuendigt && gekuendigt.get(a.objektK) > (a.datum || ''));
   if (/Kontoauszüge (\d{4})|\/Lohn (\d{4})/.test(p)) return Number((/(?:Kontoauszüge|Lohn) (\d{4})/.exec(p) || [])[1]) < j - 1; return !!a.datum && Number(a.datum.slice(0, 4)) < j - 2;
 }
-module.exports = { amtOrdner, festerPlatz, gesellschaft, schadenVon, wohnungAusOrdner, SPANIEN, nurStrasse, MONAT, wohnungFinden, verwaltetVon, HAUPT, REGELN, platz, regelFuer, betreffVon, vorgangVon, fristenVon, monatPlus, tagPlus, wohnungName, besitzer, eigentuemerVon, RANG, hausKanon, fachAus, schlagworte, archiviert, sauber };
+module.exports = { anbieterPlatz, amtOrdner, festerPlatz, gesellschaft, schadenVon, wohnungAusOrdner, SPANIEN, nurStrasse, MONAT, wohnungFinden, verwaltetVon, HAUPT, REGELN, platz, regelFuer, betreffVon, vorgangVon, fristenVon, monatPlus, tagPlus, wohnungName, besitzer, eigentuemerVon, RANG, hausKanon, fachAus, schlagworte, archiviert, sauber };

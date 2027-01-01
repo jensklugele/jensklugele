@@ -4,22 +4,22 @@ Niemand legt Ordner an. Papierkontor liest das Blatt, entscheidet und legt den O
 
 ```
 Ablage
-├─ 1 Hausservice (heißt wie der Betrieb)      alles zu betreuten Häusern
-│  ├─ Verträge, Kündigungen, Angebote, Aufträge, Winterdienst
-│  ├─ Schlüsselprotokolle, Wohnungsübergaben, Schäden, Schreiben
-│  └─ … darin je Haus ein Ordner
-├─ 2 Firma                                    der Betrieb selbst
-│  ├─ Buchhaltung 2026 / 03 März / Ausgaben, Einnahmen
-│  ├─ Finanzamt Musterstadt 1, Stadt Musterstadt Gewerbesteuer, Deutsche Rentenversicherung …
-│  │  └─ Bescheide
-│  └─ Personal, Fahrzeuge, Versicherungen, Kündigungen, Andere Verträge …
-├─ 3 Jahresabschluss / 2025                   was die Steuerberatung einmal im Jahr braucht
-├─ 4 Eigene Wohnungen / je Wohnung            Kauf und Grundbuch, Hausverwaltung, Mieter …
-├─ 5 Privat / je Mensch                       Gesundheit, Schule und Arbeit, Versicherungen, Auto …
-└─ 6 Zu klären / alter Ordnername
-
-Fotos / Urlaub und Reisen, Landschaft und Natur, Tiere, Familie … / Jahr
+├─ 1 Firma
+│  ├─ Hausservice (heißt wie der Betrieb)
+│  │  ├─ Gewerbe, Mitarbeiter, Verträge, Büro
+│  │  └─ Objekte / je Haus / Verträge, Schlüsselprotokolle, Schäden …
+│  ├─ Rechnungen / Ausgang und Eingang / Jahr / Monat
+│  └─ Bank, Fahrzeuge, Versicherungen, Steuerberater und Finanzamt
+├─ 2 Jahresabschluss / je Jahr
+├─ 3 Privat
+│  ├─ Familie / je Mensch / Gesundheit, Zeugnisse und Arbeit …
+│  ├─ Immobilien / je Wohnung
+│  └─ Bank und Kredite, Versicherungen, Rente, Ämter und Steuern, Fahrzeuge / je Mensch
+├─ 4 Bilder / Privat, Hausmeister, Noch offen
+└─ 5 Zu klären
 ```
+
+Der Plan steht in `src/sortieren/baum.js`. Selbst angelegte Ordner bleiben, wie sie sind.
 
 Eine Kündigung ist kein Vertrag, eine Rechnung ist eine Rechnung, und jedes Amt hat seinen eigenen Ordner. Welche Wörter wohin führen, steht in `src/sortieren/themen.js` und `src/sortieren/ordnung.js`.
 
@@ -51,3 +51,14 @@ Mistral läuft über Ollama nur auf dem eigenen Rechner. Gefragt wird in zwei ku
 2. **Wählen.** Nur noch Themen aus diesem Bereich. Dazu muss Mistral die Stelle abschreiben, die es beweist. Steht sie nicht im Text, zählt die Antwort nur als Vorschlag.
 
 Passt der Bereich nicht, darf es einmal aus allen Themen wählen. Was von Hand berichtigt wurde, bekommt es als Vorbild mit. Eigene Regeln, einen Satz je Zeile, stehen in den Einstellungen im Lernheft. Der ganze Auftrag steht in `src/sortieren/verstehen.js`.
+
+## Abstimmung und Urteil
+
+In der Nachtschicht lesen bis zu drei Modelle dieselben Blätter: Mistral, Qwen und Granite. Jede Antwort wird getrennt gemerkt.
+
+1. **Einig oder Mehrheit.** Sagen mindestens zwei dasselbe, wird es ein Vorschlag, wenn mindestens einer die Stelle im Text zeigen kann.
+2. **Einer allein.** Sein Vorschlag zählt nur, wenn er sich sicher ist, die Stelle im Text zeigt und keine feste Regel dagegensteht.
+3. **Jeder etwas anderes.** Richterin Gemma liest das Blatt selbst und wählt unter den vorgeschlagenen Themen. Gegen eine feste Regel kommt auch sie nicht an.
+4. **Der Mensch.** Umgeräumt wird erst nach „So machen“. „So lassen“ gilt für immer.
+
+Was ein Mensch bestätigt oder geändert hat, wird nicht mehr zur Abstimmung gestellt. Die Regeln dazu stehen in `src/sortieren/demokratie.js` und `src/main/nachtschicht.js`.

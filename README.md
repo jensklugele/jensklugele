@@ -207,7 +207,13 @@ In Schränken und Kellern könnte es demnächst verdächtig leer werden.
 
 **Stand 31. Dezember 2026, Fassung 0.6.2:** Das Programm hat jetzt Personal. Ein lila Papiermonster frisst ganze Ordner und liest dabei sichtbar in seinem Buch. Für die schweren Fälle gibt es Professor Wirrwarr: Er liest erst alles, fasst nichts an und legt einen Plan vor. Mistral hilft auf dem eigenen Rechner mit und muss zeigen, an welcher Stelle im Brief es etwas erkannt hat.
 
-<a href="papierkontor/README.md#neu-in-06-zwei-die-sich-kümmern"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/papierkontor-professor-de.jpg"><img src="bilder/papierkontor-professor-de.webp" alt="Professor Wirrwarr, ein grüner Wuschel mit Monokel und roter Fliege, schlägt ein Buch mit der Aufschrift Große Ordnung auf und liest Zeile für Zeile" width="100%"></picture></a>
+<a href="papierkontor/README.md#seit-06-zwei-die-sich-kümmern"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/papierkontor-professor-de.jpg"><img src="bilder/papierkontor-professor-de.webp" alt="Professor Wirrwarr, ein grüner Wuschel mit Monokel und roter Fliege, schlägt ein Buch mit der Aufschrift Große Ordnung auf und liest Zeile für Zeile" width="100%"></picture></a>
+
+**Stand 1. Januar 2027, Fassung 0.8.0:** Im Papierkontor herrscht jetzt Demokratie. Drei KIs lesen nachts dasselbe Blatt und stimmen ab: Monsieur Mistral, Meister Qwen und Sheriff Granite. Sagt jeder etwas anderes, entscheidet Richterin Gemma. Umgeräumt wird trotzdem erst, wenn ein Mensch Ja sagt. Alles läuft auf dem eigenen Rechner. Das Papier ist gefressen und soll auch nicht wieder auftauchen.
+
+<a href="papierkontor/README.md#neu-in-08-vier-köpfe-eine-ablage"><picture><source media="(prefers-reduced-motion: reduce)" srcset="bilder/papierkontor-demokratie-de.jpg"><img src="bilder/papierkontor-demokratie-de.webp" alt="Film: Das Papiermonster frisst einen Stapel, drei KIs stimmen ab, Richterin Gemma entscheidet, ein Mensch sagt Ja, und die Ordner wachsen" width="100%"></picture></a>
+
+**[Die ganze Geschichte, und was sie an Zeit und Strom kostet →](papierkontor/README.md#neu-in-08-vier-köpfe-eine-ablage)**
 
 **[Zu Papierkontor: Beschreibung und Quelltext →](papierkontor/README.md)**
 

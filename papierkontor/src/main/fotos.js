@@ -19,15 +19,17 @@ function ortVon(b) {
 /* Grobe Kästen. Die Balearen und Kanaren gehören zu Spanien, Portugal nicht. */
 const land = (o) => { if (!o) return null; const { br, la } = o; if ((br > 36 && br < 43.8 && la > -9.3 && la < 4.4 && !(la < -7 && br < 41.8) && !(br > 42.6 && la > 1.8)) || (br > 27.5 && br < 29.5 && la > -18.3 && la < -13.3)) return 'Spanien'; return br > 47.2 && br < 55.1 && la > 5.8 && la < 15.1 ? 'zuhause' : 'unterwegs'; };
 let THEMEN = null; const themen = () => THEMEN || (THEMEN = Object.entries(require('../sortieren/fotothemen.json')).map(([n, b]) => { const p = Buffer.from(b, 'base64'), f = new Int16Array(p.buffer.slice(p.byteOffset, p.byteOffset + p.length)); return [n, f]; }));
+/* Ob Schaden oder Heizung, beides ist Hausmeister: Unsicher ist nur, wer zwischen verschiedenen Lagern schwankt */
+const { gruppe } = require('../sortieren/baum'), EINZELN = ['Papiere', 'Bildschirmfotos', 'Grafiken und Logos'], lager = (n) => (EINZELN.includes(n) ? n : gruppe(n)), AMHAUS = ['Arbeit und Handwerk', 'Häuser und Räume', 'Autos und Fahrzeuge', 'Zähler', 'Schäden', 'Graffiti und Müll', 'Heizung und Technik'];
 /* Zahlenreihe des Bildes mit den Themen vergleichen. Zu knapp oder zu schwach heißt: unsicher. */
 function bildthema(reihe) {
-  if (!Array.isArray(reihe) || reihe.length !== 768) return null; const L = themen().map(([n, f]) => { let best = -1; for (let i = 0; i < f.length; i += 768) { let s = 0; for (let j = 0; j < 768; j++) s += f[i + j] * reihe[j]; if (s / 32767 > best) best = s / 32767; } return [n, best]; }).sort((a, b) => b[1] - a[1]); return { thema: L[0][0], wert: L[0][1], sicher: L[0][1] > .018 && L[0][1] - L[1][1] > .004, zweites: L[1][0] };
+  if (!Array.isArray(reihe) || reihe.length !== 768) return null; const L = themen().map(([n, f]) => { let best = -1; for (let i = 0; i < f.length; i += 768) { let s = 0; for (let j = 0; j < 768; j++) s += f[i + j] * reihe[j]; if (s / 32767 > best) best = s / 32767; } return [n, best]; }).sort((a, b) => b[1] - a[1]); return { thema: L[0][0], wert: L[0][1], sicher: L[0][1] > .018 && L[0][1] - (L.find(x => lager(x[0]) !== lager(L[0][0])) || [0, 0])[1] > .004, zweites: L[1][0] };
 }
 const LEUTE = ['Familie und Menschen', 'Landschaft und Natur', 'Essen und Trinken', 'Häuser und Räume', 'Verschiedenes'];
 function einordnen({ reihe = null, ort = null, name = '', woher = '', haus = null }) {
   const w = String(woher || '').replace(/_/g, ' '), alles = w + '/' + name, b = bildthema(reihe), wo = land(ort); let t = b && b.sicher ? b.thema : null;
   if (/screenshot|bildschirmfoto|screen shot/i.test(name)) return ['Bildschirmfotos']; if (t === 'Bildschirmfotos' || t === 'Grafiken und Logos' || t === 'Papiere') return [t];
-  if (haus && (!t || ['Arbeit und Handwerk', 'Häuser und Räume', 'Autos und Fahrzeuge'].includes(t))) return ['Arbeit und Handwerk', haus];
+  if (haus && (!t || AMHAUS.includes(t))) return [!t || t === 'Häuser und Räume' || t === 'Autos und Fahrzeuge' ? 'Arbeit und Handwerk' : t, haus];
   const reise = /urlaub|reise|ferien|spanien|alicante|costa blanca|torrevieja|málaga|mallorca|strand|vacation|holiday/i.test(alles); if ((wo && wo !== 'zuhause') || (reise && (!t || [...LEUTE, 'Urlaub und Reisen'].includes(t)))) { if (!t || [...LEUTE, 'Urlaub und Reisen'].includes(t)) return ['Urlaub und Reisen', wo === 'Spanien' || /spanien|alicante|costa blanca|torrevieja|málaga|mallorca/i.test(alles) ? 'Spanien' : null]; }
   if (!t && /hochzeit|geburtstag|weihnacht|silvester|ostern|jugendweihe/i.test(alles)) t = 'Feiern'; return [t || 'Verschiedenes'];
 }
@@ -38,21 +40,21 @@ function fotos(wurzel, innen, { blick = async () => null, haus = () => null } = 
   const kopf = (p, s) => { const fd = fs.openSync(p, 'r'), k = Buffer.alloc(Math.min(262144, s.size)); try { fs.readSync(fd, k, 0, k.length, 0); } finally { fs.closeSync(fd); } return k; };
   async function wohin(p, woher, gesehen) {
     const s = fs.statSync(p), k = kopf(p, s), t = tag(k, path.basename(woher || p), s.mtimeMs); let r = gesehen || null; if (!r && s.size < 60e6 && /\.(jpe?g|png|webp)$/i.test(p)) try { r = await blick(fs.readFileSync(p)); } catch { r = null; }
-    const name = path.basename(woher || p), alt = path.dirname(woher || p).split(/[\\/]/).slice(-3).join('/'); let h = null; try { h = haus(name, alt); } catch { /* ohne */ } const T = einordnen({ reihe: r && r.reihe, ort: ortVon(k), name, woher: alt, haus: h }).filter(Boolean); return { teile: [T[0], ...(T[1] && T[0] === 'Arbeit und Handwerk' ? [T[1]] : [[t.d === 'ohne Datum' ? t.d : t.d.slice(0, 4), T[1]].filter(Boolean).join(' ')])].map(x => x.replace(/[<>:"/\\|?*\u0000-\u001f]/g, '-').slice(0, 80)), s, gesehen: !!(r && r.reihe) };
+    const name = path.basename(woher || p), alt = path.dirname(woher || p).split(/[\\/]/).slice(-3).join('/'); let h = null; try { h = haus(name, alt); } catch { /* ohne */ } const T = einordnen({ reihe: r && r.reihe, ort: ortVon(k), name, woher: alt, haus: h }).filter(Boolean); return { teile: [gruppe(T[0]), T[0], ...(T[1] && AMHAUS.includes(T[0]) ? [T[1]] : [[t.d === 'ohne Datum' ? t.d : t.d.slice(0, 4), T[1]].filter(Boolean).join(' ')])].map(x => x.replace(/[<>:"/\\|?*\u0000-\u001f]/g, '-').slice(0, 80)), s, gesehen: !!(r && r.reihe) };
   }
   const frei = (o, n) => { const e = path.extname(n), stamm = path.basename(n, e).replace(/[<>:"/\\|?*\u0000-\u001f]/g, '-').slice(0, 80); let z = path.join(o, stamm + e); for (let i = 2; fs.existsSync(z); i++) z = path.join(o, `${stamm} (${i})${e}`); return z; };
   async function nimm(p, lauf, { gesehen = null, vonOrdner = '' } = {}) {
     const f = await fp(p), alt = da.get(f); if (alt && fs.existsSync(path.join(ziel, alt.p))) return { doppelt: true, id: 'foto:' + f };
     const w = await wohin(p, vonOrdner ? path.join(vonOrdner, path.basename(p)) : p, gesehen), ordner = path.join(ziel, ...w.teile); fs.mkdirSync(ordner, { recursive: true });
     const z = frei(ordner, path.basename(p)), tmp = z + '.neu'; try { fs.copyFileSync(p, tmp); if (await fp(tmp) !== f) throw new Error('Die Kopie stimmt nicht.'); fs.utimesSync(tmp, w.s.atime, w.s.mtime); fs.renameSync(tmp, z); } catch (x) { fs.rmSync(tmp, { force: true }); throw x; }
-    const x = { f, p: path.relative(ziel, z), woher: vonOrdner ? path.join(vonOrdner, path.basename(p)) : p, lauf, th: 1 }; da.set(f, x); notiz(x); return { id: 'foto:' + f, foto: true, thema: w.teile[0] };
+    const x = { f, p: path.relative(ziel, z), woher: vonOrdner ? path.join(vonOrdner, path.basename(p)) : p, lauf, th: 2 }; da.set(f, x); notiz(x); return { id: 'foto:' + f, foto: true, thema: w.teile[1] };
   }
   /* Fotos aus der Zeit vor den Themen ziehen nach und nach um. Verschoben wird nur, was noch genau dort liegt, wo Papierkontor es hingelegt hat. */
-  const alte = () => [...da.values()].filter(x => !x.th && fs.existsSync(path.join(ziel, x.p)));
-  async function nachziehen(x) { const von = path.join(ziel, x.p), w = await wohin(von, x.woher), o = path.join(ziel, ...w.teile); let neu = von; if (path.dirname(von) !== o) { fs.mkdirSync(o, { recursive: true }); neu = frei(o, path.basename(von)); fs.renameSync(von, neu); } const y = { ...x, p: path.relative(ziel, neu), th: 1 }; try { notiz(y); } catch (e) { if (neu !== von) fs.renameSync(neu, von); throw e; } da.set(x.f, y); if (neu !== von) putz(path.dirname(von)); return w.teile[0]; }
+  const alte = () => [...da.values()].filter(x => (x.th || 0) < 2 && fs.existsSync(path.join(ziel, x.p)));
+  async function nachziehen(x) { const von = path.join(ziel, x.p), w = await wohin(von, x.woher), o = path.join(ziel, ...w.teile); let neu = von; if (path.dirname(von) !== o) { fs.mkdirSync(o, { recursive: true }); neu = frei(o, path.basename(von)); fs.renameSync(von, neu); } const y = { ...x, p: path.relative(ziel, neu), th: 2 }; try { notiz(y); } catch (e) { if (neu !== von) fs.renameSync(neu, von); throw e; } da.set(x.f, y); if (neu !== von) putz(path.dirname(von)); return w.teile[1]; }
   /* Zurücknehmen löscht nur die Kopie, und nur, wenn das Original noch genauso da ist */
   async function zurueck(lauf) { let n = 0, blieb = 0; for (const x of [...da.values()]) { if (x.lauf !== lauf) continue; const z = path.join(ziel, x.p); try { if (fs.existsSync(z)) { if (!fs.existsSync(x.woher) || await fp(x.woher) !== x.f) { blieb++; continue; } fs.unlinkSync(z); putz(path.dirname(z)); } da.delete(x.f); notiz({ f: x.f, weg: true }); n++; } catch { blieb++; } } return { n, blieb }; }
-  const uebersicht = () => { const M = new Map(); for (const x of da.values()) { const t = x.th ? x.p.split(/[\\/]/)[0] : 'Noch nach Datum'; M.set(t, (M.get(t) || 0) + 1); } return [...M].map(([name, anzahl]) => ({ name, anzahl })).sort((a, b) => b.anzahl - a.anzahl); };
+  const uebersicht = () => { const M = new Map(); for (const x of da.values()) { const t = x.th ? x.p.split(/[\\/]/)[x.th > 1 ? 1 : 0] : 'Noch nach Datum'; M.set(t, (M.get(t) || 0) + 1); } return [...M].map(([name, anzahl]) => ({ name, anzahl })).sort((a, b) => b.anzahl - a.anzahl); };
   return { nimm, zurueck, alte, nachziehen, uebersicht, anzahl: () => da.size, ziel };
 }
 module.exports = { fotos, tag, FOTO, bildthema, einordnen, ortVon, land };

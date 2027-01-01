@@ -57,6 +57,6 @@ function dienstart(text, altname = '') {
 const abstand = (a, b) => { let v = Array.from({ length: b.length + 1 }, (_, i) => i); for (let i = 1; i <= a.length; i++) { const n = [i]; for (let j = 1; j <= b.length; j++) n[j] = Math.min(v[j] + 1, n[j - 1] + 1, v[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); v = n; } return v[b.length]; };
 const verlesen = (k, L) => L.some(e => { const [s, n] = k.split('#'), [t, m] = e.split('#'); if (n.replace(/[a-z]$/, '') !== m.replace(/[a-z]$/, '') || t.length < 9) return false; for (let i = 0; i <= Math.min(8, s.length - 6); i++) if (abstand(s.slice(i), t) <= Math.floor(t.length / 3)) return true; return false; });
 const istEigen = (k, L) => L.some(e => e === k || (e.split('#')[1] === k.split('#')[1] && fast(e.split('#')[0], k.split('#')[0])));
-/* „leipzigplaussigerstr#1“ endet auf „plaussigerstr#1“ */
+/* „musterstadtlindenstr#1“ endet auf „lindenstr#1“ */
 const kernEnde = (k, w) => { const [a, n] = k.split('#'), [b, m] = w.split('#'); return n === m && b.length >= 7 && a.endsWith(b); };
 module.exports = { kernEnde, verlesen, abstand, betriebsname, dienstart, istEigen, objektVon, eigenes, gegenueber, beginn, firmaFinden, adressen, schluessel };

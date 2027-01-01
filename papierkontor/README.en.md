@@ -6,7 +6,7 @@
 
 **Paper in, order out.**
 
-Stack into the scanner, one button, done. The program does the rest, on your own computer.<br><sub>Version 0.6.2 · fresh from the workbench · open source (Apache-2.0) · for Mac and Windows · German user interface</sub>
+Stack into the scanner, one button, done. The program does the rest, on your own computer.<br><sub>Version 0.8.0 · fresh from the workbench · open source (Apache-2.0) · for Mac and Windows · German user interface</sub>
 
 </div>
 
@@ -46,7 +46,67 @@ C:\PAPER> _
 
 The sorting rules are made for German letters.
 
-## New in 0.6: two characters who take care of it
+## New in 0.8: four heads, one filing system
+
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../bilder/papierkontor-demokratie-en.jpg"><img src="../bilder/papierkontor-demokratie-en.webp" alt="Film: the paper monster eats a stack, fixed rules read the letter, three AIs vote, Judge Gemma settles the dispute, a human says yes, then the folders grow and the search finds the sheet" width="100%"></picture></p>
+<p align="center"><sub>Just over a minute on how order grows (<a href="../bilder/papierkontor-demokratie-en.mp4">as a full-quality video</a>). The film is drawn, letters and names are made up, and the votes are an example. The figures at the end are real.</sub></p>
+
+### A little story about paper
+
+In the beginning there was the basement. It was full of binders, and the binders were full of things you find at once, as long as you do not need them.
+
+Version 0.2 tackled the first stack. The first folder was called "EEE . Se". That was not a company, it was a smudge. Version 0.3 tidied the hard drive, and in 0.6 the paper monster moved in. It does not like being alone, so it brought the professor.
+
+Then things got loud in the workshop. Monsieur Mistral was certain. Master Qwen was certain too, only differently. Sheriff Granite pushed back his hat and said something else again. So we built a courthouse. Since then there has been Judge Gemma, and Papierkontor is a democracy.
+
+By now each of them has a house along the bottom of the screen. Whoever is working comes out of the door and hops. The paper does not come out again. It has been eaten, and that is how it should stay.
+
+```text
+C:\>VOTE.EXE
+ MISTRAL : Pension
+ QWEN    : Bank
+ GRANITE : Taxes
+
+ ORDER IN THE COURT!
+ The judge has retired to consider her verdict _
+```
+
+### Who decides what?
+
+| Who | What they do | What they may not do |
+| --- | --- | --- |
+| **The fixed rules** | Read first: from whom, to whom, when, what about. Whatever is clear gets its place at once. | Guess. Unclear sheets go to "to be clarified". |
+| **Monsieur Mistral, Master Qwen, Sheriff Granite** | Go through the files at night. Each reads alone and has one vote. If two agree, that becomes a suggestion. | Move anything. |
+| **Judge Gemma** | Is called when everyone says something different. She reads the sheet herself and chooses among the suggested places. | Invent a fourth opinion. |
+| **The human** | Looks at the suggestions in the morning and says "do it" or "leave it". | Nothing. The human has the last word. |
+
+One AI with a different opinion is not enough. It has to be sure and point to the words in the letter. Against a fixed rule it takes at least two. And once a human has decided, nobody touches it again.
+
+All four run on your own computer. No paper goes to the internet for this.
+
+### How this turns into order
+
+There is now a fixed plan with five areas, and a folder appears only when its first sheet arrives. The same kind of thing is always in the same place.
+
+If you are looking for something, ask "Where do I find", for example school reports or Lena's pension. There is also an index from A to Z, a page for exact duplicates, and a way to start the sorting from scratch. That one is locked behind a PIN, and no paper is lost.
+
+### What has it brought so far?
+
+A program uses electricity and computing time. Is it worth it? A time account runs quietly in the background. Here is the first interim result from my own computer, after three days, with 1,975 documents and 7,663 pages:
+
+| | By hand (estimated) | Machine |
+| --- | --- | --- |
+| **Time** | 99 hours | 16 hours (measured, including all repeat runs) |
+| **Energy** | about 10 kilowatt hours | about 2.9 kilowatt hours (estimated) |
+| **Cost** | about 3,160 euros of working time | about 1.10 euros of electricity |
+
+99 hours is a good twelve working days. I would have spent them leafing through paper, or to be honest: I would never have done it, and the paper would still be there. The machine does not mind the night. It works while I sleep.
+
+My thought on this: labour is time multiplied by energy, for people as for chips. The chip trades electricity for hours. Whether those hours become free time is not up to the chip. Fill them with work again and you have only worked faster.
+
+**How this was calculated:** by hand 3 minutes per document and 32 euros per hour, with a rule of thumb of 100 watts for the human body. The computer counts as 150 watts while reading and 300 watts while an AI is working, at 37 cents per kilowatt hour. Only the machine time is measured, the rest are assumptions. **Not counted** are my own checking and correcting, the development, and the computer itself. So I do not yet know exactly how much free time is left in the end. Even if half of it goes into checking, it would be about 49 hours.
+
+## Since 0.6: two characters who take care of it
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="../bilder/papierkontor-professor-en.jpg"><img src="../bilder/papierkontor-professor-en.webp" alt="Professor Wirrwarr, a green furry creature with a monocle and a red bow tie, opens a book and reads it line by line" width="100%"></picture></p>
 
@@ -72,7 +132,7 @@ C:\PAPER> _
 - **A new filing order.** A termination is not a contract, an invoice is an invoice, and every authority gets its own folder. Photos are sorted by theme, such as holidays, landscapes or animals. Spanish mail can be translated into German, also on your own computer.
 
 <p align="center"><img src="../bilder/papierkontor-ablage.jpg" alt="The filing view with five coloured folders: house service, company, own flats, private and to be clarified" width="100%"></p>
-<p align="center"><sub>The filing view with made-up papers (German user interface).</sub></p>
+<p align="center"><sub>The filing view in version 0.6 with made-up papers (German user interface). The areas were rearranged in 0.8.</sub></p>
 
 **And after work?** When nothing happens for a while, the two climb out as a screensaver and get up to mischief. Move the mouse and everyone pretends nothing happened.
 
@@ -121,7 +181,7 @@ Scanning, reading and sorting run on your own computer. Papierkontor uploads not
 
 ## To be honest
 
-This is an early version. It has now sorted almost 1,900 of my own papers. A lot was in the wrong place at first, and I pointed it out piece by piece. With the new order, tried on a copy, around 200 papers are still open. We have not yet measured how well Mistral does with its new instructions on my computer. Searching a whole computer has only been tested on made-up folders so far. It works with our own Brother scanner, but the very first stack was filed under "EEE . Se" because the program mistook smudges for a company. That is fixed, and the next smudge will surely come. So do not throw the paper away yet. The Mac version is built but has not been used day to day.
+This is an early version. It has now sorted almost 2,000 of my own papers. A lot was in the wrong place at first, and I pointed it out piece by piece. A first small comparison with six sheets shows why we let them vote: Mistral was right four times out of six, Qwen and IBM twice out of five each. We have since fixed a bug in the IBM part. Six sheets are far too few for a verdict, though, and Judge Gemma has not worked on real papers yet. Searching a whole computer has only been tested on made-up folders so far. It works with our own Brother scanner, but the very first stack was filed under "EEE . Se" because the program mistook smudges for a company. That is fixed, and the next smudge will surely come. So do not throw the paper away yet. The Mac version is built but has not been used day to day.
 
 ## Try it
 
@@ -135,7 +195,7 @@ npm test
 npm start
 ```
 
-To sort photos by theme, fetch the image model once (about 95 MB): `node tools/modell-holen.cjs`. Mistral needs [Ollama](https://ollama.com) on the same computer. Both are optional.
+To sort photos by theme, fetch the image model once (about 95 MB): `node tools/modell-holen.cjs`. The four AIs need [Ollama](https://ollama.com) on the same computer, and you can add or leave out each one. All of this is optional.
 
 ## Thanks
 

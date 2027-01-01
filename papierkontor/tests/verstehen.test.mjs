@@ -43,7 +43,7 @@ test('Mistral: Schema geht mit, nur der eigene Rechner wird gefragt, das beste v
 });
 test('Fotos: Thema, Reise, Haus und Umzug der alten Ordner', async () => {
   const wurzel = tmp('pkf-'), innen = path.join(wurzel, '.papierkontor'); fs.mkdirSync(innen); assert.deepEqual(F.einordnen({ name: 'Screenshot_1.png' }), ['Bildschirmfotos']); assert.deepEqual(F.einordnen({ name: 'a.jpg', woher: 'Urlaub Alicante' }), ['Urlaub und Reisen', 'Spanien']); assert.deepEqual(F.einordnen({ name: 'a.jpg', haus: 'Lindenstraße 5' }), ['Arbeit und Handwerk', 'Lindenstraße 5']); assert.equal(F.land({ br: 37.98, la: -.68 }), 'Spanien'); assert.equal(F.land({ br: 51.34, la: 12.4 }), 'zuhause'); assert.equal(F.land({ br: 38.7, la: -9.1 }), 'unterwegs');
-  fs.mkdirSync(path.join(wurzel, 'Fotos/2024/2024-07'), { recursive: true }); fs.writeFileSync(path.join(wurzel, 'Fotos/2024/2024-07/a.jpg'), 'bild'); fs.writeFileSync(path.join(innen, 'fotos.jsonl'), JSON.stringify({ f: 'x', p: path.join('2024', '2024-07', 'a.jpg'), woher: path.join('C:', 'Urlaub', 'IMG_20240712.jpg'), lauf: 'l' }) + '\n'); const f = F.fotos(wurzel, innen); assert.equal(f.alte().length, 1); await f.nachziehen(f.alte()[0]); assert.ok(fs.existsSync(path.join(wurzel, 'Fotos/Urlaub und Reisen/2024/a.jpg'))); assert.ok(!fs.existsSync(path.join(wurzel, 'Fotos/2024'))); assert.equal(F.fotos(wurzel, innen).alte().length, 0);
+  fs.mkdirSync(path.join(wurzel, 'Fotos/2024/2024-07'), { recursive: true }); fs.writeFileSync(path.join(wurzel, 'Fotos/2024/2024-07/a.jpg'), 'bild'); fs.writeFileSync(path.join(innen, 'fotos.jsonl'), JSON.stringify({ f: 'x', p: path.join('2024', '2024-07', 'a.jpg'), woher: path.join('C:', 'Urlaub', 'IMG_20240712.jpg'), lauf: 'l' }) + '\n'); const f = F.fotos(wurzel, innen); assert.equal(f.alte().length, 1); await f.nachziehen(f.alte()[0]); assert.ok(fs.existsSync(path.join(wurzel, 'Fotos/Privat/Urlaub und Reisen/2024/a.jpg'))); assert.ok(!fs.existsSync(path.join(wurzel, 'Fotos/2024'))); assert.equal(F.fotos(wurzel, innen).alte().length, 0);
 });
 
 test('Lernheft: Berichtigungen werden Vorbilder, Merksätze stehen im Auftrag, eigene Rechnungen haben keine Frist', async () => {
@@ -96,3 +96,28 @@ test('Neuer Auftrag: Was mit dem alten gelesen wurde und unklar blieb, kommt noc
 });
 
 test('Spanisch wird erkannt, Deutsch mit spanischer Anschrift nicht', () => { assert.ok(VS.spanisch('Minuta de honorarios\nCliente: Max Muster\nConcepto: presentación del modelo 210, renta de no residentes')); assert.ok(!VS.spanisch('Sehr geehrter Herr Muster, die Wohnung in der Calle de la Luna, Playa de las Flores, ist für Sie reserviert und wir freuen uns.')); });
+
+test('Kein Buchstabensalat ans Sprachmodell; Name und Bild helfen, wo der Text nichts sagt', async () => {
+  const a = bau(), SALAT = 'EN N S ug SS la XR de OO SM no el WQN ESSEN su UI SEES una KA SR GG DS ZZ RD NN RM PQ ss kk';
+  assert.ok(!VS.spanisch(SALAT)); let gefragt = 0;
+  const lege = (alt, ordner, mehr = {}) => a.ablegen({ inhalt: Buffer.from('%PDF ' + alt + ordner), text: SALAT, quelle: alt + '.pdf', vonOrdner: ordner, sicher: 24, ...mehr }).akte;
+  assert.match(lege('Transporter', 'Firma/Fahrzeugscheine').pfad, /^2 Firma\/Fahrzeuge\/Transporter\.pdf$/); assert.match(lege('Skizze', 'Objekte/Grundriss').pfad, /^7 Bilder\/Grundrisse\//); assert.match(lege('IMG_1', 'Sachen', { gesehen: 'Tiere' }).pfad, /^7 Bilder\/Tiere\//); assert.match(lege('IMG_2', 'Sachen', { gesehen: 'Papiere' }).pfad, /^6 Zu klären\//);
+  const x = lege('IMG_3', 'Sachen'); const W = werk(a, { lesen: LESEN, modell: async () => { gefragt++; return M('Spanien: Rathaus', 'EN N S ug'); } }); await W.nachlesen(x.id); assert.equal(gefragt, 0); assert.ok(!a.akte(x.id, true).modell);
+});
+
+test('Musterpapiere: einmal gezeigt, für immer gemerkt, Ähnliches geht mit, Vergessen macht es rückgängig', () => {
+  const a = bau(), brief = i => `Stadtwerke Beispielstadt\nKundenservice Abteilung Fernwärme\nMax Muster\nAhornallee 1\n0${i}.03.2026\nMitteilung zur Umstellung der Hausanschlussstation\nSehr geehrter Herr Muster, die Fernwärmeleitung in Ihrer Straße wird erneuert. Vorgang ${i}77. Kundenservice Fernwärme Hausanschlussstation`;
+  const x = leg(a, brief(1), 's1'), y = leg(a, brief(2), 's2'), z = leg(a, 'Tierarztpraxis Beispiel\nMax Muster\n04.03.2026\nImpfung der Katze Mimi, bitte Termin vereinbaren. Sehr geehrter Herr Muster', 's3');
+  const vor = a.akte(y.id).pfad, r = a.musterMerken(x.id, { thema: 'Privat: Wohnen', von: 'Stadtwerke Beispielstadt' }); assert.equal(r.treffer, 1); for (const i of [x.id, y.id]) assert.match(a.akte(i).pfad, /^5 Privat\/[^/]+\/Wohnen\//); assert.doesNotMatch(a.akte(z.id).pfad, /Wohnen/);
+  const b = archiv(a.wurzel); assert.equal(b.musterListe().length, 1); assert.equal(b.musterListe()[0].treffer, 1); const neu = b.ablegen({ inhalt: Buffer.from('%PDF neu'), text: brief(5), quelle: 's5.pdf' }).akte; assert.match(neu.pfad, /^5 Privat\/[^/]+\/Wohnen\//); assert.equal(neu.zweifel.length, 0); assert.ok(!b.nachlesbar().includes(neu.id));
+  assert.throws(() => b.musterMerken(x.id, { thema: 'Quatsch' }), /wohin/); assert.equal(b.musterWeg(b.musterListe()[0].id), 3); assert.equal(b.akte(y.id).pfad, vor); assert.equal(b.musterListe().length, 0);
+});
+
+test('Platz wählen: ein Feld genügt, der Steuerberater hat einen eigenen Ordner, von Hand Eingetragenes bleibt', () => {
+  const a = bau(), x = leg(a, 'Kanzlei Beispiel Steuerberatung\nHausservice Muster\nRückfragen zur Finanzbuchhaltung November\nFehlende Belege: Tankstelle 45,10', 'zettel');
+  assert.match(a.akte(x.id).pfad, /^2 Firma\/Steuerberater\//); assert.equal(a.akte(x.id).art, 'Rückfrage');
+  const y = leg(a, 'Liste ohne Kopf\nMaterial Schrauben Dübel Farbe Pinsel Eimer Leiter Handschuhe', 'liste'); const r = a.aendern(y.id, { thema: 'Firma: Steuerberater', absender: 'Kanzlei Beispiel', datum: '2026-11-05', art: 'Offene Posten', welt: '', bereich: '' });
+  assert.match(r.akte.pfad, /^2 Firma\/Steuerberater\/2026-11-05 Kanzlei Beispiel Offene Posten/); assert.equal(r.akte.zweifel.length, 0);
+  const m = a.musterMerken(y.id, { thema: 'Firma: Steuerberater', von: 'Kanzlei Beispiel' }); assert.equal(m.akte.datum, '2026-11-05'); assert.equal(m.akte.art, 'Offene Posten'); assert.throws(() => a.aendern(y.id, { thema: 'Eigene Wohnung: Mieter' }), /Wohnung/); assert.equal(a.akte(y.id).datum, '2026-11-05');
+  const k = leg(a, 'Unleserliche Zahlen Kolonne Saldo Übertrag Betrag Wertstellung', 'konto'); assert.match(a.aendern(k.id, { thema: 'Firma: Kontoauszüge', absender: 'Bank Beispiel', datum: '2009-04-02' }).akte.pfad, /^2 Firma\/Buchhaltung 2009\/04 April\/Kontoauszüge\//); assert.match(a.aendern(k.id, { thema: 'Privat: Kontoauszüge', absender: 'Bank Beispiel', datum: '' }).akte.pfad, /^5 Privat\/[^/]+\/Bank\/Kontoauszüge\/ohne Datum/);
+});
